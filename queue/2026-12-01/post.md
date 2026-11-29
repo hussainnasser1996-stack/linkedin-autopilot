@@ -49,3 +49,5 @@ Pre-Humanizer caption: queue/2026-12-01/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads; §8 zero em/en dashes; §19 no bold.
 Facts re-checked: 75%, 18 Nov, Austin, "even tighter", 2027/2028, 26 agreements, five-year, take-or-pay, $32bn, mostly cash deposits — all match the sources above; card figures (75%, 25%, 26, $32bn, "even tighter") equal the caption/sources.
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, no GCC body named or judged, no country comparison, no emojis/hype. Sensitivity: neutral company remarks; no blame. Words: 126 (excl. sources/hashtags). Company tags: none (Micron not in linkedin_orgs).
+
+Buffer post id (scheduled by GitHub Action): 6b0b88ad5e276ead9ff00cf8 · status scheduled
