@@ -177,3 +177,14 @@
 2026-11-28 | SCG Global | https://www.linkedin.com/posts/scg-global-official_for-years-software-was-private-equitys-activity-7532194037890453504-Cws1
 2026-11-28 | Skyra CIP | https://www.linkedin.com/posts/skyra-cip_saipem-has-won-aramco-offshore-contracts-activity-7532005339433611265-sUr7
 2026-11-28 | Reinsurance News | https://www.linkedin.com/posts/reinsurance-news_sp-upgrades-saudi-res-ratings-to-a-with-activity-7531997822146236416-mghX
+2026-11-29 | Middle East Investor Network | https://www.linkedin.com/posts/middle-east-investor-network_the-middle-east-investor-brief-%F0%9D%97%A0%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%AE%F0%9D%97%B4%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%80-activity-7532662126528888832-cICz
+2026-11-29 | Venture Capital Archive | https://www.linkedin.com/posts/venturecapitalarchive_vc-venturecapital-newvcfund-activity-7532375504205656064-UdJ6
+2026-11-29 | Abdullah Umer | https://www.linkedin.com/posts/abdullahumer94_smc-initiation-report-activity-7532345390986252288-Hfp0
+2026-11-29 | Tabish Manzoor | https://www.linkedin.com/posts/tabish-manzoor-80b144153_economics-aramco-energy-activity-7532400184904015872-qo-2
+2026-11-29 | Water Capital Wire | https://www.linkedin.com/posts/watercapitalwire_water-desalination-gcc-activity-7532626623335018496-cW3w
+2026-11-29 | Vincent Gallon | https://www.linkedin.com/posts/vincent-gallon-07b02b1_puig-nicheperfumery-fragranceindustry-activity-7532402575992590336-Shd5
+2026-11-29 | Kevin Cheng | https://www.linkedin.com/posts/kwc-kevin-cheng_macquarie-completes-buyout-of-korean-cosmetics-activity-7532592795895922688-ODZw
+2026-11-29 | Marwa H. | https://www.linkedin.com/posts/activity-7532622786570203136-yvZz
+2026-11-29 | Awad Capital | https://www.linkedin.com/posts/awad-advisory_ai-stocks-face-new-risks-as-a-stronger-dollar-activity-7532395721216581632-gaq4
+2026-11-29 | GLOBAL EXECUTIVE | https://www.linkedin.com/posts/middleeastexecutive_mohammedghonaim-d360bank-digitalbanking-activity-7532355812514680832-s-Rt
+2026-11-29 | Titan Business Brokers | https://www.linkedin.com/posts/titanbusinessbrokers_business-owners-2000-in-unnecessary-monthly-activity-7532570879642206208-iyyj
