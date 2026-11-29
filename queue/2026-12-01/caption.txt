@@ -1,0 +1,18 @@
+Micron says 75% of its 2027 memory supply is already sold. 2027 hasn't started yet.
+
+Its CEO, speaking in Austin on 18 Nov, said 2027 and 2028 will be "even tighter" than this year.
+
+Two things I noticed:
+
+1. Micron has 26 strategic customer agreements. Many run five years and are take-or-pay: the customer pays even if it skips delivery.
+
+2. Those deals carry $32bn in upfront cash and financial commitments, mostly cash deposits.
+
+Most AI chip talk is about GPUs. Memory now looks like the tighter part of the supply chain.
+
+For anyone in the GCC planning AI compute for 2027, most of Micron's output for that year is already spoken for.
+
+If you're building compute here, when did memory move onto your planning list?
+
+Sources: Micron CEO remarks, TomorrowX Summit (18 Nov 2026), via 24/7 Wall St and Yahoo Finance; Reuters
+#VentureCapital #GCC #SaudiArabia #AI #Semiconductors

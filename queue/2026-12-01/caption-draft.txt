@@ -1,0 +1,20 @@
+Micron says 75% of its 2027 memory supply is already sold — and 2027 hasn't started.
+
+It's not just a GPU shortage anymore. It's a memory shortage.
+
+At a summit in Austin on 18 Nov, Micron's CEO said 2027 and 2028 will be "even tighter" than this year.
+
+Two things stand out:
+
+1. Micron has 26 strategic customer agreements, many of them five-year take-or-pay deals. Customers pay whether or not they take delivery.
+
+2. Those deals come with $32bn in cash and financial commitments upfront, mostly cash deposits.
+
+For GCC compute buyers planning 2027 capacity, this is crucial: the chips they need are largely spoken for.
+
+That changes the planning game.
+
+If you're planning GPU capacity here, have you locked in memory yet?
+
+Sources: Micron CEO remarks, TomorrowX Summit (18 Nov 2026), via 24/7 Wall St and Yahoo Finance; Reuters
+#VentureCapital #GCC #SaudiArabia #AI #Semiconductors
