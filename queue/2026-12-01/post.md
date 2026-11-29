@@ -1,6 +1,6 @@
 # 2026-12-01 — Micron: 75% of 2027 memory supply already sold
 
-Pillar: AI compute & chips · Card: bars · Mode: auto · Buffer post id: (pending, GitHub Action)
+Pillar: AI compute & chips · Card: bars · Mode: auto · Buffer post id: 6b0b88ad5e276ead9ff00cf8
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-01-micron-2027-memory-sold.png
 Bank candidate: research/topics.md #4 (Use: any day; "before Marvell results 1 Dec works well", Marvell reports on the target date).
 Target date: 2026-12-01 (Tue, card). 2026-11-29 and 2026-11-30 already queued. Last history pillar: Gulf capital & venture building.
@@ -51,3 +51,5 @@ Facts re-checked: 75%, 18 Nov, Austin, "even tighter", 2027/2028, 26 agreements,
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, no GCC body named or judged, no country comparison, no emojis/hype. Sensitivity: neutral company remarks; no blame. Words: 126 (excl. sources/hashtags). Company tags: none (Micron not in linkedin_orgs).
 
 Buffer post id (scheduled by GitHub Action): 6b0b88ad5e276ead9ff00cf8 · status scheduled
+
+Buffer post id (scheduled by GitHub Action): 6b0b88ad5e276ead9ff00cf8

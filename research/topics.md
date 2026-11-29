@@ -63,7 +63,7 @@
   - CEO Mehrotra: 2027 and 2028 "even tighter" than 2026, TomorrowX Summit, Austin, 18 Nov — 24/7 Wall St (confirmed by Yahoo Finance https://finance.yahoo.com/markets/stocks/articles/micron-ceo-says-2027-2028-145231495.html)
   - CEO remarks, not an IR release: phrase "Micron's CEO said".
 - Card: bars — 2027 supply: committed 75% vs open 25%
-- Status: open
+- Status: used 2026-12-01
 
 ### 5. Kuwait's Wren House buys GIC's 80% of Equinix's European data centres · Pillar 8 · Score 20/25 · Use: any day
 - Angle: Gulf capital abroad, going into built, fully contracted AI and cloud capacity in four European cities rather than new builds. One sovereign investor buying out another, with the operator staying in.

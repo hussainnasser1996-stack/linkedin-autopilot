@@ -39,3 +39,4 @@
 - 2026-11-28: AI compute & chips: Dell Q3 FY27 AI orders $60.2bn, revenue $22.0bn, backlog record $132.3bn (from $95bn), ~six quarters of work; poll on what slows conversion most (autopilot, auto, poll)
 - 2026-11-29: Robotics, autonomy & mobility: WeRide Q3 revenue +88.0% to RMB321.5m, overseas 45.7% (+171.5%), gross margin 43.0% from 32.9%, net loss flat at RMB310.0m; Middle East fleet ~600 (autopilot, auto)
 - 2026-11-30: Gulf capital & venture building: Oman Investment Authority joined MegaRobo's ~$200m round (~$600m raised so far, 500+ customers); robot labs that run AI-planned experiments, the data side of AI drug platforms, carousel (autopilot, auto)
+- 2026-12-01: AI compute & chips: Micron CEO says 75% of 2027 memory supply already sold; 26 agreements, many five-year take-or-pay, $32bn upfront; memory looks like the tighter link for GCC compute buyers (autopilot, auto)
