@@ -188,3 +188,14 @@
 2026-11-29 | Awad Capital | https://www.linkedin.com/posts/awad-advisory_ai-stocks-face-new-risks-as-a-stronger-dollar-activity-7532395721216581632-gaq4
 2026-11-29 | GLOBAL EXECUTIVE | https://www.linkedin.com/posts/middleeastexecutive_mohammedghonaim-d360bank-digitalbanking-activity-7532355812514680832-s-Rt
 2026-11-29 | Titan Business Brokers | https://www.linkedin.com/posts/titanbusinessbrokers_business-owners-2000-in-unnecessary-monthly-activity-7532570879642206208-iyyj
+2026-11-30 | AraGeek 🚀 | https://www.linkedin.com/posts/arageek-com_menastartups-venturecapital-saudistartups-activity-7532845378619039744-ONSD
+2026-11-30 | Experts Live Saudi | https://www.linkedin.com/posts/expertsliveksa_elksa26-expertslivesaudi-sauditech-activity-7532870086307667968-BK_I
+2026-11-30 | FinTech Gate-بوابة التكنولوجيا المالية | https://www.linkedin.com/posts/fintech-gate-official-page_aezaepaeyaerabraepaesaeqaepaeqaeeaer-gpx-activity-7532749850610667520-_pVi
+2026-11-30 | Alexei Bykov | https://www.linkedin.com/posts/alexei-bykov-ba91356_saudiaramco-aramco-saipem-activity-7532904081632460800-239j
+2026-11-30 | Muhammad Bilal | https://www.linkedin.com/posts/bilalpm_fedai-datacenters-core42-activity-7532701979081404416-1YOj
+2026-11-30 | Emerging Pharma Tech Ltd | https://www.linkedin.com/posts/emerging-pharma-tech-ltd_pharmabd-licensing-marketaccess-activity-7532685192034086912-tbuc
+2026-11-30 | Kafaat | كفاءات | https://www.linkedin.com/posts/kafaathub_kafaat-sauditalent-activity-7532677298798546944-vIH8
+2026-11-30 | AI Agentixz | https://www.linkedin.com/posts/aiagentixz_everyones-talking-about-tabbys-65b-valuation-activity-7532892712354668544-9nus
+2026-11-30 | Tarek Sinosi | https://www.linkedin.com/posts/tsinosi_private-capital-weekly-issue-3-activity-7532781528141987840-CeXr
+2026-11-30 | SAUDI LEADERS | https://www.linkedin.com/posts/saudileaders_presenting-akram-a-aljehani-chief-executive-activity-7532777016484532224-YiYz
+2026-11-30 | The Leaders | https://www.linkedin.com/posts/the-world-leaders_nabeel-kazerooni-connecting-capital-strategic-activity-7532760489097949184-OebY
