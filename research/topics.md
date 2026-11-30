@@ -43,7 +43,7 @@
   - 26m+ customers, 160,000+ merchants — Wamda (confirmed by Entrepreneur ME; company-reported)
   - Context: Sept 2025 facility of up to $2.4bn (Goldman Sachs, Citi, Apollo funds) — Arab News https://www.arabnews.com/node/2615390/business-economy (confirmed by Tamara https://tamara.co/en-ae/blog-post/tamara-secures-up-to-2-4-billion-dollar-facility)
 - Card: bars — MUFG SAR facility ~$200m + Standard Chartered $200m = $400m
-- Status: open
+- Status: used 2026-12-02
 
 ### 3. MENA outbound M&A doubles to $57.5bn in nine months · Pillar 10 · Score 21/25 · Use: any day
 - Angle: The UAE and Saudi now send more deal money out than they bring in, and government-related entities write most of the cheques. Read it like a deal modeller: few buyers, very large tickets.
