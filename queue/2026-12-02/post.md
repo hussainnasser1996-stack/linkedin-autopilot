@@ -22,3 +22,5 @@ Founders here: when did debt become part of your funding plan?
 
 Sources: Wamda, MEED, Entrepreneur Middle East (23-25 Nov 2026)
 #VentureCapital #GCC #SaudiArabia #Fintech #PrivateCredit
+
+Buffer post id (scheduled by GitHub Action): 6b0cd9cefdca5b4894240731 · status scheduled
