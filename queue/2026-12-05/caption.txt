@@ -1,0 +1,20 @@
+AI drug discovery deals added up to $45.9bn in the first half of 2026. Only $1.9bn was paid upfront.
+
+That's about $4 in every $100. The rest is milestones, paid only if the drug keeps passing its trials.
+
+So who gets paid? I went through the deal data and the latest company numbers. Three things stood out:
+
+1. Pharma keeps the drug and pays slowly. Lilly pays Insilico $115m upfront on a deal worth up to $2.75bn. AstraZeneca pays insitro $40m on about $1.5bn. Across all biopharma licensing in the half, upfront was 6%.
+
+2. Investors put in more than pharma. AI biotechs raised $10.2bn of venture money in the same half, more than five times the upfront cash.
+
+3. The payoff sits in trials. AI-native drugs passed Phase II (mid-stage trials) 45% of the time, against 29% for the industry. The sample is small: 46 programmes.
+
+For the Gulf, I think trials and patient data are where the value sits. In October, Abu Dhabi's health department signed a 24-month research programme with Isomorphic Labs, and an agreement with AstraZeneca and Cleveland Clinic Abu Dhabi for up to 30 trials by 2030. Riyadh's biotech summit in September brought about $1.3bn in reported deals.
+
+What I'll watch next: whether Isomorphic starts its first human trial, and which deals land at the J.P. Morgan healthcare conference in January.
+
+If you're building or funding life sciences here, where would your first dollar go: platforms, data or trials?
+
+Sources: DealForma; J.P. Morgan; Oliver Wyman; Reuters; BioPharma Dive; Abu Dhabi Media Office; Semafor
+#AI #DrugDiscovery #HealthTech #VentureCapital #GCC #SaudiArabia
