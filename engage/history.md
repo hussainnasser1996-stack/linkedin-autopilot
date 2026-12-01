@@ -199,3 +199,14 @@
 2026-11-30 | Tarek Sinosi | https://www.linkedin.com/posts/tsinosi_private-capital-weekly-issue-3-activity-7532781528141987840-CeXr
 2026-11-30 | SAUDI LEADERS | https://www.linkedin.com/posts/saudileaders_presenting-akram-a-aljehani-chief-executive-activity-7532777016484532224-YiYz
 2026-11-30 | The Leaders | https://www.linkedin.com/posts/the-world-leaders_nabeel-kazerooni-connecting-capital-strategic-activity-7532760489097949184-OebY
+2026-12-01 | PEI Private Equity | https://www.linkedin.com/posts/pei-private-equity_al-muhaidib-investment-office-the-private-activity-7533205739356459008-EDz1
+2026-12-01 | Connecting the Dots in FinTech - Funding & M&A | https://www.linkedin.com/posts/connectinthedotsinfintech_saudi-azm-%D8%B9%D8%B2%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-agrees-to-acquire-activity-7533372158849269760-4JDi
+2026-12-01 | Steve Khayat | https://www.linkedin.com/posts/stevekhayat_saudi-startup-ecosystem-needs-exits-and-repeat-activity-7533056784597606401-B8g7
+2026-12-01 | Nour El-Shaeri | https://www.linkedin.com/posts/nour-el-shaeri-010bb8142_founders-should-build-defensible-economics-activity-7533039626664452096-iG43
+2026-12-01 | LUSGULF International | https://www.linkedin.com/posts/lusgulf_lusgulfinternational-saudiarabia-privatecapital-activity-7533096612772876289-a7h3
+2026-12-01 | B Vishnu Kumar . | https://www.linkedin.com/posts/bvishnu191818_corporatedevelopment-buildvsbuy-mergersandacquisitions-activity-7533326515711848448-H65J
+2026-12-01 | Chris Mueller | https://www.linkedin.com/feed/update/urn:li:groupPost:112616-7531808206201851907
+2026-12-01 | Startup Researcher | https://www.linkedin.com/posts/startup-researcher_adtech-ai-saudiarabia-activity-7533394495015563264-v1Bu
+2026-12-01 | Accountio | https://www.linkedin.com/posts/accountio_invoiceq-jordan-5-million-series-a-for-activity-7533139071909572609-5pVv
+2026-12-01 | FundFlowVC | https://www.linkedin.com/posts/fundflowvc_venturecapital-fundops-emergingmanagers-activity-7533103178771361792-DcG-
+2026-12-01 | Nick S. B. | https://www.linkedin.com/posts/activity-7533047199388172288-NCw0
