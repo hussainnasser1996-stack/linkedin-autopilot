@@ -142,3 +142,29 @@
   - I couldn't find a GCC robotics or AV story with hard figures in the window.
 - Card: compare — "AGILOX: 2,500+ robots deployed, 250+ staff" vs "Rockwell: ~27,000 staff, AMR business more than doubles" (250+/27,000 single source, IT Brief; phrase as reported)
 - Status: open
+
+### 13. Insilico turns a profit as its AI-found drug enters Phase III · Pillar 4 · Score 18/25 · Use: any day (from deep dive 2026-12)
+- Angle: The platform that took its own molecule furthest is the one making money. Milestone-only platforms still burn cash. Keep it neutral: no comparison that reads as blaming another company.
+- Facts:
+  - H1 2026 forecast: revenue $102.5–106.5m (+~273–287%), net profit $33.5–39.5m vs a $19.2m loss — GEN https://www.genengnews.com/topics/artificial-intelligence/stockwatch-insilico-projects-profit-revenue-leaps-as-ai-developed-lead-candidate-moves-to-phase-iii/ (single source opened; confirm with HKEX filing before use)
+  - Rentosertib (IPF) Phase III: ~320 patients, 47 centres in China — GEN (confirm on ClinicalTrials.gov NCT07687459)
+  - UAE's first developmental candidate ISM0387 came from its Masdar City team (23 Apr 2026) — Khaleej Times https://www.khaleejtimes.com/lifestyle/health/first-fully-ai-discovered-developed-drug-candidate
+- Card: bars — Insilico H1 net result: H1 2025 -$19.2m vs H1 2026 +$33.5–39.5m (forecast)
+- Status: open
+
+### 14. Abu Dhabi plans up to 30 trials with AstraZeneca and Cleveland Clinic by 2030 · Pillar 4 · Score 17/25 · Use: any day (from deep dive 2026-12)
+- Angle: In AI drug deals the cash sits in trials, so trial capacity and trusted patient data are the Gulf's entry point. Describe the programme neutrally and constructively; no country comparison.
+- Facts:
+  - DoH agreement with AstraZeneca and Cleveland Clinic Abu Dhabi, "up to 30 clinical trials envisaged by 2030" — Abu Dhabi Media Office https://www.mediaoffice.abudhabi/en/health/abu-dhabi-future-health-summit-2026-attracts-17300-visitors-from-85-countries/ (primary)
+  - DoH–Isomorphic Labs 24-month programme inside Abu Dhabi's Trusted Research Environment (21 Oct 2026) — ARN News https://www.arnnewscentre.ae/news/uae/abu-dhabi-to-advance-ai-driven-drug-discovery-under-new-agreement/ (confirmed by Media Office)
+  - Needs a fresh hook (news from the last 14 days) before use.
+- Card: compare — "Discovery: Isomorphic, 24-month programme" vs "Trials: up to 30 by 2030 with AZ and CCAD"
+- Status: open
+
+### 15. AI drug deals: watch the upfront share in DealForma's 2026 full-year review · Pillar 4 · Score 16/25 · Use: when DealForma publishes FY2026 (no date found)
+- Angle: H1 2026 upfront was $1.9bn of $45.9bn (4.1%); Q2 alone was $0.2bn of $10.1bn (2.0%). If the full-year share rises, pharma is paying for proof; if it falls, platforms stay on venture money.
+- Facts:
+  - H1 2026: 70 deals, $45.9bn, $1.9bn upfront; Q1 $35.8bn/$1.7bn, Q2 $10.1bn/$0.2bn — DealForma https://dealforma.com/ai-machine-learning-rd-ma-ventures-ipos-h1-2026-review/ (primary)
+  - All biopharma R&D licensing upfront 6% in H1 2026, 7% in 2023–2025 — J.P. Morgan Q2 2026 report https://www.jpmorgan.com/content/dam/jpmorgan/documents/cb/insights/outlook/jpm-biopharma-deck-q2-2026-2.pdf (primary)
+- Card: bars — upfront share: Q1 2026 4.7%, Q2 2026 2.0%, FY2026 (new figure)
+- Status: open
