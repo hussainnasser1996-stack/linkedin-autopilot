@@ -1,0 +1,16 @@
+{
+  "title": "GTA VI: $3.79bn on day one, and Savvy owns a piece",
+  "sources": "Take-Two via PocketGamer.biz and The Escapist (Nov 2026); GameSpot (2013); Reuters via PocketGamer.biz (Feb 2026)",
+  "slides": [
+    {"type": "cover", "eyebrow": "Games · Launch numbers", "title": "GTA VI: $3.79bn on day one.", "highlight": "A Saudi games group owns a piece.", "sub": "The launch in 6 slides."},
+    {"type": "stat", "eyebrow": "Launch day, 19 Nov", "number": "$3.79bn", "label": "Spent on GTA VI at retail on day one", "note": "Take-Two's estimate, worldwide, through the end of 19 Nov. It is retail spend, not company revenue."},
+    {"type": "bars", "eyebrow": "First day at retail", "title": "Thirteen years apart", "bars": [
+      {"label": "GTA V (2013)", "value": 800, "display": "$800m+"},
+      {"label": "GTA VI (2026)", "value": 3790, "display": "$3.79bn", "highlight": true}]},
+    {"type": "stat", "eyebrow": "Before release", "number": "32.5m", "label": "Units sold before launch", "note": "Take-Two calls it a pre-release record across all platforms."},
+    {"type": "points", "eyebrow": "Two things", "title": "Where Saudi money comes in", "points": [
+      "$3.79bn is what players spent at retail. It is not Take-Two's revenue.",
+      "Savvy Games Group holds about 11m Take-Two shares, moved over from PIF earlier this year (reported)."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "How much of the launch shows up in Take-Two's next results.", "question": "Which number would you look at first when they report?"}
+  ]
+}
