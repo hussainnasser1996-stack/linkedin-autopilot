@@ -32,7 +32,7 @@
   - GTA V took $1bn at retail in its first 3 days (2013) — PocketGamer.biz (confirmed by The Escapist)
   - PIF moved its ~11m-share Take-Two stake (just under $3bn) to Savvy — PocketGamer.biz https://www.pocketgamer.biz/saudi-arabias-pif-transfers-3bn-take-two-stake-to-savvy-games-group/ (single source opened; phrase as reported)
 - Card: compare — "GTA V: $1bn in 3 days" vs "GTA VI: $3.79bn on day 1"
-- Status: open
+- Status: used 2026-12-03
 
 ### 2. Tamara gets $400m of debt from MUFG and Standard Chartered · Pillar 5 · Score 22/25 · Use: any day
 - Angle: A Japanese bank lending in riyals against Saudi consumer receivables. Saudi fintech scale-ups now run on debt as much as equity, and that's a sign the local credit market is getting deeper.
