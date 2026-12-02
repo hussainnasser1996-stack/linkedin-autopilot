@@ -210,3 +210,15 @@
 2026-12-01 | Accountio | https://www.linkedin.com/posts/accountio_invoiceq-jordan-5-million-series-a-for-activity-7533139071909572609-5pVv
 2026-12-01 | FundFlowVC | https://www.linkedin.com/posts/fundflowvc_venturecapital-fundops-emergingmanagers-activity-7533103178771361792-DcG-
 2026-12-01 | Nick S. B. | https://www.linkedin.com/posts/activity-7533047199388172288-NCw0
+2026-12-02 | Othmane Taki | https://www.linkedin.com/posts/othmane-taki_ts-lens-04-dib-emirates-islamic-what-activity-7533455403141992449-mBF7
+2026-12-02 | Wassim Heneine, CFA, CPA | https://www.linkedin.com/posts/wassimheneine_mena-records-us835b-in-ma-value-across-activity-7533429588983439360-YTXr
+2026-12-02 | M A S H | https://www.linkedin.com/posts/muhammad-ali-riskmanagementprofessional_ifrs9-creditrisk-riskmanagement-activity-7533568118841896960-SRBQ
+2026-12-02 | Himanshu Shrimali | https://www.linkedin.com/posts/himanshu-shrimali_over-the-past-few-years-in-countless-meetings-activity-7533481436516118528-HgSC
+2026-12-02 | Konsulteer | https://www.linkedin.com/posts/konsulteer_iliadpartners-venturecapital-artificialintelligence-activity-7533523977864966144-dHkE
+2026-12-02 | Charge Africa | https://www.linkedin.com/posts/thechargeafrica_chargeafrica-egypttech-africantech-activity-7533580766472110080-KZwE
+2026-12-02 | ISI Consultants | https://www.linkedin.com/posts/isi-consultants_local-content-rules-in-the-middle-east-and-activity-7533561089456816128-Nd_p
+2026-12-02 | EBRAHIM ARGHA | https://www.linkedin.com/posts/ebrahim-argha-3355211a4_sabic-urea-ammonia-activity-7533411481359433728-tTka
+2026-12-02 | Chris Mueller | https://www.linkedin.com/feed/update/urn:li:groupPost:112616-7531809318636146688
+2026-12-02 | Thomas Allgeyer | https://www.linkedin.com/posts/thomas-allgeyer_the-headline-price-is-only-the-first-number-activity-7533440097896058880-fno4
+2026-12-02 | Siddesh Mayenkar | https://www.linkedin.com/posts/siddeshmayenkar_mergersandacquisitions-gcc-uae-activity-7533408436798230528-GTCg
+2026-12-02 | André Schütt | https://www.linkedin.com/posts/andreschutt_privateequity-mergersandacquisitions-buyandbuild-activity-7533428534413918208-CNHw

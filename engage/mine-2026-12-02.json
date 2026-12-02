@@ -1,0 +1,112 @@
+[
+ {
+  "url": "https://www.linkedin.com/posts/cerebras-systems_today-were-announcing-a-multi-year-collaboration-activity-7533530758305554432-vfKm",
+  "author": "Cerebras",
+  "headline": "133,811 followers",
+  "posted": "2026-12-01T16:47:56.767Z",
+  "text": "Today we're announcing a multi-year collaboration to pair NVIDIA GPUs with Cerebras systems. \n\nBusinesses increasingly rely on AI agents, which require frontier-level intelligence and real-time responses. Ultrafast inference is changing from a luxury to a requirement, so the world is going to need a lot more of it.\n\nCollaborating with NVIDIA lets us bring ultrafast inference to data centers around the world, at a lower cost per token.\n\nIn our first multi-silicon design, NVIDIA GB300 NVL72 racks process the prompt and Cerebras CS-3 systems generate the answer.\n\nIt arrives in Cerebras Cloud by end of year, and customers have already begun deployments in their own data centers.\n\nThis is just the start.\n\nhttps://lnkd.in/eQkdixdM",
+  "comments": [
+   {
+    "author": "Stephen T.",
+    "text": "Stanislav Funiak  👍"
+   },
+   {
+    "author": "Jett C.",
+    "text": "Congratulations 🎊"
+   },
+   {
+    "author": "Nikolai Braun",
+    "text": "Nobody saw this happening \n\nCongrats"
+   },
+   {
+    "author": "Steven G.",
+    "text": "Great news Cerebras team! Can't wait to see the new NVIDIA GPU collaboration when the news it's released and capabilities that it can do. Inference is all I think about with faster models  ⚡"
+   },
+   {
+    "author": "Alexander Likhachev",
+    "text": "Great job 👏"
+   },
+   {
+    "author": "Nebulai",
+    "text": "Pairing NVIDIA GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for decode is a clever division of labor. Agents need frontier level intelligence and real time responses, and no single piece of silicon has to do everything alone. We are glad to see this collaboration aim for ultrafast inference in data centers around the world, with customer deployments already beginning. The multi silicon approach feels like a sign of a maturing market, where fit matters as much as raw speed."
+   },
+   {
+    "author": "Jorge Sebastiao",
+    "text": "Amazing congratulations 🙏🤝"
+   },
+   {
+    "author": "Natalia Peña, MBA",
+    "text": "Exciting news! Congratulations to both companies!"
+   },
+   {
+    "author": "Bin Yang",
+    "text": "Congratulations!"
+   },
+   {
+    "author": "Thien Ooi",
+    "text": "The implication and rationale is that prefill and decode have fundamentally different computational characteristics."
+   },
+   {
+    "author": "David L.",
+    "text": "Great partnership 🚀"
+   },
+   {
+    "author": "Yael Méndez",
+    "text": "#ZEITGEIST"
+   },
+   {
+    "author": "Kartik M.",
+    "text": "Disagg"
+   },
+   {
+    "author": "Joe Barsoian",
+    "text": "Congratulations Andrew, Bob, and the entire Cerebras community."
+   },
+   {
+    "author": "Abijith R A",
+    "text": "Different strengths, one goal. Exciting to watch."
+   },
+   {
+    "author": "Shashank Mishra",
+    "text": "Great collabb"
+   },
+   {
+    "author": "Shun Y.",
+    "text": "Congratulations"
+   },
+   {
+    "author": "James Lanning",
+    "text": "CUDA!"
+   },
+   {
+    "author": "Navneeta Deo",
+    "text": "Incredible growth story in a very short time Cerebras"
+   },
+   {
+    "author": "Ömer Akın",
+    "text": "The point that ultrafast inference is moving from luxury to requirement really resonates. For anything customer-facing like voice, a response that lags by a second feels broken, so speed is part of the product."
+   }
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7533409846864482304-LWEG",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-01T06:01:11.479Z",
+  "text": "Micron says 75% of its 2027 memory supply is already sold. 2027 hasn't started yet.\n\nIts CEO, speaking in Austin on 18 Nov, said 2027 and 2028 will be \"even tighter\" than this year.\n\nTwo things I noticed:\n\n1. Micron has 26 strategic customer agreements. Many run five years and are take-or-pay: the customer pays even if it skips delivery.\n\n2. Those deals carry $32bn in upfront cash and financial commitments, mostly cash deposits.\n\nMost AI chip talk is about GPUs. Memory now looks like the tighter part of the supply chain.\n\nFor anyone in the GCC planning AI compute for 2027, most of Micron's output for that year is already spoken for.\n\nIf you're building compute here, when did memory move onto your planning list?\n\nSources: Micron CEO remarks, TomorrowX Summit (18 Nov 2026), via 24/7 Wall St and Yahoo Finance; Reuters\n#VentureCapital #GCC #SaudiArabia #AI #Semiconductors",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_omans-fund-backs-robot-labs-megarobos-activity-7533047426933284865-VbbC",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-11-30T06:01:03.834Z",
+  "text": "Oman's sovereign wealth fund has joined a nearly $200m round for a company whose robots run lab experiments for AI. The slides show what it does.\n\nMegaRobo, a Beijing lab-automation company, announced the round on 19 Nov:\nRound: nearly $200m\nRaised so far: about $600m, the company says\nCustomers: more than 500, mostly drug makers, biotech firms and research labs\n\nTwo things:\n\n1. The product is the lab. An AI plans a test, robots run it, and the result picks the next test.\n\n2. It plans to expand into the Middle East, among other regions.\n\nOn 25 Nov I wrote about $5bn going into an AI drug company before any trial data. Platforms like that need results from real experiments, and MegaRobo sells the labs that produce them.\n\nIf you work in a lab here, would you send experiments to a robot lab or build your own?\n\nSources: The Next Web; Oman Observer (19 Nov 2026)\n#VentureCapital #GCC #SaudiArabia #AI #LifeSciences #Robotics",
+  "comments": [
+   {
+    "author": "龚羽晗",
+    "text": "The build-or-send question is a good one. I’d want to compare how quickly a lab can revise an experiment in each model, as well as the time it takes to get the first result back."
+   }
+  ]
+ }
+]
