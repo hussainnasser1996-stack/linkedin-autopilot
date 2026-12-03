@@ -53,7 +53,7 @@
   - Government-related entities: 117 deals (20% of volume), $63.9bn (77% of value) — EY (primary)
   - Published 11 Nov; it's the latest reporting period. Moonton is already used, so mention it only as context.
 - Card: bars — MENA outbound M&A value: 9M 2025 $28.6bn vs 9M 2026 $57.5bn
-- Status: open
+- Status: used 2026-12-04
 
 ### 4. Micron says 75% of its 2027 memory supply is already sold · Pillar 1 · Score 21/25 · Use: any day (before Marvell results 1 Dec works well)
 - Angle: The tightest part of the AI chip supply chain right now is memory, not GPUs. GCC compute buyers planning 2027 capacity are competing for chips already spoken for.
