@@ -1,0 +1,14 @@
+{
+  "type": "bars",
+  "lang": "ar",
+  "eyebrow": "الاستحواذات · الشرق الأوسط وشمال أفريقيا",
+  "title": "57.5 مليار دولار للاستحواذات الخارجية.",
+  "highlight": "نحو ضعف الفترة نفسها من 2025.",
+  "bars": [
+    {"label": "الخارجية 2026", "value": 57.5, "display": "57.5", "highlight": true},
+    {"label": "الخارجية 2025", "value": 28.6, "display": "28.6"},
+    {"label": "الداخلة 2026", "value": 3.4, "display": "3.4"}
+  ],
+  "bars_caption": "مليار دولار · أول 9 أشهر من كل عام",
+  "sources": "EY MENA M&A Insights, 9M 2026 (11 Nov 2026)"
+}
