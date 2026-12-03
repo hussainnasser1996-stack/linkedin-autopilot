@@ -222,3 +222,16 @@
 2026-12-02 | Thomas Allgeyer | https://www.linkedin.com/posts/thomas-allgeyer_the-headline-price-is-only-the-first-number-activity-7533440097896058880-fno4
 2026-12-02 | Siddesh Mayenkar | https://www.linkedin.com/posts/siddeshmayenkar_mergersandacquisitions-gcc-uae-activity-7533408436798230528-GTCg
 2026-12-02 | André Schütt | https://www.linkedin.com/posts/andreschutt_privateequity-mergersandacquisitions-buyandbuild-activity-7533428534413918208-CNHw
+2026-12-03 | Ayman Ismail Abouhend | https://www.linkedin.com/posts/aiabouhend_cio-note-activity-7533816702099324928-mN48
+2026-12-03 | Mazen Kojok | https://www.linkedin.com/posts/activity-7533955169152102401-u7f4
+2026-12-03 | PharmaBoard Advisory | https://www.linkedin.com/posts/pharmaboardadvisory_pharmaboard-advisory-pharma-ma-advisory-activity-7533847536504049664--fQr
+2026-12-03 | Philipp Robeck | https://www.linkedin.com/posts/philipprobeck_tasheel-finance-enters-first-revolving-securitization-activity-7533802405587775489-tTj8
+2026-12-03 | Saudi Venture Capital and Private Equity Association | https://www.linkedin.com/posts/saudi-venture-capital-and-private-equity-association_saudi-venture-funding-reached-172b-in-2025-activity-7533837875273060352-4n9Q
+2026-12-03 | Brett Story | https://www.linkedin.com/posts/brettstory_q3-2026-ma-report-megadeals-cooled-smaller-activity-7534052781738098688-u_BI
+2026-12-03 | Ashwin Binwani | https://www.linkedin.com/posts/alphabinwanicapital_malaysias-employees-provident-fund-activity-7533887672474349568-Gyyw
+2026-12-03 | Venture Connections | https://www.linkedin.com/posts/vceurop_venturecapital-spacetech-europeaninnovation-activity-7533813622402220032-PVnF
+2026-12-03 | Pareekh Jain | https://www.linkedin.com/posts/pareekhjain_accenture-iav-and-tcs-mhp-were-similar-transactions-activity-7533839964464226304-kn1F
+2026-12-03 | Marcus Coleman | https://www.linkedin.com/posts/marc-coleman55_asset-purchases-vs-equity-purchases-the-activity-7534046800945643520-TApf
+2026-12-03 | Africa Capital Digest | https://www.linkedin.com/posts/africa-capital-digest_privateequity-africa-mena-activity-7534091726257434624-hiSb
+2026-12-03 | Fladgate LLP | https://www.linkedin.com/posts/fladgateunlimitedpartnership_ma-trend-analysis-qa-with-gerald-edelman-activity-7533861398360027136-ZQWX
+2026-12-03 | StartUps Bank | https://www.linkedin.com/posts/startups-bank_startups-venturecapital-mena-activity-7533883229595009024-QsTg
