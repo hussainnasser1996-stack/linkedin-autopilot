@@ -22,3 +22,5 @@ Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/
 
 ## Sources
 - EY MENA M&A Insights 9M 2026, press release 11 Nov 2026 (primary, re-opened 3 Dec): https://www.ey.com/en_kw/newsroom/2026/11/mena-records-us-83-5b-in-m-a-value-across-572-transactions-in-9m-2026
+
+Buffer post id (scheduled by GitHub Action): 6b10ce3fd3dcc50e950679a1 · status draft
