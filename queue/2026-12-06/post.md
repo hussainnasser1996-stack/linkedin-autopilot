@@ -47,3 +47,5 @@ Pre-Humanizer caption: queue/2026-12-06/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads; §8 zero em/en dashes; §19 no bold.
 Facts re-checked: 80%, 20%, GIC, Kuwait Investment Authority, 27 Nov, Dublin/Frankfurt/London/Paris, "fully contracted portfolio", price undisclosed, Q1 2027. Card figures equal caption.
 Hard rules: no CFA, no Singular Link/Revival Lab, no job-search wording, no politics/geopolitics, sovereign funds named neutrally, no country comparison, no emojis/hype. Words: 148. Company tags: none (not in linkedin_orgs).
+
+Buffer post id (scheduled by GitHub Action): 6b121fa35d26d3b54cf52870 · status scheduled
