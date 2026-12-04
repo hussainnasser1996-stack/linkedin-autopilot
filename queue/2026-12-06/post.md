@@ -1,6 +1,6 @@
 # 2026-12-06 — Wren House buys GIC's 80% of Equinix xScale Europe
 
-Pillar: Gulf capital & venture building · Card: compare · Mode: auto · Buffer post id: pending
+Pillar: Gulf capital & venture building · Card: compare · Mode: auto · Buffer post id: 6b121fa35d26d3b54cf52870
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-06-wren-house-xscale.png
 
 ## Caption
