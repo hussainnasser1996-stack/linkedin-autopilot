@@ -235,3 +235,15 @@
 2026-12-03 | Africa Capital Digest | https://www.linkedin.com/posts/africa-capital-digest_privateequity-africa-mena-activity-7534091726257434624-hiSb
 2026-12-03 | Fladgate LLP | https://www.linkedin.com/posts/fladgateunlimitedpartnership_ma-trend-analysis-qa-with-gerald-edelman-activity-7533861398360027136-ZQWX
 2026-12-03 | StartUps Bank | https://www.linkedin.com/posts/startups-bank_startups-venturecapital-mena-activity-7533883229595009024-QsTg
+2026-12-04 | Sam Marchant | https://www.linkedin.com/posts/sam-marchant_mena-startups-vc-activity-7534187259743637522-mJN1
+2026-12-04 | Nour El-Shaeri | https://www.linkedin.com/posts/nour-el-shaeri-010bb8142_founders-should-build-defensible-economics-activity-7534126834171461632-V91A
+2026-12-04 | Startup Scene ME | https://www.linkedin.com/posts/startup-scene-me_saudi-adtech-startup-nitx-raises-4-million-activity-7534225186825433088-fN8L
+2026-12-04 | AraGeek | https://www.linkedin.com/posts/arageek-com_mergersandacquisitions-privateequity-saudiarabia-activity-7534173787194515457-D55z
+2026-12-04 | Thomas Allgeyer | https://www.linkedin.com/posts/thomas-allgeyer_european-vc-is-on-track-for-81b-this-year-activity-7534166113006448640-GTv3
+2026-12-04 | Startup Researcher | https://www.linkedin.com/posts/startup-researcher_privatemarkets-structuredproducts-wealthmanagement-activity-7534288919186563072-KEsC
+2026-12-04 | Argaam Investments | https://www.linkedin.com/posts/argaam-fz-llc_how-can-saudi-arabia-build-a-startup-ecosystem-activity-7534302537227726848-blOC
+2026-12-04 | Loai Bataineh | https://www.linkedin.com/posts/bataineh_aepaesaelaebaewaepaeqabraepaesaewaesaeyaeuaeyaer-activity-7534228136834764800-5rMI
+2026-12-04 | OilPrice.com | https://www.linkedin.com/posts/oilprice-com_saudi-arabias-non-oil-economy-shows-signs-activity-7534198566672793601-JI4Y
+2026-12-04 | Daisy Zhao | https://www.linkedin.com/posts/daisy-zhao-468157141_sabic-aequitavelogy-europeanchemicals-activity-7534187189375500288-nVyb
+2026-12-04 | Peyman Parsi | https://www.linkedin.com/posts/peymanparsi-scale_uae-gcc-duediligence-activity-7534127867060944896-0QwT
+2026-12-04 | Francisco Javier Matos | https://www.linkedin.com/posts/francisco-javier-matos-536702405_catolicaconsultinglinked-privateequity-managementconsulting-activity-7534318919654842368-bbyd
