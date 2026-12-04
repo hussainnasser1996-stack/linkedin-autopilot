@@ -73,7 +73,7 @@
   - Close expected Q1 2027; price not disclosed — MLQ.ai (confirmed by Wisevoter). Don't use the September "~€700m" talks figure.
   - No Equinix or KIA release found as of 27 Nov: phrase as "reported".
 - Card: compare — "Before: GIC 80% · Equinix 20%" vs "After: Wren House 80% · Equinix 20%"
-- Status: open
+- Status: used 2026-12-06
 
 ### 6. AI-native drugs pass Phase II at 45% vs 29% for the industry · Pillar 4 · Score 20/25 · Use: any day
 - Angle: The first real clinical signal for AI drug discovery, on a small sample. That matters for where Gulf life-science money and the Riyadh and Abu Dhabi trial build-outs aim. Keep the sample-size caveat in the post.

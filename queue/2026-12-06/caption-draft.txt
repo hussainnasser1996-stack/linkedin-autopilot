@@ -1,0 +1,18 @@
+Kuwait's Wren House is buying 80% of Equinix's European hyperscale data centres — not new builds, but sites that are already full.
+
+Wren House, the infrastructure arm of the Kuwait Investment Authority, agreed to buy GIC's 80% of the xScale joint venture, reported on 27 Nov.
+
+Two things stand out:
+
+1. Equinix keeps 20% and keeps running the sites in Dublin, Frankfurt, London and Paris. Only the money partner changes.
+
+2. Wren House's CEO calls it a "fully contracted portfolio". The buyer is paying for signed leases, not construction risk.
+
+The price wasn't disclosed. Closing is expected in Q1 2027.
+
+This is the real story: Gulf capital is moving into AI infrastructure at the stage where cash flows are known.
+
+When Gulf investors back data centres, would you rather buy built and leased, or build from scratch?
+
+Sources: DatacenterDynamics via MLQ.ai, Middle East AI News (27-29 Nov 2026)
+#VentureCapital #GCC #SaudiArabia #DataCenters #AI #Infrastructure
