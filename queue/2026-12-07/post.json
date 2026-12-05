@@ -1,0 +1,8 @@
+{
+  "channel_id": "6b05cb9e8541f09ecb8d5c0c",
+  "text": "The rent on Nvidia's H100 rose 29.6% in a year. The slides show how it got there.\n\nOn Silicon Data's index, the average was $2.07 per GPU-hour in Q3 2025 and $2.69 in Q3 2026. On 10 Nov it hit $3.06, the highest since at least January 2025.\n\nTwo things:\n\n1. Older chips are holding up too. The A100 averaged $1.62 in Q3 2026, up 14.2% on a year earlier.\n\n2. A second index, Ornn, settled the H100 at $2.92 on 3 Dec. Different method, similar level.\n\nFor anyone building GPU clouds in the Gulf, this rental price is the line the business plan rests on.\n\nWhat I'll watch: whether H100 rents hold as more B200 capacity comes online.\n\nWhat rate would you plan on for 2027?\n\nSources: Silicon Data (16 Nov 2026); Ornn (3 Dec 2026)\n#VentureCapital #GCC #SaudiArabia #AI #DataCenters",
+  "document_url": "https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/docs/2026-12-07-h100-rents-up.pdf",
+  "document_title": "H100 rents rose 29.6% in a year",
+  "thumbnail_url": "https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-07-h100-rents-up-cover.png",
+  "due_at": "2026-12-07T06:00:00.000Z"
+}

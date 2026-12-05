@@ -1,0 +1,18 @@
+{
+  "title": "H100 rents rose 29.6% in a year",
+  "sources": "Silicon Data H100 and A100 rental indexes (16 Nov 2026); Ornn OCPI-H100 index (settled 3 Dec 2026)",
+  "slides": [
+    {"type": "cover", "eyebrow": "AI compute · GPU rents", "title": "H100 rents rose 29.6% in a year.", "highlight": "Older GPUs are getting dearer to rent.", "sub": "The numbers in 7 slides."},
+    {"type": "stat", "eyebrow": "Year on year", "number": "+29.6%", "label": "Average H100 rent, Q3 2026 vs Q3 2025", "note": "From $2.07 to $2.69 per GPU-hour on Silicon Data's H100 index."},
+    {"type": "bars", "eyebrow": "H100, $ per GPU-hour", "title": "The path on one index", "bars": [
+      {"label": "Q3 2025 average", "value": 2.07, "display": "$2.07"},
+      {"label": "Q3 2026 average", "value": 2.69, "display": "$2.69"},
+      {"label": "10 Nov 2026", "value": 3.06, "display": "$3.06", "highlight": true}]},
+    {"type": "stat", "eyebrow": "An older chip", "number": "$1.62", "label": "Average A100 rent per GPU-hour, Q3 2026", "note": "Up 14.2% on a year earlier, on Silicon Data's A100 index."},
+    {"type": "stat", "eyebrow": "A second index", "number": "$2.92", "label": "H100 SXM per GPU-hour on Ornn, settled 3 Dec", "note": "Different method, similar level."},
+    {"type": "points", "eyebrow": "Two things", "title": "Why I'm watching it", "points": [
+      "On 10 Nov the H100 index was at its highest since at least January 2025.",
+      "For GPU clouds being built in the Gulf, this rental price is the line the business plan rests on."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "Whether H100 rents hold as more B200 capacity comes online.", "question": "What rate would you plan on for 2027?"}
+  ]
+}

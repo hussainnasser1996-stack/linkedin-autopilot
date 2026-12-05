@@ -93,7 +93,7 @@
   - B200 settled at $9.64/GPU-hr on 27 Nov — Ornn (single index; phrase as reported)
   - Not back to back with #4 (pillar 1 twice in a row).
 - Card: bars — H100 $/GPU-hr: Q3 2025 $2.07 → Q3 2026 $2.69 → 10 Nov 2026 $3.06
-- Status: open
+- Status: used 2026-12-07
 
 ### 8. SDAIA's government cloud consolidates 274 data centres · Pillar 3 · Score 19/25 · Use: any day
 - Angle: Sovereign AI starts with data in one place. Constructive, neutral framing of a public programme: 560+ systems on the National Data Bank, one government cloud. No judgement on policy.
