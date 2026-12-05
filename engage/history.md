@@ -247,3 +247,15 @@
 2026-12-04 | Daisy Zhao | https://www.linkedin.com/posts/daisy-zhao-468157141_sabic-aequitavelogy-europeanchemicals-activity-7534187189375500288-nVyb
 2026-12-04 | Peyman Parsi | https://www.linkedin.com/posts/peymanparsi-scale_uae-gcc-duediligence-activity-7534127867060944896-0QwT
 2026-12-04 | Francisco Javier Matos | https://www.linkedin.com/posts/francisco-javier-matos-536702405_catolicaconsultinglinked-privateequity-managementconsulting-activity-7534318919654842368-bbyd
+2026-12-05 | Dr. Anuj Gupta | https://www.linkedin.com/posts/dranujgupta_saudihealthcare-vision2030-healthcareinvestment-activity-7534536271474495489-zL0N
+2026-12-05 | Jake Griffiths | https://www.linkedin.com/posts/jake-griffiths-0a14a212a_al-muhaidib-investment-office-the-private-activity-7534537767544983552-ZnLt
+2026-12-05 | Mohammad Uz-Zaman | https://www.linkedin.com/posts/mohammad-uz-zaman_a-private-investment-may-look-attractive-activity-7534594698510925825-1Bt7
+2026-12-05 | West Asia Watch | https://www.linkedin.com/posts/west-asia-watch_middleeast-capitalmarkets-saudiarabia-activity-7534709656183668738-XJWQ
+2026-12-05 | Oliver Kirkbright | https://www.linkedin.com/posts/oliver-kirkbright-92595a47_middle-east-investor-network-middle-east-activity-7534592155701620736-n-un
+2026-12-05 | Matchpoint Partners | https://www.linkedin.com/posts/matchpoint-partners-llc_matchpointpartners-matchpointinsights-crossborderma-activity-7534643298829975552-KqJc
+2026-12-05 | Alex Laird | https://www.linkedin.com/posts/alexlaird_sportsbusiness-sportstech-startups-activity-7534618658640297984-zCv0
+2026-12-05 | Waheed Aslam | https://www.linkedin.com/posts/waheedaslam_saudi-arabias-financial-sector-is-evolving-activity-7534553621879914496-4NR1
+2026-12-05 | Javier Selva | https://www.linkedin.com/posts/javier-selva-11351b29_deeptech-venturecapital-innovation-activity-7534745532842307584-Ksk0
+2026-12-05 | Private Markets Wire | https://www.linkedin.com/posts/privatemarketswire_privateequity-privatemarkets-energy-activity-7534527853565005824-8B23
+2026-12-05 | Builders in Fintech | https://www.linkedin.com/posts/buildersinfintech_stitch-the-south-african-payments-company-activity-7534579828725960704-h1hA
+2026-12-05 | Business Insider Africa | https://www.linkedin.com/posts/businessinsiderssa_south-african-electric-mobility-company-valternative-activity-7534556693138096128-wR7G
