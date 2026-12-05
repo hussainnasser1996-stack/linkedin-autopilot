@@ -24,3 +24,5 @@ What rate would you plan on for 2027?
 
 Sources: Silicon Data (16 Nov 2026); Ornn (3 Dec 2026)
 #VentureCapital #GCC #SaudiArabia #AI #DataCenters
+
+Buffer post id (scheduled by GitHub Action): 6b137162553e4aa09cdc426d · status scheduled
