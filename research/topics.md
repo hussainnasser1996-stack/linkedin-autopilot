@@ -1,170 +1,145 @@
-# Topic bank: week of 2026-11-29 (sweep run 2026-11-29T01:18Z)
+# Topic bank: week of 2026-12-06 (sweep run 2026-12-06T01:11Z)
 
 ## Calendar (next 7 days)
-- 2026-11-29: OPEC+ meeting of the seven voluntary-cut countries · Oil / Aramco · Macro · Impact H — https://www.opec.org/pr-detail/2033620-1-november-2026.html (no commentary on producer decisions; numbers only, neutral)
-- 2026-11-30: AWS re:Invent opens, Las Vegas (to 4 Dec; CEO keynote 1 Dec) · AWS / AI cloud · Industry · Impact M — https://aws.amazon.com/events/reinvent/
-- 2026-12-01: Marvell Q3 FY2027 results, call 1:30pm PT · AI semis · Earnings · Impact M — https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results
-- 2026-12-01: Black Hat MEA, Riyadh (1–3 Dec) · Saudi cyber / tech · Industry · Impact M — https://www.helpnetsecurity.com/event/black-hat-mea-2026/ (third-party listing; the official site didn't load, so confirm before posting on it)
+- 2026-12-07: Abu Dhabi Finance Week (7–10 Dec, ADGM, 75 events on 8 stages) · ADGM / GCC finance · Industry · Impact H — https://www.mediaoffice.abudhabi/en/economy/abu-dhabi-finance-week-2026-expands-programme-with-75-events-across-8-stages/
+- 2026-12-07: AD Ports last trading day on ADX before L'imad's compulsory acquisition (suspended from 8 Dec, payment by 14 Dec) · AD Ports / ADQ · Corporate · Impact H — https://enterpriseam.com/uae/2026/12/01/this-morning-limad-sets-the-clock-on-ad-ports-adx-exit-japan-to-make-space-to-store-more-emirati-crude/
+- 2026-12-08: GITEX World RobotiX, Expo City Dubai (8–11 Dec; GITEX Summit 7 Dec) · Robotics / humanoids · Industry · Impact M — https://roboticsandautomationnews.com/2026/11/15/gitex-global-to-showcase-latest-humanoid-robots-and-physical-ai-technologies-in-dubai/107161/
+- 2026-12-09: FOMC rate decision (meeting 8–9 Dec; SAMA usually acts the same day, but I couldn't find a SAMA source giving a date) · Fed / SAMA · Macro · Impact H — https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+- 2026-12-09: Broadcom Q4 and FY2026 results, after the US close · Broadcom / AI semis · Earnings · Impact H — https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026 (company release via Finviz; Broadcom IR returned 403)
+- 2026-12-09: Adobe Q4 and FY2026 results, after the US close · Adobe / AI software · Earnings · Impact M — https://finviz.com/news/428037/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026
+- 2026-12-09: Sanabil Accelerator by 500 Global, Batch 12 Demo Day (7 startups from 888 applicants) · Sanabil / Saudi VC · Industry · Impact M — https://www.wamda.com/2026/11/500-global-sanabil-investments-select-seven-startups-accelerators-12th-cohort
 - Notes:
-  - Kingdom of Gaming (was 1–3 Dec, Riyadh) is postponed to 2027, no date given. Don't post on it as live — https://wnhub.io/news/conferences/item-52574
-  - Saudi FY2027 budget: I couldn't find a date for the final statement. Pre-budget statement (30 Sep): spending SAR 1.392tn, revenue SAR 1.202tn.
-  - Microsoft Saudi Arabia East region: still "available in November 2026" per Microsoft; I couldn't find a go-live announcement as of 29 Nov. AWS Saudi region due December 2026 (https://www.middleeastainews.com/p/aws-confirms-december-2026-launch).
-  - 500 Global x Sanabil accelerator Batch 12 Demo Day on 9 Dec (https://www.wamda.com/2026/11/500-global-sanabil-investments-select-seven-startups-accelerators-12th-cohort).
-  - Just outside the window: Fed decision 9 Dec (SAMA usually follows the same day), Broadcom results 9 Dec, Emaar Development offer closes 10 Dec, HUMAIN full AI stack due 15 Dec.
-  - I couldn't find dated Tadawul IPO subscriptions or listings, sukuk issues, coverage-universe results or AGMs, MAGNiTT/Wamda/Dealroom reports, a SAMA October bulletin, GASTAT releases, a Saudi PMI date, or Salesforce/CrowdStrike results dates in the window.
+  - Just outside the window: Oracle Q2 FY27 expected 14 Dec (not formally confirmed, https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026); HUMAIN full AI stack due 15 Dec, incl. a 3T-parameter open-weight model (Arab News, as reported, https://www.arabnews.com/saudi-arabia/humain-ceo-unveils-december-ai-stack-rollout-humain-launch-plans-for-2027-3011422); Mubadala Capital fund's Kepler Weber tender auction 17 Dec (https://anba.com.br/en/mubadala-capital-invests-in-kepler-weber/); stc–HUMAIN agreement expiry around 18 Dec.
+  - AWS Saudi region: "on track to launch in December 2026", no day given (https://www.zawya.com/en/press-release/aws-to-launch-first-cloud-infrastructure-region-in-the-kingdom-of-saudi-arabia-by-december-2026-473490).
+  - Saudi 2027 budget statement already issued 24 Nov (pages didn't load, so no figures taken). OPEC+ has no meeting this week; 2027 targets deferred to June 2027.
+  - I couldn't find dated Tadawul IPO subscriptions or listings, AGMs, dividend dates or sukuk in the week, or release dates for GASTAT November CPI, the SAMA monthly bulletin, or MAGNiTT/Wamda reports. I couldn't find a gaming or esports conference in the region this week.
 
 ## Past events (outcomes)
-- 2026-11-25: Aramco Q3 base dividend payment date (SAR 0.3393/share, ~SAR 82.07bn). I couldn't find a report confirming payment (https://www.argaam.com/en/reports/company-dividend/63056)
-- 2026-11-23 to 24: Global Games Show Abu Dhabi. I couldn't find a post-event outcome report (https://tradefest.io/en/event/global-games-show-abu-dhabi-november-2026)
-- 2026-11-26: CIO Xchange Riyadh. I couldn't find an outcome report; another IDC page lists 10 Nov in AlUla (https://event.idc.com/event/idc-cio-xchange-saudi/)
-- 2026-11-24: Dell Q3 FY27 results: AI orders $60.2bn, AI server revenue $22.0bn, AI backlog $132.3bn (https://investors.delltechnologies.com/_assets/_ac8eb2555e5a0153972bd8852ad15163/delltechnologies/db/3595/34778/prepared_remarks/Q3_FY27_Prepared_Remarks.pdf)
-- 2026-11-19: Anthropic first day on Nasdaq: close $97.17, +17.1% on the $83 IPO price; MGX told Bloomberg its unrealised gain was ~$20bn at that close (https://www.thenationalnews.com/future/technology/2026/11/20/mgx-anthropic-ipo-adif/)
-- 2026-11-18: GTA VI launch: Take-Two estimates $3.79bn day-one retail sales (https://www.pocketgamer.biz/gta-6-generates-379bn-in-day-one-sales-to-become-the-biggest-entertainment-launch-in-history/)
-- Savvy–Moonton: China's SAMR approval published 6 Nov. I still couldn't find a closing announcement (https://www.pocketgamer.biz/china-approves-savvy-games-groups-moonton-acquisition)
-- Microsoft Saudi Arabia East: due November 2026; no go-live found as of 29 Nov (https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/)
+- 2026-12-01: Marvell Q3 FY27 results — revenue $3.155bn (+52% YoY), data centre $2.65bn (84% of revenue), Q4 guide $3.9bn ±5%; proposed all-stock Lumentum deal filed (https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
+- 2026-11-30 to 12-04: AWS re:Invent — Trainium3SR inference system and Ergo, Amazon's first open-weights model (1.1T parameters). I couldn't find Saudi-related announcements (https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)
+- 2026-11-29: OPEC+ ministerial — policy unchanged, 2027 targets deferred to June 2027 (https://newsonair.gov.in/opec-keeps-oil-production-policy-unchanged-defers-decision-on-2027-targets-to-june/)
+- 2026-12-03: Saudi PMI (November) — 52.3, down from 54.0 in October (https://thenationalnews.com/business/2026/12/03/saudi-non-oil-growth-slows-to-weakest-since-april-as-export-demand-weakens)
+- 2026-12-01 to 03: Black Hat MEA Riyadh — I couldn't find a 2026 wrap-up; official site returned 403 (https://blackhatmea.com/)
+- 2026-11-25: Aramco Q3 base dividend (SAR 82.07bn) — payment scheduled from 25 Nov; I couldn't find a post-payment confirmation (https://decypha.com/en/news/details/Saudi-Aramco-greenlights-SAR-82bn-base-dividends-for-Q3-26/21584418?L=EN)
+- Microsoft Saudi Arabia East (due November) — I couldn't find a go-live announcement as of 6 Dec (https://news.microsoft.com/source/emea/2026/08/microsoft-announces-saudi-arabia-east-datacenter-region-will-be-available-in-november-2026/)
+- Savvy–Moonton — I still couldn't find a closing announcement (http://www.pocketgamer.biz/china-approves-savvy-games-groups-moonton-acquisition/)
 
 ## Candidates (ranked)
-### 1. GTA VI sells $3.79bn on day one, and a Saudi games group owns a piece · Pillar 7 · Score 22/25 · Use: any day
-- Angle: Savvy holds about 11m Take-Two shares, moved over from PIF in February. The biggest entertainment launch on record lands on a Saudi games portfolio. The number is retail spend, not Take-Two revenue, so say that.
+### 1. Saudi bank profits fall in October, the first monthly drop of 2026 · Pillar 5 · Score 23/25 · Use: any day (before the Fed on 9 Dec works well)
+- Angle: Nine months up, then one soft month. The year is still up about 4%. I'd watch funding costs and Q4 margins, not the headline. Neutral framing, no comment on policy, and no deposits angle (used in November).
 - Facts:
-  - $3.79bn day-one retail sales, Take-Two estimate through end of 19 Nov — Take-Two https://taketwointeractivesoftwareinc.gcs-web.com/news-releases/news-release-details/grand-theft-auto-vi-shatters-entertainment-box-office-records (primary, page blocked; confirmed by PocketGamer.biz https://www.pocketgamer.biz/gta-6-generates-379bn-in-day-one-sales-to-become-the-biggest-entertainment-launch-in-history/ and The Escapist https://www.escapistmagazine.com/take-two-estimates-gta-vi-hit-3-79-billion-in-day-one-retail-sales/)
-  - 32.5m units sold before release — The Escapist (confirmed by PocketGamer.biz)
-  - GTA V took $1bn at retail in its first 3 days (2013) — PocketGamer.biz (confirmed by The Escapist)
-  - PIF moved its ~11m-share Take-Two stake (just under $3bn) to Savvy — PocketGamer.biz https://www.pocketgamer.biz/saudi-arabias-pif-transfers-3bn-take-two-stake-to-savvy-games-group/ (single source opened; phrase as reported)
-- Card: compare — "GTA V: $1bn in 3 days" vs "GTA VI: $3.79bn on day 1"
-- Status: used 2026-12-03
-
-### 2. Tamara gets $400m of debt from MUFG and Standard Chartered · Pillar 5 · Score 22/25 · Use: any day
-- Angle: A Japanese bank lending in riyals against Saudi consumer receivables. Saudi fintech scale-ups now run on debt as much as equity, and that's a sign the local credit market is getting deeper.
-- Facts:
-  - $400m in asset-backed facilities, 23 Nov 2026 — Wamda https://www.wamda.com/2026/11/tamara-expands-debt-financing-facilities-400-million-global-banks (confirmed by MEED https://www.meed.com/saudi-fintech-tamara-secures-400m-financing and Entrepreneur ME https://mena.entrepreneur.com/business-news/saudi-fintech-tamara-secures-us400-million-in-financing-from-mufg-and-standard-chartered)
-  - MUFG: SAR 749m (~$200m) Shariah-compliant riyal securitisation; Standard Chartered: $200m expansion of the existing USD facility — Wamda (confirmed by MEED)
-  - Tamara says it's the first riyal securitisation from an international bank to a regional fintech — Wamda (company claim; say "Tamara says")
-  - 26m+ customers, 160,000+ merchants — Wamda (confirmed by Entrepreneur ME; company-reported)
-  - Context: Sept 2025 facility of up to $2.4bn (Goldman Sachs, Citi, Apollo funds) — Arab News https://www.arabnews.com/node/2615390/business-economy (confirmed by Tamara https://tamara.co/en-ae/blog-post/tamara-secures-up-to-2-4-billion-dollar-facility)
-- Card: bars — MUFG SAR facility ~$200m + Standard Chartered $200m = $400m
-- Status: used 2026-12-02
-
-### 3. MENA outbound M&A doubles to $57.5bn in nine months · Pillar 10 · Score 21/25 · Use: any day
-- Angle: The UAE and Saudi now send more deal money out than they bring in, and government-related entities write most of the cheques. Read it like a deal modeller: few buyers, very large tickets.
-- Facts:
-  - MENA M&A $83.5bn across 572 deals in 9M 2026, +21% vs $69.2bn — EY https://www.ey.com/en_kw/newsroom/2026/11/mena-records-us-83-5b-in-m-a-value-across-572-transactions-in-9m-2026 (primary)
-  - Outbound: 164 deals, $57.5bn, up from $28.6bn; UAE + KSA $46.5bn across 129 deals — EY (primary)
-  - Government-related entities: 117 deals (20% of volume), $63.9bn (77% of value) — EY (primary)
-  - Published 11 Nov; it's the latest reporting period. Moonton is already used, so mention it only as context.
-- Card: bars — MENA outbound M&A value: 9M 2025 $28.6bn vs 9M 2026 $57.5bn
-- Status: used 2026-12-04
-
-### 4. Micron says 75% of its 2027 memory supply is already sold · Pillar 1 · Score 21/25 · Use: any day (before Marvell results 1 Dec works well)
-- Angle: The tightest part of the AI chip supply chain right now is memory, not GPUs. GCC compute buyers planning 2027 capacity are competing for chips already spoken for.
-- Facts:
-  - 75% of 2027 supply committed; 26 strategic customer agreements, many 5-year take-or-pay — 24/7 Wall St https://247wallst.com/investing/2026/11/19/microns-ceo-says-2027-and-2028-will-be-even-tighter-than-this-year/ (confirmed by https://finance.biggo.com/news/d4be91cf-8374-4c52-a3e1-4d69d8d15423)
-  - $32bn in prepayments and binding commitments — 24/7 Wall St (confirmed by https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/micron-locks-in-32-billion-of-customer-commitments-as-2027-capacity-nears-sellout/70546415)
-  - CEO Mehrotra: 2027 and 2028 "even tighter" than 2026, TomorrowX Summit, Austin, 18 Nov — 24/7 Wall St (confirmed by Yahoo Finance https://finance.yahoo.com/markets/stocks/articles/micron-ceo-says-2027-2028-145231495.html)
-  - CEO remarks, not an IR release: phrase "Micron's CEO said".
-- Card: bars — 2027 supply: committed 75% vs open 25%
-- Status: used 2026-12-01
-
-### 5. Kuwait's Wren House buys GIC's 80% of Equinix's European data centres · Pillar 8 · Score 20/25 · Use: any day
-- Angle: Gulf capital abroad, going into built, fully contracted AI and cloud capacity in four European cities rather than new builds. One sovereign investor buying out another, with the operator staying in.
-- Facts:
-  - Wren House (Kuwait Investment Authority's infrastructure arm) buys GIC's 80% of the xScale Europe JV; Equinix keeps 20% and operates — reported by DatacenterDynamics, via MLQ.ai https://mlq.ai/news/kuwait-backed-wren-house-buys-gics-80-stake-in-equinixs-xscale-jv/ (confirmed by Wisevoter https://wisevoter.com/world/2026/11/27/wren-house-acquires-gic-xscale-data-center-stake; DCD original https://www.datacenterdynamics.com/en/news/kuwait-wealth-fund-backed-investment-firm-purchases-gics-majority-stake-in-xscale/ blocked)
-  - Dublin, Frankfurt, London, Paris; "fully contracted portfolio" (Wren House CEO) — MLQ.ai (confirmed by Wisevoter)
-  - Close expected Q1 2027; price not disclosed — MLQ.ai (confirmed by Wisevoter). Don't use the September "~€700m" talks figure.
-  - No Equinix or KIA release found as of 27 Nov: phrase as "reported".
-- Card: compare — "Before: GIC 80% · Equinix 20%" vs "After: Wren House 80% · Equinix 20%"
-- Status: used 2026-12-06
-
-### 6. AI-native drugs pass Phase II at 45% vs 29% for the industry · Pillar 4 · Score 20/25 · Use: any day
-- Angle: The first real clinical signal for AI drug discovery, on a small sample. That matters for where Gulf life-science money and the Riyadh and Abu Dhabi trial build-outs aim. Keep the sample-size caveat in the post.
-- Facts:
-  - Phase II success: AI-native programmes 45% vs BIO benchmark 29% — Oliver Wyman https://www.oliverwyman.com/our-expertise/perspectives/health/2026/oct/biopharma-ai-drug-development-challenges.html (primary; also PYMNTS https://www.pymnts.com/news/artificial-intelligence/2026/ai-drug-developers-post-higher-trial-success-as-deals-hit-46-billion/)
-  - Sample: 46 Phase II programmes, about half still running — Oliver Wyman (primary)
-  - AI drug-discovery licensing commitments: $12bn (2024), $43bn (2025), $46bn (H1 2026) — Oliver Wyman (primary; also PYMNTS)
-  - Report from October (data to June 2026), covered by the press 23 Nov. Don't overlap the 25 Nov Isomorphic post: no funding-round angle.
-- Card: bars — Phase II success rate: AI-native 45% vs industry 29%
+  - October 2026 pre-zakat profit SAR 7.46bn vs SAR 8.24bn in October 2025 (-9.5%) — Argaam (SAMA data) https://www.argaam.com/en/stats-report-bank-sama/3/63639 (confirmed by Okaz/Al Eqtisadiah via Matrix News https://web.matrixnews.in/news/t27ldefswg3aq/saudi-banks-october-profits-fall-9-percent-as-deposit-costs-rise)
+  - September 2026 SAR 9.99bn, so October is -25.4% month on month — Argaam (confirmed by Matrix News)
+  - Jan–Sep 2026 each month up YoY; October is the first decline — Argaam monthly table (SAMA data, primary-derived)
+  - 10M 2026 about SAR 88.9bn, +4.1% — Argaam table (confirmed by Al Eqtisadiah via Matrix News)
+  - 3M SAIBOR 5.46% in October vs 5.01% in September — Al Eqtisadiah via Matrix News (single source; phrase as reported)
+- Card: bars — monthly profit 2026: Jul 8.52, Aug 9.01, Sep 9.99, Oct 7.46 (highlight) vs Oct 2025 8.24 (SAR bn)
 - Status: open
 
-### 7. H100 rents are going up, not down · Pillar 1 · Score 19/25 · Use: on/after 2026-11-30 (re:Invent week)
-- Angle: Older GPUs are getting more expensive to rent, 3 years after launch. For GCC GPU clouds, that's the price line their business plans rest on.
+### 2. Saudi data-centre capacity: 68MW in 2021, 467MW now · Pillar 2 · Score 22/25 · Use: any day
+- Angle: Capacity went up about 7x in five years. The gigawatt plans are the next step, and power, cooling and transformers decide the pace. That's where suppliers and lenders get in. Use only the confirmed live-capacity series; sources disagree on the 2030 target.
 - Facts:
-  - Silicon Data H100 index: Q3 2026 average $2.69/GPU-hr, +29.6% from $2.07 in Q3 2025 — Silicon Data https://www.silicondata.com/blog/hopper-ampere-gpu-rents-coreweave-repricing (primary)
-  - $3.06/GPU-hr on 10 Nov 2026 — Silicon Data (primary; independent check: Ornn index settled H100 SXM at $3.07 on 27 Nov, https://data.ornn.com/)
-  - B200 settled at $9.64/GPU-hr on 27 Nov — Ornn (single index; phrase as reported)
-  - Not back to back with #4 (pillar 1 twice in a row).
-- Card: bars — H100 $/GPU-hr: Q3 2025 $2.07 → Q3 2026 $2.69 → 10 Nov 2026 $3.06
-- Status: used 2026-12-07
-
-### 8. SDAIA's government cloud consolidates 274 data centres · Pillar 3 · Score 19/25 · Use: any day
-- Angle: Sovereign AI starts with data in one place. Constructive, neutral framing of a public programme: 560+ systems on the National Data Bank, one government cloud. No judgement on policy.
-- Facts:
-  - 560+ government systems integrated into the National Data Bank — Ajel https://ajel.sa/local/e87i397l9 (confirmed by Makkah Newspaper https://makkahnewspaper.com/article/1637397 and News50 https://news50.sa/tech/sdaia-achievements-digital-transformation-saudi-arabia/)
-  - "Deem" government cloud: more than SAR 6.7bn in savings/financial impact, serving 215 government entities — Ajel (confirmed by Makkah and News50; wording differs, so say "savings/financial impact")
-  - 274 data centres consolidated; 83+ cloud services — Makkah Newspaper (single source; phrase as reported)
-- Card: bars — 560 systems merged · 215 entities on Deem · 274 data centres consolidated
+  - Operational capacity 68MW (2021), 440MW (2025), 467MW (Q1 2026), per the minister — Arab News, 5 Dec https://www.arabnews.com/eye-on-ai/saudi-arabias-ai-race-puts-power-infrastructure-to-the-test-3015208 (confirmed by vision2030.ai citing MCIT https://vision2030.ai/analysis/saudi-data-centre-capacity-megawatts/)
+  - 2030 target: 3GW per Arab News vs about 1.5GW per vision2030.ai — conflicting; don't put a target on the card
+  - Oxagon: HUMAIN/DataVolt 100MW within a 360MW first phase, initial capacity 2028 — Arab News (confirmed by Zawya https://www.zawya.com/en/business/ai-shaping-digital-future/saudi-ai-firms-humain-datavolt-partner-for-data-center-on-kingdoms-red-sea-coast-472918)
+  - Cooling can take 35–40% of data-centre power in 45–50C summers (KAUST) — Arab News (single source; phrase as reported)
+- Card: bars — Saudi live data-centre capacity: 2021 68MW · 2025 440MW · Q1 2026 467MW
 - Status: open
 
-### 9. Sharjah plans a 400MW data-centre complex in Kalba · Pillar 2 · Score 18/25 · Use: any day
-- Angle: Another GCC emirate is zoning land and power for data centres from the start. Put the 400MW next to global capacity so readers see the scale. No comparison between GCC countries.
+### 3. Marvell: data centre is now 84% of revenue · Pillar 1 · Score 22/25 · Use: any day before Broadcom results (9 Dec)
+- Angle: AI chip money is spreading from GPUs to custom chips and optics. Gulf compute builders buy at those layers too. Read it as the warm-up to Broadcom on 9 Dec.
 - Facts:
-  - Master plan approved for a data-centre complex with a 400MW target capacity, 19 Nov 2026 — Gulf Today https://www.gulftoday.ae/news/2026/11/19/sultan-bin-ahmed-approves-kalba-comm-tech-free-zone-master-plan (confirmed by MEED https://www.meed.com/sharjah-plans-400mw-data-centre-complex-in-kalba)
-  - 285,000 sqm site, six combinable plots, two dedicated power-station sites — Gulf Today (confirmed by MEED)
-  - Global data-centre capacity ~103GW now, ~200GW by 2030 (JLL) — The National https://www.thenationalnews.com/news/uae/2026/11/20/will-demand-for-data-centres-continue-growing-amid-the-ai-boom/ (single source; phrase as reported)
-- Card: compare — "Kalba: 400MW target, 2 power-station sites" vs "World: ~103GW today, ~200GW by 2030 (JLL)"
+  - Revenue $3.155bn, +52% YoY — Marvell https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction (primary; also 247 Wall St https://247wallst.com/cards/marvell-technology-q3-2027-earnings-mrvl-01m8ss1pn82m1rfr39r7bnsxjy)
+  - Data centre $2.650bn, +75% YoY, 84% of revenue — Marvell (primary; confirmed by 247 Wall St)
+  - Q4 guide $3.90bn ±5% — Marvell (primary)
+  - All-stock Lumentum deal, targeted to close by end-2027 — Marvell (primary)
+- Card: bars — Q3 revenue split: data centre $2.65bn vs everything else $0.50bn; or Q3 $3.155bn vs Q4 guide $3.90bn
 - Status: open
 
-### 10. Wacom goes private in a ¥136.6bn management buyout · Pillar 10 · Score 18/25 · Use: any day (not back to back with #3)
-- Angle: Read the structure. The CEO reinvests, and Samsung tenders its stake and then rolls it back in. The sponsor keeps the strategic customer inside the deal. Creator and games hardware read-across.
+### 4. AD Ports goes private: last trading day 7 Dec at AED 6.25 · Pillar 10 · Score 22/25 · Use: on/after 2026-12-07
+- Angle: Read the mechanics like a deal modeller: voluntary offer, cross 90%, then squeeze out the last 1%. The premium depends on the base you pick. Neutral, process-only tone; nothing on the buyer beyond the facts.
 - Facts:
-  - ¥1,030/share tender offer via MBK Partners vehicle with CEO Nobutaka Ide; board in favour, 20 Nov — Seoul Economic Daily https://en.sedaily.com/business/2026/11/21/mbk-moves-to-take-japans-wacom-private-in-900-million-deal (confirmed by MLQ.ai https://mlq.ai/news/mbk-partners-backs-a-1030-a-share-buyout-to-take-wacom-private-valuing-the-pen-maker-at-about-137-billion/ and TipRanks https://www.tipranks.com/news/company-announcements/wacom-board-supports-management-buyout-tender-offer)
-  - Deal value ~¥136.6bn — Seoul Economic Daily (confirmed by MLQ.ai, "about ¥137bn")
-  - Premium: 49.9% vs the ¥687 close on 19 Nov (https://specialsitsdigest.com/going-private/), ~55% vs ¥665 (Seoul Economic Daily). Name the reference date or say "roughly 50–55%".
-  - Samsung tenders its 6.32% and reinvests for ~6.3% — Seoul Economic Daily (single source; phrase as reported)
-  - Tender launch planned Feb 2027 — Seoul Economic Daily (single source)
-- Card: compare — "Offer: ¥1,030" vs "Close on 19 Nov: ¥687 (+49.9%)"
+  - AED 6.25/share cash; stake rose from 75.42% to 98.93%, remaining 1.07% acquired compulsorily — Gulf News https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997 (confirmed by Enterprise https://enterpriseam.com/uae/2026/12/01/this-morning-limad-sets-the-clock-on-ad-ports-adx-exit-japan-to-make-space-to-store-more-emirati-crude/)
+  - Last trading day 7 Dec, suspension from 8 Dec — Gulf News (confirmed by Enterprise)
+  - Premium 23% vs AED 5.10 close on 14 Aug, 25% vs 1-month VWAP, 31% vs 3-month VWAP — Gulf News (single source; phrase as reported)
+  - Settlement: 14 Dec per Gulf News and Enterprise, 22 Dec per AGBI (paywalled) — say "mid-December"
+- Card: bars — offer premium by base: last close 23% · 1M VWAP 25% · 3M VWAP 31%
 - Status: open
 
-### 11. Jada anchors a $33.4m Saudi–Greek B2B fund · Pillar 8 · Score 17/25 · Use: any day (not the same week as #5 back to back)
-- Angle: Two sovereign funds of funds, one Saudi and one Greek, back the same first-time fund that invests mainly in KSA and the UAE. It shows how a cross-border LP base gets built. Don't compare the close with the original target.
+### 5. Riyadh's driverless metro passes 331m journeys · Pillar 6 · Score 21/25 · Use: any day
+- Angle: Autonomy at scale is already running in Riyadh, on rails. Over 5m passengers a week is the demand base robotaxi and last-mile pilots can plug into.
 - Facts:
-  - $33.4m final close of Iliad Partners Tech Ventures Fund I, 25 Nov 2026 — Wamda https://www.wamda.com/2026/11/iliad-partners-announces-final-close-33-4-million-debut-vc-fund (single source; phrase as reported)
-  - LPs: Jada Fund of Funds (PIF), Hellenic Development Bank of Investments, Alpha Bank, Eurobank, National Bank of Greece, Piraeus Bank, GCC and European family offices — Wamda (Jada commitment confirmed by Wamda Dec 2023 https://www.wamda.com/2023/12/jada-fund-funds-invests-iliad-partners-tech-ventures-fund-i)
-  - Early-stage B2B software and AI, mainly KSA and UAE, selectively Greece; portfolio includes OTO, Penny, Qashio, Comfi, Balio — Wamda (single source)
-- Card: compare — "Saudi side: Jada (PIF), GCC family offices" vs "Greek side: HDBI, 4 Greek banks"
+  - 500m+ journeys in two years: metro 331m+, bus 189m, on-demand 1.15m — RCRC, 1 Dec https://www.rcrc.gov.sa/en/riyadh-public-transport-500-million-passengers-en/ (primary)
+  - 5m+ passengers a week; weekday metro ridership about 63% above weekends — RCRC (primary)
+  - Network: 6 lines, 85 stations, 176 km; metro service compliance 99.76% — RCRC (primary)
+- Card: bars — journeys by mode: Metro 331m · Bus 189m · On-demand 1.15m
 - Status: open
 
-### 12. Rockwell buys AGILOX and more than doubles its warehouse-robot business · Pillar 6 · Score 16/25 · Use: any day
-- Angle: Industrial incumbents are buying their way into mobile robots. For GCC industrial localisation and logistics hubs, the supplier list for factory automation is consolidating. No price was given, so the post is about scale.
+### 6. ADNOC's XRG takes 32% of a $51bn LNG project in Argentina · Pillar 8 · Score 21/25 · Use: any day
+- Angle: Gulf capital abroad, buying equity in a whole gas-to-export chain with operating partners. Commercial framing only.
 - Facts:
-  - Definitive agreement to acquire AGILOX (Austria), price undisclosed, 18 Nov — Robotics 24/7 https://www.robotics247.com/article/rockwell-automation-to-acquire-agilox (confirmed by BizTimes https://biztimes.com/rockwell-automation-to-acquire-austria-based-material-handling-robot-manufacturer/)
-  - AGILOX has deployed 2,500+ autonomous mobile robots — IT Brief https://itbrief.co.uk/story/rockwell-automation-to-buy-austrian-robot-maker-agilox (confirmed by BizTimes)
-  - The deal will "more than double" Rockwell's AMR business; close expected Q2 of Rockwell's FY2027 — Robotics 24/7 (confirmed by BizTimes and IT Brief)
-  - I couldn't find a GCC robotics or AV story with hard figures in the window.
-- Card: compare — "AGILOX: 2,500+ robots deployed, 250+ staff" vs "Rockwell: ~27,000 staff, AMR business more than doubles" (250+/27,000 single source, IT Brief; phrase as reported)
+  - Final investment decision announced 30 Nov; about $51bn total ($50.75bn per YPF's SEC filing) — Arabian Post https://thearabianpost.com/xrg-sanctions-51-billion-argentine-lng-development/ (confirmed by Reuters via Devdiscourse https://www.devdiscourse.com/article/international/4014176-argentina-lng-project-wins-final-nod-from-ypf-eni-and-xrg)
+  - Stakes: YPF 36%, Eni 32%, XRG 32% — Arabian Post (confirmed by Devdiscourse)
+  - 12 mtpa from two floating units, possible third to 18 mtpa; first production 2030 — Arabian Post (confirmed by Devdiscourse)
+  - Debt of up to $10bn under negotiation — Arabian Post (single source; phrase as reported)
+- Card: bars — stakes: YPF 36% · Eni 32% · XRG 32%
 - Status: open
 
-### 13. Insilico turns a profit as its AI-found drug enters Phase III · Pillar 4 · Score 18/25 · Use: any day (from deep dive 2026-12)
-- Angle: The platform that took its own molecule furthest is the one making money. Milestone-only platforms still burn cash. Keep it neutral: no comparison that reads as blaming another company.
+### 7. Saudi hospitals publish AI results: ED wait to see a doctor down 42% · Pillar 4 · Score 21/25 · Use: any day
+- Angle: Hospital AI in the region now comes with operating numbers. Patient flow and medication safety are what a buyer pays for, and now there's a benchmark.
 - Facts:
-  - H1 2026 forecast: revenue $102.5–106.5m (+~273–287%), net profit $33.5–39.5m vs a $19.2m loss — GEN https://www.genengnews.com/topics/artificial-intelligence/stockwatch-insilico-projects-profit-revenue-leaps-as-ai-developed-lead-candidate-moves-to-phase-iii/ (single source opened; confirm with HKEX filing before use)
-  - Rentosertib (IPF) Phase III: ~320 patients, 47 centres in China — GEN (confirm on ClinicalTrials.gov NCT07687459)
-  - UAE's first developmental candidate ISM0387 came from its Masdar City team (23 Apr 2026) — Khaleej Times https://www.khaleejtimes.com/lifestyle/health/first-fully-ai-discovered-developed-drug-candidate
-- Card: bars — Insilico H1 net result: H1 2025 -$19.2m vs H1 2026 +$33.5–39.5m (forecast)
+  - King Faisal Specialist Hospital: arrival-to-physician time in the ED down about 42%, total ED time down almost 30%, after an AI patient-flow centre forecasting 24h ahead — WHX Tech release, 30 Nov https://www.worldhealthexpo.com/events/healthcare/tech/resources/press-media-centre/press-releases/ai-is-delivering-measurable-results-in-saudi-and-uae-hospitals-finds-new-whx-tech-report/ (confirmed by KFSH primary release https://via.ritzau.dk/pressemeddelelse/15237882/king-faisal-specialist-hospital-and-research-centre?publisherId=90446)
+  - King Fahad Medical City: dispensing errors from 1% to 0.24% — WHX release (also carried by Zawya https://www.zawya.com/en/business/ai-is-giving-measurable-results-in-saudi-uae-hospitals-whx-tech-2652558; same release, so phrase as reported)
+  - M42 AI assistants across 7 facilities in the UAE and Bahrain — WHX release (single source; phrase as reported)
+- Card: bars — KFSH: arrival-to-doctor -42%, total ED time -30%
 - Status: open
 
-### 14. Abu Dhabi plans up to 30 trials with AstraZeneca and Cleveland Clinic by 2030 · Pillar 4 · Score 17/25 · Use: any day (from deep dive 2026-12)
-- Angle: In AI drug deals the cash sits in trials, so trial capacity and trusted patient data are the Gulf's entry point. Describe the programme neutrally and constructively; no country comparison.
+### 8. ADIA joins Aikido's $370m round at a $4bn valuation · Pillar 8 · Score 20/25 · Use: any day (not back to back with #6)
+- Angle: A Gulf sovereign writing a growth-stage cheque into European security software. Late-stage tech rounds are where GCC LPs are getting seats.
 - Facts:
-  - DoH agreement with AstraZeneca and Cleveland Clinic Abu Dhabi, "up to 30 clinical trials envisaged by 2030" — Abu Dhabi Media Office https://www.mediaoffice.abudhabi/en/health/abu-dhabi-future-health-summit-2026-attracts-17300-visitors-from-85-countries/ (primary)
-  - DoH–Isomorphic Labs 24-month programme inside Abu Dhabi's Trusted Research Environment (21 Oct 2026) — ARN News https://www.arnnewscentre.ae/news/uae/abu-dhabi-to-advance-ai-driven-drug-discovery-under-new-agreement/ (confirmed by Media Office)
-  - Needs a fresh hook (news from the last 14 days) before use.
-- Card: compare — "Discovery: Isomorphic, 24-month programme" vs "Trials: up to 30 by 2030 with AZ and CCAD"
+  - $370m Series C at a $4bn valuation; an ADIA subsidiary participates — TNGlobal https://technode.global/2026/12/03/belgian-cybersecurity-firm-aikido-raises-370m-at-4b-valuation-expands-in-asia/ (confirmed by The Circuit https://circuit.news/2026/12/04/adia-backs-4b-cyber-startup-aikido-in-new-funding-round/)
+  - Previous round: $60m Series B at about $1bn, roughly 10 months earlier — TNGlobal (single source; phrase as reported)
+  - Revenue up 5x since the Series B; 200,000+ teams — TNGlobal (company-reported)
+  - Lead investor named differently by sources (PSG per TNGlobal, "existing backers" per The Circuit) — don't name a lead
+- Card: bars — Aikido valuation: Series B ~$1bn → Series C $4bn
 - Status: open
 
-### 15. AI drug deals: watch the upfront share in DealForma's 2026 full-year review · Pillar 4 · Score 16/25 · Use: when DealForma publishes FY2026 (no date found)
-- Angle: H1 2026 upfront was $1.9bn of $45.9bn (4.1%); Q2 alone was $0.2bn of $10.1bn (2.0%). If the full-year share rises, pharma is paying for proof; if it falls, platforms stay on venture money.
+### 9. Amazon releases Ergo, a 1.1T-parameter open-weights model · Pillar 3 · Score 20/25 · Use: any day (pairs with HUMAIN's 15 Dec stack)
+- Angle: Open weights mean a Gulf bank or ministry can host and fine-tune the model in-Kingdom. Arabic quality is the open question. A week before HUMAIN's own stack launch.
 - Facts:
-  - H1 2026: 70 deals, $45.9bn, $1.9bn upfront; Q1 $35.8bn/$1.7bn, Q2 $10.1bn/$0.2bn — DealForma https://dealforma.com/ai-machine-learning-rd-ma-ventures-ipos-h1-2026-review/ (primary)
-  - All biopharma R&D licensing upfront 6% in H1 2026, 7% in 2023–2025 — J.P. Morgan Q2 2026 report https://www.jpmorgan.com/content/dam/jpmorgan/documents/cb/insights/outlook/jpm-biopharma-deck-q2-2026-2.pdf (primary)
-- Card: bars — upfront share: Q1 2026 4.7%, Q2 2026 2.0%, FY2026 (new figure)
+  - 1.1T total parameters, about 55B active per token, 1M-token context — VentureBeat https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips (confirmed by Dealroom https://dealroom.co/news/177681-amazon-releases-ergo-a-1-1-trillion-parameter-open-weights-model-that-an/)
+  - Bedrock price $1 per million input tokens, $3 per million output — VentureBeat (confirmed by Dealroom)
+  - 400+ output tokens/s on Trainium3 — Amazon https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates (primary)
+  - Licence: model-as-a-service providers above $20m revenue need a separate agreement — VentureBeat (single source; phrase as reported)
+- Card: compare — "Ergo: 1.1T parameters, 55B active" vs "Price on Bedrock: $1 in / $3 out per million tokens"
 - Status: open
+
+### 10. Riyadh's NJD Games raises $1.1m on 8m downloads · Pillar 7 · Score 20/25 · Use: any day
+- Angle: Local car-culture IP reached millions of players before a seed-size cheque. That's the local early-stage engine working. Positive mention of both co-leads only.
+- Facts:
+  - $1.1m (SAR 4.125m), co-led by Impact46 and Merak Capital — Wamda https://www.wamda.com/2026/12/saudi-gaming-studio-njd-games-raises-1-1-million (confirmed by Zawya press release https://www.zawya.com/en/press-release/companies-news/impact46-and-merak-capital-co-lead-1.1mln-investment-in-saudi-gaming-studio-njd-games-2665585)
+  - About 8m downloads across King of Hajwala and Hajwala Korsa; 200,000+ monthly players — Wamda (confirmed by Zawya)
+  - Team of about 10 — PocketGamer.biz https://www.pocketgamer.biz/saudi-mobile-studio-njd-games-secures-11m-investment/ (single source; phrase as reported)
+- Card: compare — "Raised: $1.1m" vs "Built first: 8m downloads, 200k monthly players"
+- Status: open
+
+### 11. Humanoid shipments head past 50,000 as Dubai hosts GITEX World RobotiX · Pillar 6 · Score 19/25 · Use: on/after 2026-12-08 (not back to back with #5)
+- Angle: Dubai becomes the showroom for humanoid robots this week. Two makers ship three quarters of units, so Gulf buyers piloting robots will mostly be choosing between two suppliers.
+- Facts:
+  - 22,000+ humanoids shipped in H1 2026, up nearly 300% YoY; 50,000+ forecast for 2026 — Counterpoint https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026 (primary)
+  - AGIBOT about 9,700 units, Unitree 7,000+ in H1 — Counterpoint (primary)
+  - GITEX World RobotiX 8–11 Dec, Expo City Dubai — Robotics & Automation News https://roboticsandautomationnews.com/2026/11/15/gitex-global-to-showcase-latest-humanoid-robots-and-physical-ai-technologies-in-dubai/107161/ (official page https://www.gitex.com/robotix)
+  - Data is from August; the fresh hook is the event
+- Card: bars — H1 2026 shipments: AGIBOT 9.7k · Unitree 7k · Galbot 1.1k · UBTECH 1.0k
+- Status: open
+
+### 12. Builder's note: build the studio to need less money · Pillar 9 · Score 17/25 · Use: any day (not the same week as #10 back to back)
+- Angle: Games VC is at a fraction of 2021, as reported. Studios that build local IP with a small team and raise to scale something proven are the ones that keep going. His opinion, clearly labelled.
+- Facts:
+  - Games VC about $750m in 2026 so far vs $6.1bn in 2021, per Aream & Co — PocketGamer.biz, 3 Dec https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/ (single source; phrase as reported)
+  - $100m+ content deals: 10 in H1 2026 and 10 so far in H2 vs 5 and 3 in 2025 — PocketGamer.biz (single source; phrase as reported)
+- Card: statement — one line on building for capital efficiency
+- Status: open
+
+### Carried over from earlier banks (still open, check freshness before use)
+- Wacom MBK buyout (Pillar 10), Sharjah Kalba 400MW (Pillar 2), SDAIA government cloud (Pillar 3), Insilico profit (Pillar 4): see the 2026-11-29 bank in git history. Each now needs a fresh hook from the last 14 days.
