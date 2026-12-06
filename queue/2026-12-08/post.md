@@ -45,3 +45,5 @@ Pre-Humanizer caption: queue/2026-12-08/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads; §8 zero em/en dashes; §19 no bold.
 Facts re-checked: 7.46bn, 9.5%, first monthly drop of 2026 (Jan–Sep all positive YoY), 11%, 25%, 88.9bn, 4.1%, 5.46%, 5.01% — all match sources. Card figures (9.5%, 4.1%, 8.24, 9.99, 7.46, 88.9bn, -25%, -11%) match caption/sources.
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, SAMA named only as data source (no judgement), no country comparison, no emojis/hype. Sensitivity: neutral, no bank named or blamed, no policy comment. Words: 143 (excl. sources/hashtags). Company tags: none.
+
+Buffer post id (scheduled by GitHub Action): 6b14c3421835e1e9e9088bd5 · status scheduled
