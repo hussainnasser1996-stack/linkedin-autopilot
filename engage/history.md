@@ -259,3 +259,14 @@
 2026-12-05 | Private Markets Wire | https://www.linkedin.com/posts/privatemarketswire_privateequity-privatemarkets-energy-activity-7534527853565005824-8B23
 2026-12-05 | Builders in Fintech | https://www.linkedin.com/posts/buildersinfintech_stitch-the-south-african-payments-company-activity-7534579828725960704-h1hA
 2026-12-05 | Business Insider Africa | https://www.linkedin.com/posts/businessinsiderssa_south-african-electric-mobility-company-valternative-activity-7534556693138096128-wR7G
+2026-12-06 | Sathyan Govindan | https://www.linkedin.com/posts/sathyangovindan_saudiarabia-carrental-fleetmanagement-activity-7535183777057308672-Xw-P
+2026-12-06 | Dr Maged Gamal | https://www.linkedin.com/posts/dr-maged-gamal_saudiarabia-vision2030-business-activity-7535206616845971456-zFZA
+2026-12-06 | Adnan Jan | https://www.linkedin.com/posts/adnanmkjan_saudiarabia-vision2030-construction-activity-7535206393205784576-3mM4
+2026-12-06 | Asad Nawab | https://www.linkedin.com/posts/asadnawab23_saudipminov2026-activity-7534911967954685952-ZzmU
+2026-12-06 | Scott Engler | https://www.linkedin.com/posts/scottengler_privateequity-portfoliocompanies-valuecreation-activity-7535042053785858048-s3CD
+2026-12-06 | Challenger Capital | https://www.linkedin.com/posts/challenger-capital_googlecom-activity-7535026518876491776-Q_TI
+2026-12-06 | Muema Lombe | https://www.linkedin.com/posts/muemalombe_startupfunding-venturecapital-aistartups-activity-7535196347243741184-aIwL
+2026-12-06 | James Lim | https://www.linkedin.com/posts/james-lim-45749787_komea-koreagcc-familyoffice-activity-7535013750219706385-Oep8
+2026-12-06 | Salman Alhazza | https://www.linkedin.com/posts/salman-alhazza-0520113b0_valuation-financialanalysis-equityresearch-activity-7534892861192966144-KHJl
+2026-12-06 | Simon Dickens | https://www.linkedin.com/posts/simondickensbetterbusiness_saudiarabia-saudistartups-mena-activity-7535068373802455040-OIf6
+2026-12-06 | Valerie Miedeu Mekontso | https://www.linkedin.com/posts/valerie-miedeu-mekontso_tresorfie-creatormarketing-gcc-activity-7534909535472295936-QI9O
