@@ -1,6 +1,6 @@
 # 2026-12-08 — Saudi bank profits fall in October, first monthly drop of 2026
 
-Pillar: Applied AI: finance & capital markets (Saudi banks, SAMA data) · Card: bars · Mode: auto · Buffer post id: (pending)
+Pillar: Applied AI: finance & capital markets (Saudi banks, SAMA data) · Card: bars · Mode: auto · Buffer post id: 6b14c3421835e1e9e9088bd5
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-08-saudi-banks-october-profit.png
 Bank candidate: research/topics.md #1 (Use: any day; before the Fed on 9 Dec).
 Target date: 2026-12-08 (Tue, card). 2026-12-07 already queued. Last history pillar: AI compute & chips.
@@ -47,3 +47,5 @@ Facts re-checked: 7.46bn, 9.5%, first monthly drop of 2026 (Jan–Sep all positi
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, SAMA named only as data source (no judgement), no country comparison, no emojis/hype. Sensitivity: neutral, no bank named or blamed, no policy comment. Words: 143 (excl. sources/hashtags). Company tags: none.
 
 Buffer post id (scheduled by GitHub Action): 6b14c3421835e1e9e9088bd5 · status scheduled
+
+Buffer post id (scheduled by GitHub Action): 6b14c3421835e1e9e9088bd5

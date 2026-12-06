@@ -34,7 +34,7 @@
   - 10M 2026 about SAR 88.9bn, +4.1% — Argaam table (confirmed by Al Eqtisadiah via Matrix News)
   - 3M SAIBOR 5.46% in October vs 5.01% in September — Al Eqtisadiah via Matrix News (single source; phrase as reported)
 - Card: bars — monthly profit 2026: Jul 8.52, Aug 9.01, Sep 9.99, Oct 7.46 (highlight) vs Oct 2025 8.24 (SAR bn)
-- Status: open
+- Status: used 2026-12-08
 
 ### 2. Saudi data-centre capacity: 68MW in 2021, 467MW now · Pillar 2 · Score 22/25 · Use: any day
 - Angle: Capacity went up about 7x in five years. The gigawatt plans are the next step, and power, cooling and transformers decide the pace. That's where suppliers and lenders get in. Use only the confirmed live-capacity series; sources disagree on the 2030 target.
