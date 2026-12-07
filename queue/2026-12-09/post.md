@@ -42,3 +42,5 @@ Pre-Humanizer caption: queue/2026-12-09/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads; §8 zero em/en dashes (the 35-40% range uses a hyphen); §19 no bold.
 Facts re-checked: 68MW, 2021, 467MW, Q1 2026, ~7x, 100MW, 360MW, 2028, three quarters, 35-40% — all match sources. Card figures (68, 440, 467MW, 7x, 360MW, 2028, 35-40%) match caption/sources (440MW is on the card only, from the same MCIT series).
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, state bodies (MCIT, NEOM/Oxagon) described neutrally, no country comparison, no emojis/hype. Sensitivity: constructive, no one blamed. Words: ~129 (excl. sources/hashtags).
+
+Buffer post id (scheduled by GitHub Action): 6b16143dc54b0ff2c9744e85 · status scheduled
