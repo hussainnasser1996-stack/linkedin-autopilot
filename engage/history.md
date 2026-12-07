@@ -270,3 +270,14 @@
 2026-12-06 | Salman Alhazza | https://www.linkedin.com/posts/salman-alhazza-0520113b0_valuation-financialanalysis-equityresearch-activity-7534892861192966144-KHJl
 2026-12-06 | Simon Dickens | https://www.linkedin.com/posts/simondickensbetterbusiness_saudiarabia-saudistartups-mena-activity-7535068373802455040-OIf6
 2026-12-06 | Valerie Miedeu Mekontso | https://www.linkedin.com/posts/valerie-miedeu-mekontso_tresorfie-creatormarketing-gcc-activity-7534909535472295936-QI9O
+2026-12-07 | Martin Studer | https://www.linkedin.com/posts/martinstuder_would-you-pay-45-goodwill-for-an-early-stage-activity-7535275091966857216-1MbG
+2026-12-07 | Sherif Abdelaty | https://www.linkedin.com/posts/sabdelaty_saudiarabia-founders-activity-7535225273626071040-q81k
+2026-12-07 | Dr. Stefan Petrikovics | https://www.linkedin.com/posts/stefan-petrikovics_mittelstand-sp500-valuation-activity-7535255466965159936-5p3S
+2026-12-07 | Renjit Philip | https://www.linkedin.com/posts/renjit-philip_emirates-nbd-will-own-325-of-dubai-islamic-activity-7535361162344001536-O3lu
+2026-12-07 | Anjali Ketan | https://www.linkedin.com/posts/anjali-ketan-847280247_searchfund-privateequity-imperialcollegelondon-activity-7535417158739210242-vtWV
+2026-12-07 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_gcc-weekly-market-update-activity-7535299652565487616-LQkL
+2026-12-07 | Plus VC (+VC) | https://www.linkedin.com/posts/plusvc_plus-signal-this-week-in-mena-venture-activity-7535287325451489280-fXSH
+2026-12-07 | Abdulrahman Baragabah Al-Amoudi | https://www.linkedin.com/posts/abdulrahmanbaragabah_saudiarabia-drones-robotics-activity-7535293377995796480-tDJS
+2026-12-07 | Christine Nady Boushra | https://www.linkedin.com/posts/christine-nady-boushra_looking-for-funding-in-saudi-arabia-angel-activity-7535313597640404992-6HMp
+2026-12-07 | ArabFounders | https://www.linkedin.com/posts/arabfounders-%D8%B9%D8%B1%D8%A8-%D9%81%D8%A7%D9%88%D9%86%D8%AF%D8%B1%D8%B2_saudiarabia-amaldokhan-venturecapital-activity-7535391373689061377-Qtz3
+2026-12-07 | Jenny AB Huang Goodman | https://www.linkedin.com/posts/jengoodmanmhsa_marketsedge-marketsintelligence-ma-activity-7535334953560092673-VwFU
