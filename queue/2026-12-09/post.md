@@ -1,6 +1,6 @@
 # 2026-12-09 — Saudi data-centre capacity: 68MW in 2021, 467MW in Q1 2026
 
-Pillar: Data centres & power for AI · Card: bars · Mode: auto · Buffer post id: pending (GitHub Action)
+Pillar: Data centres & power for AI · Card: bars · Mode: auto · Buffer post id: 6b16143dc54b0ff2c9744e85
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-09-saudi-data-centre-capacity.png
 Bank candidate: research/topics.md #2 (Use: any day). Target date: 2026-12-09 (Wed, card). 2026-12-08 already queued. Last history pillar: Applied AI: finance & capital markets.
 Overlap check: 13 Nov (margin split Nvidia/Equinix/CoreWeave) and 20 Nov (Nebius capex) are different angles; no Saudi capacity post in last 60 days.
@@ -44,3 +44,5 @@ Facts re-checked: 68MW, 2021, 467MW, Q1 2026, ~7x, 100MW, 360MW, 2028, three qua
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics/geopolitics, state bodies (MCIT, NEOM/Oxagon) described neutrally, no country comparison, no emojis/hype. Sensitivity: constructive, no one blamed. Words: ~129 (excl. sources/hashtags).
 
 Buffer post id (scheduled by GitHub Action): 6b16143dc54b0ff2c9744e85 · status scheduled
+
+Buffer post id (scheduled by GitHub Action): 6b16143dc54b0ff2c9744e85
