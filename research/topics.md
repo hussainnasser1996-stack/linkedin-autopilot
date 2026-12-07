@@ -44,7 +44,7 @@
   - Oxagon: HUMAIN/DataVolt 100MW within a 360MW first phase, initial capacity 2028 — Arab News (confirmed by Zawya https://www.zawya.com/en/business/ai-shaping-digital-future/saudi-ai-firms-humain-datavolt-partner-for-data-center-on-kingdoms-red-sea-coast-472918)
   - Cooling can take 35–40% of data-centre power in 45–50C summers (KAUST) — Arab News (single source; phrase as reported)
 - Card: bars — Saudi live data-centre capacity: 2021 68MW · 2025 440MW · Q1 2026 467MW
-- Status: open
+- Status: used 2026-12-09
 
 ### 3. Marvell: data centre is now 84% of revenue · Pillar 1 · Score 22/25 · Use: any day before Broadcom results (9 Dec)
 - Angle: AI chip money is spreading from GPUs to custom chips and optics. Gulf compute builders buy at those layers too. Read it as the warm-up to Broadcom on 9 Dec.

@@ -1,0 +1,14 @@
+Saudi Arabia had 68MW of live data-centre capacity in 2021. In Q1 2026 it had 467MW, almost 7x more.
+
+Two things I noticed:
+
+1. The next step is far bigger than the last one. HUMAIN and DataVolt are building 100MW at Oxagon, part of a 360MW first phase. Initial capacity is expected in 2028. That one first phase is about three quarters of what runs in the Kingdom today.
+
+2. Power gets harder at that size. KAUST told Arab News that cooling can take up to 35-40% of a data centre's electricity.
+
+My read: from here the pace depends on power and cooling supply. That's where local suppliers and lenders can get in early.
+
+If you supply or finance data centres here, where do you see the first bottleneck?
+
+Sources: Ministry of Communications and IT via Arab News; Zawya
+#VentureCapital #GCC #SaudiArabia #AI #DataCenters #Vision2030
