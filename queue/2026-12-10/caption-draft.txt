@@ -1,0 +1,18 @@
+AD Ports traded on ADX for the last time on 7 Dec. Here's how a take-private works — swipe through the steps.
+
+The cash offer was AED 6.25 a share. ADQ held 75.42% before the offer. After it, 98.93%.
+
+The last 1.07% isn't left on the market — it's bought compulsorily at the same price, with payment due by 14 Dec.
+
+Two things I noticed:
+
+1. The premium depends on the base. 23% over the last close before the offer, 25% over the 1-month average, 31% over the 3-month average (as reported).
+
+2. The voluntary offer did the heavy lifting, delivering a crucial 23.51 points of the stake.
+
+That's the real lesson for deal modellers.
+
+What base do you use when you quote a premium?
+
+Sources: Gulf News (ADX disclosure, 30 Nov); Enterprise (1 Dec)
+#VentureCapital #GCC #SaudiArabia #PrivateEquity #MergersAndAcquisitions #UAE

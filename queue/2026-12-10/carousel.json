@@ -1,0 +1,20 @@
+{
+  "title": "AD Ports goes private: how the deal worked",
+  "sources": "Gulf News, 30 Nov 2026 (ADX disclosure); Enterprise, 1 Dec 2026. Premium figures as reported by Gulf News.",
+  "slides": [
+    {"type": "cover", "eyebrow": "PE & M&A · Take-private", "title": "AD Ports left ADX.", "highlight": "Here is how the deal worked.", "sub": "Last trade on 7 Dec. Price, stake and premium, in 7 slides."},
+    {"type": "stat", "eyebrow": "The price", "number": "6.25", "label": "AED cash offer per share", "note": "Last day of trading on ADX was 7 Dec. Trading is suspended from 8 Dec."},
+    {"type": "bars", "eyebrow": "The stake", "title": "ADQ's holding before and after the offer", "bars": [
+      {"label": "Before the offer", "value": 75.42, "display": "75.42%"},
+      {"label": "After the offer", "value": 98.93, "display": "98.93%", "highlight": true}]},
+    {"type": "stat", "eyebrow": "The last step", "number": "1.07%", "label": "Bought compulsorily at the same price", "note": "Payment is due by 14 Dec. The shares are delisted after the transfer."},
+    {"type": "bars", "eyebrow": "Offer premium, as reported", "title": "Same price, three premiums", "bars": [
+      {"label": "Last close before the offer (AED 5.10)", "value": 23, "display": "23%"},
+      {"label": "1-month average price", "value": 25, "display": "25%"},
+      {"label": "3-month average price", "value": 31, "display": "31%", "highlight": true}]},
+    {"type": "points", "eyebrow": "Two things I'd take from it", "title": "Read the mechanics", "points": [
+      "The voluntary offer did most of the work: 23.51 points of the stake.",
+      "The premium depends on the base. Here it runs from 23% to 31% for the same AED 6.25."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "When I read a takeover premium, I check the base first.", "question": "Which base do you trust most?"}
+  ]
+}
