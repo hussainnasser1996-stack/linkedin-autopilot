@@ -15,6 +15,7 @@
   - I couldn't find dated Tadawul IPO subscriptions or listings, AGMs, dividend dates or sukuk in the week, or release dates for GASTAT November CPI, the SAMA monthly bulletin, or MAGNiTT/Wamda reports. I couldn't find a gaming or esports conference in the region this week.
 
 ## Past events (outcomes)
+- 2026-12-07: AD Ports last trading day on ADX — suspension from 8 Dec as per the ADX disclosure; payment due by 14 Dec (Gulf News, Enterprise; AGBI reports 22 Dec). I couldn't find a completion announcement as of 8 Dec (https://gulfnews.com/business/markets/adq-to-acquire-remaining-abu-dhabi-ports-shares-and-delist-company-1.500765997)
 - 2026-12-01: Marvell Q3 FY27 results — revenue $3.155bn (+52% YoY), data centre $2.65bn (84% of revenue), Q4 guide $3.9bn ±5%; proposed all-stock Lumentum deal filed (https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
 - 2026-11-30 to 12-04: AWS re:Invent — Trainium3SR inference system and Ergo, Amazon's first open-weights model (1.1T parameters). I couldn't find Saudi-related announcements (https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)
 - 2026-11-29: OPEC+ ministerial — policy unchanged, 2027 targets deferred to June 2027 (https://newsonair.gov.in/opec-keeps-oil-production-policy-unchanged-defers-decision-on-2027-targets-to-june/)
@@ -64,7 +65,7 @@
   - Premium 23% vs AED 5.10 close on 14 Aug, 25% vs 1-month VWAP, 31% vs 3-month VWAP — Gulf News (single source; phrase as reported)
   - Settlement: 14 Dec per Gulf News and Enterprise, 22 Dec per AGBI (paywalled) — say "mid-December"
 - Card: bars — offer premium by base: last close 23% · 1M VWAP 25% · 3M VWAP 31%
-- Status: open
+- Status: used 2026-12-10
 
 ### 5. Riyadh's driverless metro passes 331m journeys · Pillar 6 · Score 21/25 · Use: any day
 - Angle: Autonomy at scale is already running in Riyadh, on rails. Over 5m passengers a week is the demand base robotaxi and last-mile pilots can plug into.
