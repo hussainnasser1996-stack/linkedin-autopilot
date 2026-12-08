@@ -281,3 +281,14 @@
 2026-12-07 | Christine Nady Boushra | https://www.linkedin.com/posts/christine-nady-boushra_looking-for-funding-in-saudi-arabia-angel-activity-7535313597640404992-6HMp
 2026-12-07 | ArabFounders | https://www.linkedin.com/posts/arabfounders-%D8%B9%D8%B1%D8%A8-%D9%81%D8%A7%D9%88%D9%86%D8%AF%D8%B1%D8%B2_saudiarabia-amaldokhan-venturecapital-activity-7535391373689061377-Qtz3
 2026-12-07 | Jenny AB Huang Goodman | https://www.linkedin.com/posts/jengoodmanmhsa_marketsedge-marketsintelligence-ma-activity-7535334953560092673-VwFU
+2026-12-08 | Philip Bahoshy | https://www.linkedin.com/posts/philipbahoshy_unphiltered-uae-dubai-activity-7535584057934602240-9Hcc
+2026-12-08 | Serafin VC | https://www.linkedin.com/posts/serafinvc_uae-abudhabi-sarwa-activity-7535666953571713025-5GP5
+2026-12-08 | Azamat Kushkhov | https://www.linkedin.com/posts/azamat-kushkhov_abudhabi-uae-venturecapital-activity-7535582855570022400-FO9O
+2026-12-08 | MenaptBytes by AIA | https://www.linkedin.com/posts/menaptbytes-by-aia_iliad-partners-announces-final-close-of-its-activity-7535697702446243840-7fVU
+2026-12-08 | Tariq Chauhan | https://www.linkedin.com/posts/tariq-chauhan_corporategovernance-leadership-funding-activity-7535601541890699265-fUGN
+2026-12-08 | Riyal Returns | https://www.linkedin.com/posts/riyal-returns-621a04317_saudiarabia-tadawul-derivatives-activity-7535898199643815936-8Exa
+2026-12-08 | Billionaires.Africa | https://www.linkedin.com/posts/billionaires-africa_andrevanderveen-nampak-southafrica-activity-7535660690368303104-KQ1A
+2026-12-08 | Nisha Braganza | https://www.linkedin.com/posts/nisha-braganza-ba224913_marketupdate-eosb-employeebenefits-activity-7535610197508218880-_8qj
+2026-12-08 | Joint Journey | https://www.linkedin.com/posts/joint-journey_the-milestone-for-amma-family-and-a-great-activity-7535605429402411008-M1fQ
+2026-12-08 | Fintech News Saudi Arabia | https://www.linkedin.com/posts/fintechnewsksa_gcc-fintechnewssaudiarabia-retailhub-activity-7535705841140948992-Locn
+2026-12-08 | MEVCA | https://www.linkedin.com/posts/middle-east-venture-capital-association_mevca-investors-summit-2027-mevca-activity-7535605723070853120-qEmD
