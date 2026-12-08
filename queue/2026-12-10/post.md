@@ -22,3 +22,5 @@ When you read a takeover premium, which base do you trust most?
 
 Sources: Gulf News (ADX disclosure, 30 Nov); Enterprise (1 Dec)
 #VentureCapital #GCC #SaudiArabia #PrivateEquity #MergersAndAcquisitions #UAE
+
+Buffer post id (scheduled by GitHub Action): 6b1766a0633bd0885ba0c41a · status scheduled
