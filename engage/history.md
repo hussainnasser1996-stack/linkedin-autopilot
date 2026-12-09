@@ -292,3 +292,15 @@
 2026-12-08 | Joint Journey | https://www.linkedin.com/posts/joint-journey_the-milestone-for-amma-family-and-a-great-activity-7535605429402411008-M1fQ
 2026-12-08 | Fintech News Saudi Arabia | https://www.linkedin.com/posts/fintechnewsksa_gcc-fintechnewssaudiarabia-retailhub-activity-7535705841140948992-Locn
 2026-12-08 | MEVCA | https://www.linkedin.com/posts/middle-east-venture-capital-association_mevca-investors-summit-2027-mevca-activity-7535605723070853120-qEmD
+2026-12-09 | Roberto Croci | https://www.linkedin.com/posts/robertocroci_saudi-arabias-pharmacy-market-has-signed-activity-7535952491067183105-w7aM
+2026-12-09 | Hamzeh T. Al Hourani | https://www.linkedin.com/posts/hamzeh-t-al-hourani-309bb548_investmentbanking-pif-mergersandacquisitions-activity-7535966562294345729-4bLP
+2026-12-09 | Jamie Lane | https://www.linkedin.com/posts/jamienlane_fintech-saudi-funding-activity-7536014539838971906-YExg
+2026-12-09 | AraGeek | https://www.linkedin.com/posts/arageek-com_menastartups-arageek-fintech-activity-7536016173482827776-islo
+2026-12-09 | OORI | https://www.linkedin.com/posts/oori-invest_built-on-access-trust-empowerment-and-activity-7536004006104563712-O5Og
+2026-12-09 | Sukhdev Hansra | https://www.linkedin.com/posts/sukhdev-hansra-112200_saudiarabia-privatecredit-localisation-activity-7535968918021033985-yH4X
+2026-12-09 | Alistair Britton | https://www.linkedin.com/posts/activity-7536003021521145858--F1-
+2026-12-09 | The Gulf Capital Institute | https://www.linkedin.com/posts/the-gulf-capital-institute_gcc-private-markets-wrapped-2026-activity-7535985689574825984-j95N
+2026-12-09 | Steve Lazarus | https://www.linkedin.com/posts/stevelazarus_mergersandacquisitions-corporatefinance-activity-7536028910967390208-evmf
+2026-12-09 | Asian Legal Business | https://www.linkedin.com/posts/alb-magazine_global-law-firm-latham-watkins-has-rehired-activity-7536031820019040257-PaxK
+2026-12-09 | Marcel Olbert | https://www.linkedin.com/posts/marcel-olbert-4746034a_%F0%9D%90%93%F0%9D%90%9E%F0%9D%90%AC%F0%9D%90%A5%F0%9D%90%9A-%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9D-%F0%9D%90%92%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%9C%F0%9D%90%9E%F0%9D%90%97-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AF%F0%9D%90%9E-%F0%9D%90%9C%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%9E%F0%9D%90%9D-activity-7536059533643767808-h_Bh
+2026-12-09 | Heidrick & Struggles | https://www.linkedin.com/posts/heidrick-%26-struggles_mergersandacquisitions-investmentmanagement-activity-7536255838886416384-Re9B

@@ -1,0 +1,31 @@
+[
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7535946601891295232-ORKo",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-08T06:01:21.008Z",
+  "text": "Saudi banks made SAR 7.46bn in October. That's 9.5% less than October last year.\n\nIt's the first monthly drop of 2026. January to September were all up on the year.\n\nTwo things I noticed:\n\n1. October is usually a softer month, because quarter-end months carry more profit. Last year October came in 11% below September. This year the gap was 25%.\n\n2. The year is still up. Ten months add up to SAR 88.9bn, 4.1% more than the same period in 2025.\n\nOne month is too little to call a trend.\n\nWhat I'd watch next is funding costs. Three-month SAIBOR, the rate banks lend to each other at, rose to 5.46% in October from 5.01% in September, as reported. Q4 margins will show how much of that reaches profit.\n\nIf you follow Saudi banks, what will you check first in the November numbers?\n\nSources: SAMA data via Argaam; Okaz and Al Eqtisadiah\n#VentureCapital #GCC #SaudiArabia #Banking #Tadawul #Investing",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_h100-rents-rose-296-in-a-year-activity-7535584203489464320-0b6R",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-07T06:01:18.496Z",
+  "text": "The rent on Nvidia's H100 rose 29.6% in a year. The slides show how it got there.\n\nOn Silicon Data's index, the average was $2.07 per GPU-hour in Q3 2025 and $2.69 in Q3 2026. On 10 Nov it hit $3.06, the highest since at least January 2025.\n\nTwo things:\n\n1. Older chips are holding up too. The A100 averaged $1.62 in Q3 2026, up 14.2% on a year earlier.\n\n2. A second index, Ornn, settled the H100 at $2.92 on 3 Dec. Different method, similar level.\n\nFor anyone building GPU clouds in the Gulf, this rental price is the line the business plan rests on.\n\nWhat I'll watch: whether H100 rents hold as more B200 capacity comes online.\n\nWhat rate would you plan on for 2027?\n\nSources: Silicon Data (16 Nov 2026); Ornn (3 Dec 2026)\n#VentureCapital #GCC #SaudiArabia #AI #DataCenters",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7535221757167960064-aFm1",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-06T06:01:04.559Z",
+  "text": "Wren House is buying 80% of Equinix's European hyperscale data centres. The sites are already built and leased.\n\nWren House is the infrastructure arm of the Kuwait Investment Authority. DatacenterDynamics reported on 27 Nov that it agreed to buy GIC's 80% of the xScale joint venture. Hyperscale means large sites leased to the big cloud companies.\n\nTwo things I noticed:\n\n1. Equinix keeps its 20% and keeps running the sites in Dublin, Frankfurt, London and Paris. Only the 80% owner changes.\n\n2. Wren House's CEO calls it a \"fully contracted portfolio\". So the buyer is paying for leases that are already signed.\n\nThe price wasn't disclosed. Closing is expected in Q1 2027.\n\nI read it as a bet on cloud and AI demand with the income already contracted.\n\nIf you were putting Gulf capital into data centres, would you buy them built and leased, or build from scratch?\n\nSources: DatacenterDynamics via MLQ.ai, Middle East AI News (27-29 Nov 2026)\n#VentureCapital #GCC #SaudiArabia #DataCenters #AI #Infrastructure",
+  "comments": [
+   {
+    "author": "Arthur Roza, MBA",
+    "text": "Hussain Nasser built and leased assets with long contracts are exactly what infra funds want ⚡ Will be interesting to see where Equinix puts that capital next."
+   }
+  ]
+ }
+]
