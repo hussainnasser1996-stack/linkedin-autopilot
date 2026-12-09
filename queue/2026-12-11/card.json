@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "lang": "ar",
+  "eyebrow": "القيادة الذاتية · الرياض",
+  "title": "أكثر من 331 مليون رحلة على مترو بلا سائق.",
+  "highlight": "في عامين، على شبكة طولها 176 كم.",
+  "bars": [
+    {"label": "المترو", "value": 331, "display": "331+", "highlight": true},
+    {"label": "الحافلات", "value": 189, "display": "189"}
+  ],
+  "bars_caption": "مليون رحلة · منذ بدء التشغيل",
+  "sources": "RCRC (1 Dec 2026) · Guinness World Records"
+}
