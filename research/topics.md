@@ -74,7 +74,7 @@
   - 5m+ passengers a week; weekday metro ridership about 63% above weekends — RCRC (primary)
   - Network: 6 lines, 85 stations, 176 km; metro service compliance 99.76% — RCRC (primary)
 - Card: bars — journeys by mode: Metro 331m · Bus 189m · On-demand 1.15m
-- Status: open
+- Status: used 2026-12-11
 
 ### 6. ADNOC's XRG takes 32% of a $51bn LNG project in Argentina · Pillar 8 · Score 21/25 · Use: any day
 - Angle: Gulf capital abroad, buying equity in a whole gas-to-export chain with operating partners. Commercial framing only.

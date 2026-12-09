@@ -1,6 +1,6 @@
 # 2026-12-11: Riyadh driverless metro passes 331m journeys in two years (Arabic DRAFT)
 
-Pillar: Robotics, autonomy & mobility · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: pending
+Pillar: Robotics, autonomy & mobility · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: 6b18b7406c8b830c75eabe2a
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-11-riyadh-metro-ar.png
 
 ## Caption
@@ -43,5 +43,7 @@ Second scan: §1 none; §2 none (the opinion line adds a claim); §6 no triads; 
 Facts re-checked: 331m+, 189m, 176 km, Jan 2025, 5m+/week, 63%: caption and card match RCRC/Guinness.
 Arabic final check: no minus signs, no harakat, no Eastern digits, no banned phrases from arabic-style §3. Hashtags 2 Arabic + 2 English.
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics; RCRC described neutrally/positively, no judgement of any state body; no emojis/hype, no blame. Simplicity: 127 words, one idea, 2 points.
+
+Buffer post id (scheduled by GitHub Action): 6b18b7406c8b830c75eabe2a · status draft
 
 Buffer post id (scheduled by GitHub Action): 6b18b7406c8b830c75eabe2a · status draft
