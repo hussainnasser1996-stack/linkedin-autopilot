@@ -84,7 +84,7 @@
   - 12 mtpa from two floating units, possible third to 18 mtpa; first production 2030 — Arabian Post (confirmed by Devdiscourse)
   - Debt of up to $10bn under negotiation — Arabian Post (single source; phrase as reported)
 - Card: bars — stakes: YPF 36% · Eni 32% · XRG 32%
-- Status: open
+- Status: used 2026-12-12
 
 ### 7. Saudi hospitals publish AI results: ED wait to see a doctor down 42% · Pillar 4 · Score 21/25 · Use: any day
 - Angle: Hospital AI in the region now comes with operating numbers. Patient flow and medication safety are what a buyer pays for, and now there's a benchmark.
