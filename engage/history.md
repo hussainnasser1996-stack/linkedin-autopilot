@@ -304,3 +304,15 @@
 2026-12-09 | Asian Legal Business | https://www.linkedin.com/posts/alb-magazine_global-law-firm-latham-watkins-has-rehired-activity-7536031820019040257-PaxK
 2026-12-09 | Marcel Olbert | https://www.linkedin.com/posts/marcel-olbert-4746034a_%F0%9D%90%93%F0%9D%90%9E%F0%9D%90%AC%F0%9D%90%A5%F0%9D%90%9A-%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9D-%F0%9D%90%92%F0%9D%90%A9%F0%9D%90%9A%F0%9D%90%9C%F0%9D%90%9E%F0%9D%90%97-%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%AF%F0%9D%90%9E-%F0%9D%90%9C%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5%F0%9D%90%9E%F0%9D%90%9D-activity-7536059533643767808-h_Bh
 2026-12-09 | Heidrick & Struggles | https://www.linkedin.com/posts/heidrick-%26-struggles_mergersandacquisitions-investmentmanagement-activity-7536255838886416384-Re9B
+2026-12-10 | Erhan Civelek | https://www.linkedin.com/posts/erhan-civelek_one-deal-my-read-if-you-are-selling-a-loss-making-activity-7536652176144924672-U0ua
+2026-12-10 | Moneer Almoafa, MBA, PMP, KPI | https://www.linkedin.com/posts/activity-7536444110157770752-0Nws
+2026-12-10 | Daily Lodging Report | https://www.linkedin.com/posts/daily-lodging-report_bill-gates-cascade-asset-management-company-activity-7536622538173415425-eJml
+2026-12-10 | Infinity IPO | https://www.linkedin.com/posts/infinity-ipo_retal-saudiarabia-realestate-activity-7536641088489603072-AoBU
+2026-12-10 | Michele Mattei | https://www.linkedin.com/posts/michele-mattei_silq-fasanara-growthcatalyst-activity-7536452113845911552-urHg
+2026-12-10 | MAGNiTT | https://www.linkedin.com/posts/magnitt_mena-institutional-lps-activity-7536354067917246464-QvmZ
+2026-12-10 | Osamah Altwaijri | https://www.linkedin.com/posts/osamah-altwaijri-8799b021b_equity-valuation-report-solutions-by-stc-activity-7536490433619718144-2FC0
+2026-12-10 | The Experts | https://www.linkedin.com/posts/theexpertsclub_gulf-vs-us-the-ten-most-valuable-companies-activity-7536324018975469568-SR9q
+2026-12-10 | Monnishaa Sengupta | https://www.linkedin.com/posts/monnishaa-sengupta-85999326_gccretail-retaileconomics-financialanalysis-activity-7536394167619379200-MBI2
+2026-12-10 | Muhammad Adyan | https://www.linkedin.com/posts/adyan5_saudiarabia-ai-datacenters-activity-7536306111130308608-n4Nj
+2026-12-10 | Ilanit Kabessa | https://www.linkedin.com/posts/ilanit-kabessa_corporate-startup-partnerships-activity-7536339340805951489-WVZS
+2026-12-10 | BabyPreneur | https://www.linkedin.com/posts/babypreneur_hub71-startups-secure-485-million-in-new-activity-7536353247599583234-fTTb
