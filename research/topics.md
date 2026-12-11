@@ -93,7 +93,7 @@
   - King Fahad Medical City: dispensing errors from 1% to 0.24% — WHX release (also carried by Zawya https://www.zawya.com/en/business/ai-is-giving-measurable-results-in-saudi-uae-hospitals-whx-tech-2652558; same release, so phrase as reported)
   - M42 AI assistants across 7 facilities in the UAE and Bahrain — WHX release (single source; phrase as reported)
 - Card: bars — KFSH: arrival-to-doctor -42%, total ED time -30%
-- Status: open
+- Status: used 2026-12-13
 
 ### 8. ADIA joins Aikido's $370m round at a $4bn valuation · Pillar 8 · Score 20/25 · Use: any day (not back to back with #6)
 - Angle: A Gulf sovereign writing a growth-stage cheque into European security software. Late-stage tech rounds are where GCC LPs are getting seats.

@@ -1,0 +1,16 @@
+The wait to see a doctor in one Riyadh emergency department fell about 42%.
+
+That's King Faisal Specialist Hospital. Its AI patient-flow centre now forecasts emergency demand 24 hours ahead, up from 12.
+
+Two things I noticed:
+
+1. Total time in the ED fell about 30%. That happened while daily visits were up about 8.5% on 2022.
+
+2. Another Riyadh hospital has its own number. King Fahad Medical City cut dispensing errors from 1% to 0.24% with a digital medication system.
+
+My read: hospital AI here now comes with operating results. If you sell software to hospitals in the region, expect buyers to ask for numbers like these.
+
+If you build or buy hospital software here, which number do you get asked for first?
+
+Sources: KFSHRC; WHX Tech report by NXT Horizon; Zawya
+#VentureCapital #GCC #SaudiArabia #AI #HealthTech #Vision2030
