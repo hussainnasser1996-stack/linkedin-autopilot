@@ -316,3 +316,13 @@
 2026-12-10 | Muhammad Adyan | https://www.linkedin.com/posts/adyan5_saudiarabia-ai-datacenters-activity-7536306111130308608-n4Nj
 2026-12-10 | Ilanit Kabessa | https://www.linkedin.com/posts/ilanit-kabessa_corporate-startup-partnerships-activity-7536339340805951489-WVZS
 2026-12-10 | BabyPreneur | https://www.linkedin.com/posts/babypreneur_hub71-startups-secure-485-million-in-new-activity-7536353247599583234-fTTb
+2026-12-11 | Varun Rekhi | https://www.linkedin.com/posts/varunrekhi_yesterday-i-had-the-pleasure-of-representing-activity-7536818978330181632-naPf
+2026-12-11 | Inc. Arabia | https://www.linkedin.com/posts/incarabia_us-based-rapidcanvas-eyes-uae-and-saudi-arabia-activity-7536769751952384000-egwt
+2026-12-11 | Swati Gaur Joshi | https://www.linkedin.com/posts/swati-gaur-joshi_fintech-smefinance-uae-activity-7536698705870094336-u0gp
+2026-12-11 | Abdullah Azzam | https://www.linkedin.com/posts/abdullah-azzam-405a01277_privateequity-venturecapital-saudiarabia-activity-7537011009249566720-bFbm
+2026-12-11 | Growth Catalyst Investment Management | https://www.linkedin.com/posts/growthcatalystsksa_growthcatalyst-saudiarabia-privateequity-activity-7536789490602848257-O8Ww
+2026-12-11 | Startup Researcher | https://www.linkedin.com/posts/startup-researcher_scventures-standardchartered-fintech-activity-7536748064162828288-rgtL
+2026-12-11 | Dana Shaheen | https://www.linkedin.com/posts/danashaheen_highlights-from-our-session-with-youmna-activity-7536701653932982272-QDXW
+2026-12-11 | Daniella Goodwin | https://www.linkedin.com/posts/daniellagoodwin_a-headline-valuation-tells-you-what-the-business-activity-7536799480164204544-Jn_6
+2026-12-11 | Nick Robinson | https://www.linkedin.com/posts/nickrobinsonsport_man-uniteds-shares-jumped-14-on-saudi-talk-activity-7536708292430188544-kuwQ
+2026-12-11 | Mayur Gupta | https://www.linkedin.com/posts/mayurguptadm_what-if-the-merger-failing-is-the-healthy-activity-7536672323920281600--8Qz
