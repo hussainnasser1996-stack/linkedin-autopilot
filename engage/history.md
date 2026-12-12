@@ -326,3 +326,13 @@
 2026-12-11 | Daniella Goodwin | https://www.linkedin.com/posts/daniellagoodwin_a-headline-valuation-tells-you-what-the-business-activity-7536799480164204544-Jn_6
 2026-12-11 | Nick Robinson | https://www.linkedin.com/posts/nickrobinsonsport_man-uniteds-shares-jumped-14-on-saudi-talk-activity-7536708292430188544-kuwQ
 2026-12-11 | Mayur Gupta | https://www.linkedin.com/posts/mayurguptadm_what-if-the-merger-failing-is-the-healthy-activity-7536672323920281600--8Qz
+2026-12-12 | Michael Choo | https://www.linkedin.com/posts/michael-choo-b9846bb2_united-states-86-billion-credit-rating-agency-activity-7537354103446753281-A-s2
+2026-12-12 | Yusuke Fujiwara | https://www.linkedin.com/posts/yusuke-fujiwara-643771165_vc-firm-closes-45-million-fund-to-link-ai-activity-7537237009925353472-lpB9
+2026-12-12 | Monnishaa Sengupta | https://www.linkedin.com/posts/monnishaa-sengupta-85999326_retailintelligence-gcc-fashionretail-activity-7537237854167642113-6qcn
+2026-12-12 | Umair A. Malik | https://www.linkedin.com/posts/genialmalik_facilitiesmanagement-saudiarabia-vision2030-activity-7537107288386338816-gkTi
+2026-12-12 | Rohan Pawar | https://www.linkedin.com/posts/rohan-pawar-3a519215b_booksummary-valuation-aswathdamodaran-activity-7537342985307447296-LbaM
+2026-12-12 | Private Markets Wire | https://www.linkedin.com/posts/privatemarketswire_privateequity-privatemarkets-sportsinvesting-activity-7537060048292773890-5SRi
+2026-12-12 | Rakshpal Singh | https://www.linkedin.com/posts/activity-7537026567407853568-90RX
+2026-12-12 | Susheel Tanwar | https://www.linkedin.com/posts/tanwar_gcc-globalcapabilitycenters-locationstrategy-activity-7537025684666437632-JwcO
+2026-12-12 | Sean Bozalek | https://www.linkedin.com/posts/sean-bozalek-bb55281b3_the-competition-commission-has-approved-mccormick-activity-7537148398907367426-9-jg
+2026-12-12 | TechAmerica | https://www.linkedin.com/posts/techamericaofficial_tesla-and-spacex-end-merger-talks-over-price-activity-7537022103343116288-Q1-0
