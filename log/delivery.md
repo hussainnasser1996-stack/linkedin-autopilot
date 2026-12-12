@@ -41,3 +41,4 @@
 - 2026-12-10T10:45Z: 2026-12-10 sent 2026-12-10T06:01:24.741Z; 2026-12-11 draft; 2026-12-12 no Buffer post (caption-draft.txt, poll.md)
 - 2026-12-11T06:07Z: 2026-12-11 draft; 2026-12-12 no Buffer post (caption-draft.txt, poll.md); 2026-12-13 scheduled
 - 2026-12-11T23:53Z: 2026-12-12 no Buffer post (caption-draft.txt, poll.md); 2026-12-13 scheduled
+- 2026-12-12T15:02Z: 2026-12-12 no Buffer post (caption-draft.txt, poll.md); 2026-12-13 scheduled; 2026-12-14 scheduled
