@@ -1,7 +1,7 @@
 # 2026-12-14 Amazon's first open-weights model: what Gulf buyers should check (carousel)
 
 Pillar: Foundation models & sovereign AI · Format: carousel (7 slides, PDF) · Mode: auto
-Buffer post id: (pending, scheduled by the GitHub Action)
+Buffer post id: 6b1cabd3eb81417f37e47e61 (scheduled by the GitHub Action)
 PDF: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/docs/2026-12-14-amazon-ergo-open-weights.pdf
 Cover: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-14-amazon-ergo-open-weights-cover.png
 Company tag: HUMAIN (neutral mention)

@@ -113,7 +113,7 @@
   - 400+ output tokens/s on Trainium3 — Amazon https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates (primary)
   - Licence: model-as-a-service providers above $20m revenue need a separate agreement — VentureBeat (single source; phrase as reported)
 - Card: compare — "Ergo: 1.1T parameters, 55B active" vs "Price on Bedrock: $1 in / $3 out per million tokens"
-- Status: open
+- Status: used 2026-12-14
 
 ### 10. Riyadh's NJD Games raises $1.1m on 8m downloads · Pillar 7 · Score 20/25 · Use: any day
 - Angle: Local car-culture IP reached millions of players before a seed-size cheque. That's the local early-stage engine working. Positive mention of both co-leads only.
