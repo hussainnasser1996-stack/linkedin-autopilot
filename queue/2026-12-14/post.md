@@ -48,3 +48,5 @@ Draft: caption-draft.txt. Tells marked and changes:
 - "Two things stood out:" → "Two things:" (voice sample).
 - "Swipe for what it means" → "The slides cover what it means".
 - Second scan: §1 none; §2 no restating closer (Arabic line adds a fact); §6 none (slide 5 has three distinct checks); §8 no em/en dashes in caption or slides; §19 no bold or labels in caption.
+
+Buffer post id (scheduled by GitHub Action): 6b1cabd3eb81417f37e47e61 · status scheduled
