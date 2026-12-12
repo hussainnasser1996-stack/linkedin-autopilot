@@ -1,0 +1,19 @@
+{
+  "channel_id": "6b05cb9e8541f09ecb8d5c0c",
+  "text": "Amazon released its first open-weights model on 1 Dec. It's called Ergo, and it has 1.1 trillion parameters. The slides cover what it means for Gulf buyers.\n\nOpen weights means you can download the model and run it on your own servers. For a Gulf bank or ministry with data-residency rules, that is the main reason to look at it.\n\nTwo things:\n\n1. Only 55B parameters are active per token, about 5% of the model. Bedrock prices it at $1 per million input tokens and $3 per million output.\n\n2. The licence has one limit. As reported, model-as-a-service firms with over $20m in revenue need a separate agreement with Amazon.\n\nArabic is the open question. The launch material I read doesn't report Arabic results.\n\nHUMAIN says its own stack arrives tomorrow, including a 3-trillion-parameter open-weight model (as reported).\n\nWhat would you test first?\n\nSources: VentureBeat; Dealroom; Amazon (re:Invent, 1 Dec); Arab News\n#VentureCapital #GCC #SaudiArabia #AI #LLM #Vision2030",
+  "document_url": "https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/docs/2026-12-14-amazon-ergo-open-weights.pdf",
+  "document_title": "Amazon's first open model: what Gulf buyers should check",
+  "thumbnail_url": "https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-14-amazon-ergo-open-weights-cover.png",
+  "due_at": "2026-12-14T06:00:00.000Z",
+  "annotations": [
+    {
+      "id": "107047695",
+      "entity": "urn:li:organization:107047695",
+      "link": "https://www.linkedin.com/company/humainai",
+      "localizedName": "HUMAIN",
+      "vanityName": "humainai",
+      "start": 711,
+      "length": 6
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Amazon's first open model: what Gulf buyers should check",
+  "sources": "VentureBeat, 1 Dec 2026; Dealroom, 1 Dec 2026; Amazon (re:Invent 2026); Arab News (HUMAIN, as reported). Licence limit as reported by VentureBeat.",
+  "slides": [
+    {"type": "cover", "eyebrow": "Sovereign AI · Open models", "title": "Amazon's first open model is out.", "highlight": "What it means for Gulf buyers.", "sub": "Ergo, released 1 Dec. Size, price and licence in 7 slides."},
+    {"type": "stat", "eyebrow": "The size", "number": "1.1T", "label": "Parameters in Ergo", "note": "Open weights: you can download the model and run it on your own servers."},
+    {"type": "bars", "eyebrow": "Per token", "title": "Only about 5% of the model works at once", "bars": [
+      {"label": "Total parameters", "value": 1100, "display": "1,100B"},
+      {"label": "Active per token", "value": 55, "display": "55B", "highlight": true}]},
+    {"type": "stat", "eyebrow": "The price on Bedrock", "number": "$1 / $3", "label": "Per million tokens, input / output", "note": "Or run the weights yourself, on your own hardware."},
+    {"type": "points", "eyebrow": "Before you deploy", "title": "What I'd check", "points": [
+      "Data stays home: the weights can run in-Kingdom, for banks and ministries with data-residency rules.",
+      "Licence: as reported, model-as-a-service firms with over $20m in revenue need a separate agreement.",
+      "Arabic: the launch material I read doesn't report Arabic results."]},
+    {"type": "stat", "eyebrow": "Next up, 15 Dec", "number": "3T", "label": "Parameters in HUMAIN's open-weight model, as reported", "note": "HUMAIN says its full AI stack arrives on 15 Dec."},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "How both models handle Arabic, and what they cost to run in-Kingdom.", "question": "What would you test first?"}
+  ]
+}

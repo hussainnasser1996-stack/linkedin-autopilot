@@ -1,0 +1,18 @@
+Amazon released its first open-weights model on 1 Dec. It's called Ergo, and it has 1.1 trillion parameters. The slides cover what it means for Gulf buyers.
+
+Open weights means you can download the model and run it on your own servers. For a Gulf bank or ministry with data-residency rules, that is the main reason to look at it.
+
+Two things:
+
+1. Only 55B parameters are active per token, about 5% of the model. Bedrock prices it at $1 per million input tokens and $3 per million output.
+
+2. The licence has one limit. As reported, model-as-a-service firms with over $20m in revenue need a separate agreement with Amazon.
+
+Arabic is the open question. The launch material I read doesn't report Arabic results.
+
+HUMAIN says its own stack arrives tomorrow, including a 3-trillion-parameter open-weight model (as reported).
+
+What would you test first?
+
+Sources: VentureBeat; Dealroom; Amazon (re:Invent, 1 Dec); Arab News
+#VentureCapital #GCC #SaudiArabia #AI #LLM #Vision2030
