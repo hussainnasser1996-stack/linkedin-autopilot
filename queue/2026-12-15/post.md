@@ -23,3 +23,5 @@ If you plan compute in the region, do custom chips come up in your talks yet?
 
 Sources: Broadcom 8-K (9 Dec 2026); StockAnalysis; Futurum
 #VentureCapital #GCC #SaudiArabia #AI #Semiconductors
+
+Buffer post id (scheduled by GitHub Action): 6b1dfd9657640054284ed061 · status scheduled
