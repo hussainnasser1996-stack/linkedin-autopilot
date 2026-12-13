@@ -31,7 +31,7 @@
   - Q1 FY2027 guide: revenue ~$38.7bn, AI semiconductor revenue $26.0bn — Broadcom 8-K (confirmed by StockAnalysis)
   - FY2026 revenue $106.5bn, +67% — Broadcom 8-K (primary)
 - Card: bars — AI semiconductor revenue: Q4 FY26 $22.3bn vs Q1 FY27 guide $26.0bn; or Q4 split AI $22.3bn vs rest $13.1bn
-- Status: open
+- Status: used 2026-12-15
 
 ### 2. SAMA lifts the repo rate to 4.75%, the second rise this year · Pillar 5 · Score 22/25 · Use: any day (best early in the week)
 - Angle: The riyal peg means Saudi rates follow the Fed. Higher funding costs come right after October's soft bank profit month, so Q4 bank margins are the line to watch. Neutral, mechanics only, no comment on policy.
