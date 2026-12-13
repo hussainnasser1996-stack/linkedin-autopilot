@@ -336,3 +336,16 @@
 2026-12-12 | Susheel Tanwar | https://www.linkedin.com/posts/tanwar_gcc-globalcapabilitycenters-locationstrategy-activity-7537025684666437632-JwcO
 2026-12-12 | Sean Bozalek | https://www.linkedin.com/posts/sean-bozalek-bb55281b3_the-competition-commission-has-approved-mccormick-activity-7537148398907367426-9-jg
 2026-12-12 | TechAmerica | https://www.linkedin.com/posts/techamericaofficial_tesla-and-spacex-end-merger-talks-over-price-activity-7537022103343116288-Q1-0
+2026-12-13 | Cxingularity AI | https://www.linkedin.com/posts/cxingularity_smefinance-saudiarabia-smelending-activity-7537743291082235904-ihLk
+2026-12-13 | KoreaTechDesk | https://www.linkedin.com/posts/koreatechdesk_deeptech-intellectualproperty-venturecapital-activity-7537676182008442880-i0lg
+2026-12-13 | Manish Kapoor | https://www.linkedin.com/posts/manish-kapoor-0aa70811a_gcc-manda-dubai-activity-7537388393413095424-3rPH
+2026-12-13 | Haitham Mohamad | https://www.linkedin.com/posts/haithammohamad_mc26-activity-7537455039812984832-KK00
+2026-12-13 | Ibrahim Bathish | https://www.linkedin.com/posts/ibrahim-bathishh9_100dayswithtvs-investmentbanking-mergersandacquisitions-activity-7537390962524700672-H7eM
+2026-12-13 | Challenger Capital | https://www.linkedin.com/posts/challenger-capital_googlecom-activity-7537562588541485057-IZui
+2026-12-13 | Abdulloh H. | https://www.linkedin.com/posts/activity-7537449728716881920-aH1_
+2026-12-13 | The Elite Icons | https://www.linkedin.com/posts/the-elite-icons-0_abdullah-al-mulhim-chief-investment-officer-activity-7537441847758061568-v_24
+2026-12-13 | Entrepreneur Cover | https://www.linkedin.com/posts/entrepreneur-cover_joemontana-liquid2ventures-venturecapital-activity-7537524166107963392-h96K
+2026-12-13 | Connect 2 Investors | https://www.linkedin.com/posts/connect-2-investors_connect2investors-capitalraising-fundraising-activity-7537501590321205248-4DvY
+2026-12-13 | Injaz Company | https://www.linkedin.com/posts/injazcompany_familyoffice-saudiarabia-investment-activity-7537628874696884224-Vh5l
+2026-12-13 | Asad Nawab | https://www.linkedin.com/posts/asadnawab23_the-riyad-bank-saudi-arabia-pmi-compiled-activity-7537516675483537408-jF2m
+2026-12-13 | Ibrahim Aljuhani | https://www.linkedin.com/posts/ibrahim-aljuhani-4b717b321_saudiarabia-foreigndirectinvestment-investment-activity-7537508987206987777-IvqC
