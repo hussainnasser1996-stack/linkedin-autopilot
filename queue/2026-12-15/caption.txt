@@ -1,0 +1,16 @@
+Broadcom made $22.3bn from AI chips in one quarter. That is up 245% in a year.
+
+AI is now 63% of its $35.4bn quarterly revenue. For next quarter it guides $26.0bn of AI revenue, about 17% more.
+
+Two things I noticed:
+
+1. Most of it is custom chips. About three-quarters of AI revenue came from chips Broadcom designs for specific customers (reported by Futurum).
+
+2. Memory is next. Micron reports on 17 Dec, and that will show whether the other big part of an AI server bill is growing as fast.
+
+My read: when Gulf buyers plan AI compute, custom chips and memory deserve as much attention as the GPU order.
+
+If you plan compute in the region, do custom chips come up in your talks yet?
+
+Sources: Broadcom 8-K (9 Dec 2026); StockAnalysis; Futurum
+#VentureCapital #GCC #SaudiArabia #AI #Semiconductors
