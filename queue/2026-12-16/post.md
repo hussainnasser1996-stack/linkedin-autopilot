@@ -20,3 +20,5 @@ If you run a company here, has the price of your credit lines changed yet?
 
 Sources: Arab News; Enterprise; Federal Reserve (9 Dec 2026)
 #VentureCapital #GCC #SaudiArabia #Banking #InterestRates
+
+Buffer post id (scheduled by GitHub Action): 6b1f4ee55764005428b35a22 · status scheduled
