@@ -40,7 +40,7 @@
   - Second increase this year; repo back to its September 2025 level — Enterprise (single source for the history; phrase as reported)
   - Fed target range 4.00–4.25% after its 9 Dec hike — Federal Reserve https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm (primary)
 - Card: bars — Saudi repo rate: before 4.50% · from 10 Dec 4.75% (highlight) · reverse repo 4.25%
-- Status: open
+- Status: used 2026-12-16
 
 ### 3. Abu Dhabi's AI campus: the first 200MW is built · Pillar 2 · Score 22/25 · Use: any day
 - Angle: Gulf AI compute is moving from announcements to commissioning. 200MW is one-fifth of Stargate UAE and 4% of the 5GW campus. Power and cooling set the pace of the rest.
