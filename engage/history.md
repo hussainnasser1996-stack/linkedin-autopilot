@@ -349,3 +349,14 @@
 2026-12-13 | Injaz Company | https://www.linkedin.com/posts/injazcompany_familyoffice-saudiarabia-investment-activity-7537628874696884224-Vh5l
 2026-12-13 | Asad Nawab | https://www.linkedin.com/posts/asadnawab23_the-riyad-bank-saudi-arabia-pmi-compiled-activity-7537516675483537408-jF2m
 2026-12-13 | Ibrahim Aljuhani | https://www.linkedin.com/posts/ibrahim-aljuhani-4b717b321_saudiarabia-foreigndirectinvestment-investment-activity-7537508987206987777-IvqC
+2026-12-14 | Sergei Markiewicz | https://www.linkedin.com/posts/sergei-markiewicz_cpg-fact-144-reckitt-sold-air-wick-and-activity-7537765759414996992-osr-
+2026-12-14 | Abdullah Al Sultan | https://www.linkedin.com/posts/abdullah-al-sultan_%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-saudi-advanced-industries-company-activity-7537761021877370880-MDkJ
+2026-12-14 | Abdullah Al Sultan | https://www.linkedin.com/posts/abdullah-al-sultan_httpsukinvestingcomnewsstock-market-news-activity-7537878709819650048-E6mt
+2026-12-14 | Mark Venables | https://www.linkedin.com/posts/activity-7537925833772924928-ymEj
+2026-12-14 | Silicon MENA | https://www.linkedin.com/posts/siliconmena_vision-ventures-venture-capital-in-saudi-activity-7537863921668423680-GMOq
+2026-12-14 | Emaduldeen Saeed | https://www.linkedin.com/posts/emaduldeensaeed_would-you-scale-a-promotion-that-lifts-sales-activity-7537850392626413568-OF_e
+2026-12-14 | Mandiip Singh | https://www.linkedin.com/posts/mdsingh_nangiaglobal-privateequity-privatecredit-activity-7538093189451292672-iKV8
+2026-12-14 | Omar Yasser | https://www.linkedin.com/posts/omar-yasser-7a6b00245_cib-egx-comi-equity-research-target-activity-7537851170459938816-SsCC
+2026-12-14 | ICTBusiness Magazine | https://www.linkedin.com/posts/ictbusiness-magazine_%D8%B5%D9%86%D8%AF%D9%88%D9%82-developpp-ventures-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-activity-7537890523429130240-GU_i
+2026-12-14 | EPS Support | https://www.linkedin.com/posts/eps-support_ict-startup-ecosystem-venture-capital-activity-7537788440067768320-mQOS
+2026-12-14 | Saudi Arabia AI Stocks | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-13-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-activity-7537872554125041665-5Byx
