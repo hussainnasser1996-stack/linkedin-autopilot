@@ -27,8 +27,6 @@ When do you expect the first customer to go live?
 Sources: Khazna via Khaleej Times and The National (8 Dec); Gulf News
 #VentureCapital #GCC #SaudiArabia #AI #DataCenters #UAE
 
-Buffer post id (scheduled by GitHub Action): 6b20a0528f61f5c2da476757 · status scheduled
-
 ## Sources
 - Khaleej Times, 8 Dec 2026 (fetched 15 Dec): Khazna says construction of the two buildings delivering the first 200MW is complete and they have entered commissioning; two buildings 100MW each; Stargate UAE is a planned 1GW cluster, first 200MW = one-fifth; 5GW UAE-US AI Campus; Ajman 100MW facility, customer handover over the coming months; next phase preparations beginning — https://www.khaleejtimes.com/uae-us-ai-campus-construction-of-first-200mw-completed-commissioning-phase-begins
 - The National, 8 Dec 2026 (updated 13 Dec; fetched 15 Dec): two buildings, 200MW, entering commissioning; 5GW total; Stargate UAE 1GW within the campus; Ajman 100MW, handover over the coming months; campus designed to serve "multiple hyperscale customers" over time; no customers named — https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/
