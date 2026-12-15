@@ -1,0 +1,18 @@
+{
+  "title": "Abu Dhabi's AI campus: the first 200MW is built",
+  "sources": "Khazna Data Centres via Khaleej Times and The National, 8 Dec 2026; Gulf News, 16 Oct 2025 (G42 on the 2026 timing).",
+  "slides": [
+    {"type": "cover", "eyebrow": "Data centres · AI power", "title": "Abu Dhabi's AI campus:", "highlight": "the first 200MW is built.", "sub": "How much of the plan that is, in 7 slides."},
+    {"type": "stat", "eyebrow": "Built", "number": "200MW", "label": "At the UAE-US AI Campus in Abu Dhabi", "note": "Two 100MW buildings, finished and now in commissioning (Khazna, 8 Dec)."},
+    {"type": "bars", "eyebrow": "Against the plan", "title": "200MW is one-fifth of Stargate UAE and 4% of the campus", "bars": [
+      {"label": "Built so far", "value": 200, "display": "200MW", "highlight": true},
+      {"label": "Stargate UAE", "value": 1000, "display": "1,000MW"},
+      {"label": "Full campus", "value": 5000, "display": "5,000MW"}]},
+    {"type": "stat", "eyebrow": "The timeline", "number": "2026", "label": "When G42 said the first 200MW would finish", "note": "Said in October 2025. Construction is now done and commissioning has started."},
+    {"type": "stat", "eyebrow": "Also from Khazna", "number": "100MW", "label": "A separate AI data centre in Ajman", "note": "Customer handover expected in the coming months."},
+    {"type": "points", "eyebrow": "From built to used", "title": "What I'd check next", "points": [
+      "When commissioning ends. I couldn't find a date yet.",
+      "The first named customer. Khazna says the campus is built for several hyperscale customers over time."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "The first megawatt handed to a paying customer, in Abu Dhabi or Ajman.", "question": "When do you expect the first customer to go live?"}
+  ]
+}

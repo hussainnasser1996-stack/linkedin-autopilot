@@ -50,7 +50,7 @@
   - Campus 19.2 sq km, cost more than $30bn — The National (single source; phrase as reported)
   - Separate 100MW Ajman facility preparing for customer handover — Khaleej Times (confirmed by The National)
 - Card: bars — Built 200MW (highlight) · Stargate UAE 1,000MW · Full campus 5,000MW
-- Status: open
+- Status: used 2026-12-17
 
 ### 4. PIF takes 25% of a Saudi aluminium complex in Yanbu · Pillar 8 · Score 21/25 · Use: any day
 - Angle: The money goes into new shares, so it funds the build instead of buying out a holder. Localising a metals chain with an experienced operator is a model local founders in industrial tech can learn from. Neutral, commercial framing.
