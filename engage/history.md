@@ -360,3 +360,15 @@
 2026-12-14 | ICTBusiness Magazine | https://www.linkedin.com/posts/ictbusiness-magazine_%D8%B5%D9%86%D8%AF%D9%88%D9%82-developpp-ventures-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9-activity-7537890523429130240-GU_i
 2026-12-14 | EPS Support | https://www.linkedin.com/posts/eps-support_ict-startup-ecosystem-venture-capital-activity-7537788440067768320-mQOS
 2026-12-14 | Saudi Arabia AI Stocks | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-13-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-activity-7537872554125041665-5Byx
+2026-12-15 | Nesma Haidar | https://www.linkedin.com/posts/nesma-haidar-22b451162_venturecapital-vcplatform-activity-7538176237479813120-7am2
+2026-12-15 | Startup Researcher | https://www.linkedin.com/posts/startup-researcher_privatecredit-fintech-saudiarabia-activity-7538176219222249474-26MT
+2026-12-15 | Freya Pratty | https://www.linkedin.com/posts/freyapratty111_news-that-vc-firm-dawn-capital-has-scrapped-activity-7538186346436247552-Ka1L
+2026-12-15 | Traded: Venture Capital | https://www.linkedin.com/posts/traded-venture-capital_traded-media-activity-7538381415659450370-mXxw
+2026-12-15 | Kaveh R. | https://www.linkedin.com/posts/activity-7538202168357703680-GhwR
+2026-12-15 | Omswarup Shourie | https://www.linkedin.com/posts/omswarup_agenticai-insurtech-globalcapabilitycenters-activity-7538311976440041472-_WH_
+2026-12-15 | Entrepreneur Media India | https://www.linkedin.com/posts/entrepreneur-media-india_etisalat-iqgroup-telecom-activity-7538216183867662337-TAqX
+2026-12-15 | Adam El-Balawi | https://www.linkedin.com/posts/adam-el-balawi-34a8a66_middleeast-privatecredit-capitalmarkets-activity-7538168823124955137-ir64
+2026-12-15 | Arabian Gulf Capital | https://www.linkedin.com/posts/arabcapital_our-team-expects-home-services-industrials-activity-7538143482541043713-SQ6Y
+2026-12-15 | International Cement Review | https://www.linkedin.com/posts/international-cement-review_al-ghurair-launches-aed748m-bid-for-control-activity-7538165059588608000-K7Qp
+2026-12-15 | Mohamed Medhat Elshoubary | https://www.linkedin.com/posts/mohamedmedhatelshoubary_gcc-saudiarabia-mena-activity-7538184768807489536-oRcR
+2026-12-15 | Mohamed Soliman | https://www.linkedin.com/feed/update/urn:li:activity:7538361753534050304
