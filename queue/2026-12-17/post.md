@@ -26,3 +26,5 @@ When do you expect the first customer to go live?
 
 Sources: Khazna via Khaleej Times and The National (8 Dec); Gulf News
 #VentureCapital #GCC #SaudiArabia #AI #DataCenters #UAE
+
+Buffer post id (scheduled by GitHub Action): 6b20a0528f61f5c2da476757 · status scheduled
