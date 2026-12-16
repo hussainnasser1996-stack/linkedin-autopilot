@@ -1,6 +1,6 @@
 # 2026-12-18: Abu Dhabi has 400+ autonomous vehicles, about 100 with no safety supervisor (Arabic DRAFT)
 
-Pillar: Robotics, autonomy & mobility · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: pending
+Pillar: Robotics, autonomy & mobility · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: 6b21f2213bd148c2c9a0e048
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-18-abu-dhabi-av-ar.png
 
 ## Caption
