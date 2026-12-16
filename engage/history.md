@@ -372,3 +372,15 @@
 2026-12-15 | International Cement Review | https://www.linkedin.com/posts/international-cement-review_al-ghurair-launches-aed748m-bid-for-control-activity-7538165059588608000-K7Qp
 2026-12-15 | Mohamed Medhat Elshoubary | https://www.linkedin.com/posts/mohamedmedhatelshoubary_gcc-saudiarabia-mena-activity-7538184768807489536-oRcR
 2026-12-15 | Mohamed Soliman | https://www.linkedin.com/feed/update/urn:li:activity:7538361753534050304
+2026-12-16 | Mithaqlaw | https://www.linkedin.com/posts/mithaqlaw_mithaqlawfirm-privateequity-ma-activity-7538666403458097152-SIUP
+2026-12-16 | John Walsh | https://www.linkedin.com/posts/johncwalsh_saudi-re-signs-sar1115m-reinsurance-contracts-activity-7538546157493469185-ls4K
+2026-12-16 | Dr khaled Alqahtani | https://www.linkedin.com/posts/dr-khaled-alqahtani-1938445b_aetaezaepaeraeaabraepaesaeqaeyaepaeuaepaes-activity-7538652583096389632-0w8v
+2026-12-16 | Peyman Parsi | https://www.linkedin.com/posts/peymanparsi-scale_gcc-mergersandacquisitions-techduediligence-activity-7538476241751019520-Xp4v
+2026-12-16 | The Experts | https://www.linkedin.com/posts/theexpertsclub_gulf-ipos-in-2026-order-books-were-strong-activity-7538498331132620800-V2U4
+2026-12-16 | Blossom Accelerator | https://www.linkedin.com/posts/blossomaccel_were-pleased-to-welcome-blossom-accelerator-activity-7538596086349950977-0-q8
+2026-12-16 | Vivek Joshi | https://www.linkedin.com/posts/vivekjoshi14_mergersandacquisitions-corporatestrategy-activity-7538807186832080896-oX_2
+2026-12-16 | Oluwakemi Owonubi Babalogbon | https://www.linkedin.com/posts/oluwakemi-babalogbon_thepatientcapitalmemo-domesticcapital-institutionalcapital-activity-7538520820646608896--98i
+2026-12-16 | Middle East CEO | https://www.linkedin.com/posts/middle-east-ceo_strideventures-saudiarabia-venturedebt-activity-7538649111630176256-Ewdw
+2026-12-16 | Denis Mazentsev | https://www.linkedin.com/posts/denis-mazentsev-49008b430_thefineprint-capitalallocation-uaemarkets-activity-7538530311480111104-395m
+2026-12-16 | Sachin Aiyappa | https://www.linkedin.com/posts/sachin-aiyappa-a2bbb694_thegcccompass-uae-saudiarabia-activity-7538547487024836610-_EEK
+2026-12-16 | menagrid.co | https://www.linkedin.com/posts/menagrid_mena-fintech-uae-activity-7538493588188352512-tTUw

@@ -1,0 +1,31 @@
+[
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_amazons-first-open-model-what-gulf-buyers-activity-7538120929378332672-ULnL",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-14T06:01:21.078Z",
+  "text": "Amazon released its first open-weights model on 1 Dec. It's called Ergo, and it has 1.1 trillion parameters. The slides cover what it means for Gulf buyers.\n\nOpen weights means you can download the model and run it on your own servers. For a Gulf bank or ministry with data-residency rules, that is the main reason to look at it.\n\nTwo things:\n\n1. Only 55B parameters are active per token, about 5% of the model. Bedrock prices it at $1 per million input tokens and $3 per million output.\n\n2. The licence has one limit. As reported, model-as-a-service firms with over $20m in revenue need a separate agreement with Amazon.\n\nArabic is the open question. The launch material I read doesn't report Arabic results.\n\nHUMAIN says its own stack arrives tomorrow, including a 3-trillion-parameter open-weight model (as reported).\n\nWhat would you test first?\n\nSources: VentureBeat; Dealroom; Amazon (re:Invent, 1 Dec); Arab News\n#VentureCapital #GCC #SaudiArabia #AI #LLM #Vision2030",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7538483361258815488-5jb-",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-15T06:01:31.572Z",
+  "text": "Broadcom made $22.3bn from AI chips in one quarter. That is up 245% in a year.\n\nAI is now 63% of its $35.4bn quarterly revenue. For next quarter it guides $26.0bn of AI revenue, about 17% more.\n\nTwo things I noticed:\n\n1. Most of it is custom chips. About three-quarters of AI revenue came from chips Broadcom designs for specific customers (reported by Futurum).\n\n2. Memory is next. Micron reports on 17 Dec, and that will show whether the other big part of an AI server bill is growing as fast.\n\nMy read: when Gulf buyers plan AI compute, custom chips and memory deserve as much attention as the GPU order.\n\nIf you plan compute in the region, do custom chips come up in your talks yet?\n\nSources: Broadcom 8-K (9 Dec 2026); StockAnalysis; Futurum\n#VentureCapital #GCC #SaudiArabia #AI #Semiconductors",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7537758548890419200-IJei",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-13T06:01:22.837Z",
+  "text": "The wait to see a doctor in one Riyadh emergency department fell about 42%.\n\nThat's King Faisal Specialist Hospital. Its AI patient-flow centre now forecasts emergency demand 24 hours ahead, up from 12.\n\nTwo things I noticed:\n\n1. Total time in the ED fell about 30%. That happened while daily visits were up about 8.5% on 2022.\n\n2. Another Riyadh hospital has its own number. King Fahad Medical City cut dispensing errors from 1% to 0.24% with a digital medication system.\n\nMy read: hospital AI here now comes with operating results. If you sell software to hospitals in the region, expect buyers to ask for numbers like these.\n\nIf you build or buy hospital software here, which number do you get asked for first?\n\nSources: KFSHRC; WHX Tech report by NXT Horizon; Zawya\n#VentureCapital #GCC #SaudiArabia #AI #HealthTech #Vision2030",
+  "comments": [
+   {
+    "author": "Muhammad Zeeshan Taqi",
+    "text": "Your read is spot on, Hussain. Once AI comes with operating results like a 42% shorter wait, buyers stop asking about features and start asking about baselines. We see the same shift in finance, where CFOs in the Kingdom now want the before and after on close days or touchless rates before they sign. Cutting ED time while visits grew is the most convincing part of the KFSHRC story."
+   }
+  ]
+ }
+]
