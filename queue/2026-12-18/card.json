@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "lang": "ar",
+  "eyebrow": "القيادة الذاتية · أبوظبي",
+  "title": "أكثر من 400 مركبة ذاتية القيادة.",
+  "highlight": "نحو 100 منها بلا مشرف سلامة.",
+  "bars": [
+    {"label": "الأسطول كاملا", "value": 400, "display": "400+"},
+    {"label": "بلا مشرف سلامة", "value": 100, "display": "100", "highlight": true}
+  ],
+  "bars_caption": "عدد المركبات · ديسمبر 2026",
+  "sources": "ITC Abu Dhabi via Gulf News (9 Dec 2026) · Arabian Post"
+}

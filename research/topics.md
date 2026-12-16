@@ -68,7 +68,7 @@
   - 70,000+ trips in the first nine months of 2026 — Arabian Post (single source; phrase as reported)
   - Up to 20 trips per robotaxi per 12-hour shift; target 25% of trips smart/autonomous by 2040 — Gulf News (single source; phrase as reported)
 - Card: bars — Abu Dhabi AV fleet: total 400 · fully driverless 100 (highlight)
-- Status: open
+- Status: used 2026-12-18
 
 ### 6. Capital Power goes private at C$85: pensions and Temasek buy 12GW of power · Pillar 10 · Score 20/25 · Use: any day
 - Angle: Read it like a deal modeller: 23% to 33% premium, ~C$21bn with debt, for a fleet whose value rests on rising power demand. Long-term state and pension capital is buying the power layer under AI. Gulf funds look at the same assets.
