@@ -44,3 +44,5 @@ Second scan: §1 none; §2 none (each line adds a fact or claim); §6 no triads;
 Facts re-checked: 400+, ~100, 3m+ km, 106,000+, 70,000+ (9M 2026): caption and card match sources.
 Arabic final check: no minus signs, no harakat, no Eastern digits, no banned phrases from arabic-style §3. Hashtags 2 Arabic + 2 English.
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics or country comparison; ITC described neutrally, no judgement of any state body; no emojis/hype, no blame. Simplicity: 133 words, one idea, 2 points.
+
+Buffer post id (scheduled by GitHub Action): 6b21f2213bd148c2c9a0e048 · status draft
