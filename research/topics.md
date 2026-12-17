@@ -104,7 +104,7 @@
   - MAU ~5m (May) to ~15m (Oct 2026) — Dealroom (confirmed by Unite.AI; company-reported)
   - Total raised $128m per Dealroom vs $125m per Unite.AI — don't put a total on the card
 - Card: bars — monthly users: May 5m · Oct 15m (highlight)
-- Status: open
+- Status: used 2026-12-19
 
 ### 10. Oracle's clinical-note AI goes live in the UAE, hosted in-country · Pillar 4 · Score 18/25 · Use: any day
 - Angle: Hospital AI in the Gulf now ships with data kept in the country. The US number to beat is time saved; UAE buyers will ask for their own figure.
