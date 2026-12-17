@@ -384,3 +384,15 @@
 2026-12-16 | Denis Mazentsev | https://www.linkedin.com/posts/denis-mazentsev-49008b430_thefineprint-capitalallocation-uaemarkets-activity-7538530311480111104-395m
 2026-12-16 | Sachin Aiyappa | https://www.linkedin.com/posts/sachin-aiyappa-a2bbb694_thegcccompass-uae-saudiarabia-activity-7538547487024836610-_EEK
 2026-12-16 | menagrid.co | https://www.linkedin.com/posts/menagrid_mena-fintech-uae-activity-7538493588188352512-tTUw
+2026-12-17 | Tuba Terekli | https://www.linkedin.com/posts/tubaterekli_workforce-accommodation-housing-in-saudi-activity-7538979182136008705-dJ_3
+2026-12-17 | Kareem AlSadi | https://www.linkedin.com/posts/kareem-alsadi-7171882a_contributing-equipment-property-or-other-activity-7538887314056548352-iZ0b
+2026-12-17 | Mohammad Almogrin | https://www.linkedin.com/posts/almogrin_%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%86%D8%A7-activity-7538956399045836800-KyCQ
+2026-12-17 | Abdullah Aldharrab | https://www.linkedin.com/posts/abdullah-aldharrab-44b84516b_%D8%A8%D9%84%D9%88%D9%85-%D8%A5%D9%86%D9%81%D8%B3%D8%AA-%D8%AA%D8%B3%D8%AA%D8%AD%D9%88%D8%B0-%D8%B9%D9%84%D9%89-%D8%AD%D8%B5%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B3%D9%8A%D8%AF%D8%B1%D8%B3-%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-activity-7538859336559857665-DVqf
+2026-12-17 | Manish Kapoor | https://www.linkedin.com/feed/update/urn:li:activity:7538842382486683649
+2026-12-17 | AYAN PARTNERS | https://www.linkedin.com/posts/ayan-partners_privateequity-northafrica-fundclose-activity-7538932057842847744---sK
+2026-12-17 | Rafael S. Lajeunesse | https://www.linkedin.com/posts/rafael-s-lajeunesse-9bb0384_mergersandacquisitions-europe-yearinreview-activity-7538873962144120833-yHNF
+2026-12-17 | ONLYMORE Group | https://www.linkedin.com/posts/onlymore-group_b-capital-x-airev-a-first-uae-deal-3-lessons-activity-7539128550059192321-kl1o
+2026-12-17 | The Economic Times | https://www.linkedin.com/posts/economictimes_mumbai-based-growthcap-ventures-has-launched-activity-7538935672959676416-pFya
+2026-12-17 | Pooja Malik | https://www.linkedin.com/posts/pooja-malik-9bb6751a0_invest-seed-ai-activity-7538846299765460992-_Nk9
+2026-12-17 | Max Thomas | https://www.linkedin.com/posts/maxthomas_27-transactions-across-six-countries-omnicom-activity-7539082755297443840-YiWh
+2026-12-17 | Raghvi Mathur | https://www.linkedin.com/posts/raghvimathur_middleeastretail-uaeretail-gccbusiness-activity-7538854169718312960-StaH
