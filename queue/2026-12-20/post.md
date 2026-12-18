@@ -1,6 +1,6 @@
 # 2026-12-20 — Oracle's AI clinical-note tool goes live in the UAE
 
-Pillar: Applied AI: health & life sciences · Card: bars · Mode: auto · Buffer post id: (pending)
+Pillar: Applied AI: health & life sciences · Card: bars · Mode: auto · Buffer post id: 6b2495554487d8c96916a707
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-20-oracle-uae-clinical-ai.png
 Bank candidate: research/topics.md #10 (Use: any day). Target date: 2026-12-20 (Sun, card). 2026-12-19 already queued. Last history pillar: Games & interactive.
 Skipped: #4 PIF aluminium and #6 Capital Power (news older than 14 days); #7 Kepler Weber (auction on 17 Dec cancelled for lack of minimum acceptance, so writing it up would put a sovereign-linked fund in a negative light: sensitivity rule); #8 HUMAIN stack (I couldn't confirm the 15 Dec launch).
@@ -45,3 +45,5 @@ Facts re-checked: 400,000+ (Dec/Sep), 200,000+ (Feb), ~40% (Feb, US), 10 Dec, ho
 Sensitivity: no government body, no geopolitics, no one blamed. Hard rules: pass. Words: 150 (body).
 
 Buffer post id (scheduled by GitHub Action): 6b2495554487d8c96916a707 · status scheduled
+
+Buffer post id (scheduled by GitHub Action): 6b2495554487d8c96916a707
