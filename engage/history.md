@@ -396,3 +396,16 @@
 2026-12-17 | Pooja Malik | https://www.linkedin.com/posts/pooja-malik-9bb6751a0_invest-seed-ai-activity-7538846299765460992-_Nk9
 2026-12-17 | Max Thomas | https://www.linkedin.com/posts/maxthomas_27-transactions-across-six-countries-omnicom-activity-7539082755297443840-YiWh
 2026-12-17 | Raghvi Mathur | https://www.linkedin.com/posts/raghvimathur_middleeastretail-uaeretail-gccbusiness-activity-7538854169718312960-StaH
+2026-12-18 | Akif Mahmood | https://www.linkedin.com/posts/akifmahmood_more-investors-not-bigger-deals-how-public-activity-7539238280194777088-dia5
+2026-12-18 | Wura Kayode | https://www.linkedin.com/posts/wurakayode_africavc-gpseeding-gpstakes-activity-7539230336317014016-5D2Q
+2026-12-18 | Vladimir Malenko | https://www.linkedin.com/posts/vladimir-malenko-52221b25_saudiarabia-tadawul-capitalmarkets-activity-7539237030770290688-2YIa
+2026-12-18 | Nermeen Mansour , CMA, DIP IFR | https://www.linkedin.com/posts/nermeenmansour_ias-38-intangible-assets-activity-7539215315558354944-GhLO
+2026-12-18 | Hugh D. Odom | https://www.linkedin.com/posts/hugh-d-odom-a13b7025_mtn-group-and-ihs-holding-have-extended-the-activity-7539346793214414848-RJbS
+2026-12-18 | Sahil Vasdev | https://www.linkedin.com/posts/sahil-vasdev-a791b1135_gcc-outsourcing-ai-activity-7539240221398253568-nRsk
+2026-12-18 | Matthew Hutchins | https://www.linkedin.com/posts/matthew-hutchins-71119a119_mergersandacquisitions-sellside-transactions-activity-7539253429366476802-n3wD
+2026-12-18 | Carl G Sills | https://www.linkedin.com/posts/carl-g-sills-13995633_mergersandacquisitions-middlemarket-silverflamex-activity-7539415485818273792-8t-M
+2026-12-18 | Kübra Boz Binzat | https://www.linkedin.com/posts/kubrabozbinzat_kubai-intelligence-issue01-beyond-the-hype-activity-7539206165021290496-90pL
+2026-12-18 | Gulf Startups Pulse | https://www.linkedin.com/posts/gulf-startups-pulse_fintech-uae-bankingtech-activity-7539268472115978240-Ay2l
+2026-12-18 | 🌮⭐️ TacoStars | https://www.linkedin.com/posts/tacostars_community-win-retailhub-has-raised-a-12m-activity-7539208228920893440-Svh6
+2026-12-18 | Mohamed Kousa .AI Deal Maker | https://www.linkedin.com/posts/mohamedkousa_uae-agenticai-startups-activity-7539200341465001984-K4DU
+2026-12-18 | Saudi Arabia AI Stocks | أسهم السعودية | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%B3%D9%87%D9%85-%D8%A8%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-8210-%D8%A3%D9%8A%D9%86-%D9%8A%D9%82%D9%81-%D8%A7%D9%84%D8%A2%D9%86-activity-7539238330178359296-1u0J
