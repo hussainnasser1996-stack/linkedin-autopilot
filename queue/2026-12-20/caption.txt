@@ -1,0 +1,18 @@
+Oracle says its AI note tool has saved US doctors more than 400,000 hours. In February it was more than 200,000.
+
+On 10 Dec the tool went live in the UAE. It runs on Oracle's cloud inside the country, so patient data stays local.
+
+It listens to the visit and drafts the clinical note for the doctor to sign.
+
+Two things I'd watch:
+
+1. A local number. The time-saved figures are all from the US, including about 40% less note time per patient (company figures, February). UAE hospitals will want their own.
+
+2. Arabic. The release doesn't mention Arabic notes. For a Gulf clinic, that's the first question I'd ask.
+
+Keeping data in the country now looks like the starting point for Gulf hospital AI. Buyers will judge it on time saved per doctor.
+
+If you run a clinic here, what would you need to see before switching it on?
+
+Sources: Oracle press releases (10 Dec, 14 Sep, 12 Feb 2026)
+#VentureCapital #GCC #SaudiArabia #HealthTech #AI #UAE

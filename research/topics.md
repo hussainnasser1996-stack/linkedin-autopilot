@@ -112,7 +112,7 @@
   - AI agent clinical note capabilities available in the UAE, running on Oracle Cloud Infrastructure in the UAE, 10 Dec — Oracle https://oracle.com/news/announcement/oracle-health-launches-ai-clinical-capabilities-in-the-uae-2026-12-10 (primary; page returned 403, details via search summary — re-check before use)
   - 400,000+ physician hours saved since the US launch — Oracle (primary; US figure, not UAE)
 - Card: compare — "US: 400,000+ hours saved" vs "UAE: live 10 Dec, data in-country"
-- Status: open
+- Status: used 2026-12-20
 
 ### 11. Actis puts $1.7bn into AI infrastructure outside Europe and the US, seeks Gulf co-investors · Pillar 8 · Score 17/25 · Use: any day (not the same week as #4 back to back)
 - Angle: Global infrastructure managers are coming to Gulf sovereign funds as partners on AI and cloud assets, not only as LPs.
