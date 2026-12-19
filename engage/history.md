@@ -409,3 +409,16 @@
 2026-12-18 | 🌮⭐️ TacoStars | https://www.linkedin.com/posts/tacostars_community-win-retailhub-has-raised-a-12m-activity-7539208228920893440-Svh6
 2026-12-18 | Mohamed Kousa .AI Deal Maker | https://www.linkedin.com/posts/mohamedkousa_uae-agenticai-startups-activity-7539200341465001984-K4DU
 2026-12-18 | Saudi Arabia AI Stocks | أسهم السعودية | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%B3%D9%87%D9%85-%D8%A8%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-8210-%D8%A3%D9%8A%D9%86-%D9%8A%D9%82%D9%81-%D8%A7%D9%84%D8%A2%D9%86-activity-7539238330178359296-1u0J
+2026-12-19 | Dmitry Bridzhe | https://www.linkedin.com/posts/bridzhe_a-gulf-market-entry-plan-should-start-with-activity-7539711170119897088-jn9Q
+2026-12-19 | Ryan Moynagh | https://www.linkedin.com/posts/rmoynagh_gcc-saudiarabia-uae-activity-7539887241746173952--vxZ
+2026-12-19 | Hussein Kadhim | https://www.linkedin.com/posts/vrax_saudi-market-weekly-review-december-13-activity-7539691246462758912-PqHE
+2026-12-19 | Nicholas Marshi | https://www.linkedin.com/posts/bdcpublicationsllc_saba-keeps-buying-blackrock-tcp-taking-its-activity-7539734736999469056-x572
+2026-12-19 | Alaa Eldakrouri | https://www.linkedin.com/posts/allaa-aldakrory_mergersandacquisitions-uae-gcc-activity-7539559753442750465-otgq
+2026-12-19 | Nishat P. | https://www.linkedin.com/posts/nishat-p_manda-technologyintegration-transformation-activity-7539758897738350592-vs5n
+2026-12-19 | Lucinda Guthrie | https://www.linkedin.com/posts/lucinda-guthrie-39917816_with-the-launch-of-mergermarkets-fy26-highlights-activity-7539626731628949506-L2Eu
+2026-12-19 | Valu8 Asia | https://www.linkedin.com/posts/valu8-asia_mandalas-next-fund-already-has-caviar-lined-activity-7539596634540666882-IMSn
+2026-12-19 | Startup Researcher | https://www.linkedin.com/posts/startup-researcher_venturecapital-mena-saudiarabia-activity-7539635207067439105-g7kL
+2026-12-19 | Alex Zhukov | https://www.linkedin.com/posts/alex-zhukov_embeddedfinance-b2bpayments-activity-7539632414311055360-c2jE
+2026-12-19 | Dan Clark | https://www.linkedin.com/posts/danclark1771_its-the-weekend-for-some-of-your-investors-activity-7539601219489800192-OEkx
+2026-12-19 | Tony Duong | https://www.linkedin.com/posts/tony-duong-01091231_message-2-southeast-asia-private-equity-activity-7539566429138874368-JbfW
+2026-12-19 | Amr Massry | https://www.linkedin.com/posts/amrmassry_media-advertising-gcc-activity-7539630778465488896-1Zxc
