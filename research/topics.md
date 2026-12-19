@@ -14,6 +14,8 @@
   - I couldn't find dated Tadawul IPO subscriptions or listings, AGMs, dividend record dates or sukuk in the week, or MAGNiTT/Wamda report dates. I couldn't find a gaming or esports event in the region this week. No OPEC+ meeting; next Fed decision 27 Jan 2027.
 
 ## Past events (outcomes)
+- 2026-12-17: Micron fiscal Q1 2027 — revenue $63.61bn (+366% YoY, +17% QoQ), GAAP gross margin 86.7%; Q2 guide $68.0bn ± $1.5bn (https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm) — used for 2026-12-21
+- 2026-12-17: Kepler Weber partial tender (Mubadala Capital fund) — auction not held, 20% minimum not reached, no shares bought; fund stays at 9.32% (https://moneytimes.com.br/mubadala-nao-consegue-adesao-minima-em-opa-na-kepler-weber-fets)
 - 2026-12-09: FOMC — Fed raised 25bp to 4.00–4.25% (unanimous); median dot 4.6% for end-2027 (https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)
 - 2026-12-09: SAMA — repo +25bp to 4.75%, reverse repo 4.25%, effective 10 Dec; UAE base rate 4.15%, Qatar repo 4.6%, Bahrain 4.75%, Oman 4.75%, Kuwait +50bp to 4% (https://www.arabnews.com/finance/saudi-arabia-gulf-central-banks-raise-interest-rates-after-fed-hike-3015924)
 - 2026-12-09: Broadcom Q4 FY2026 — revenue $35.4bn (+97%), AI semiconductor revenue $22.3bn (+245%); Q1 guide revenue ~$38.7bn, AI $26.0bn; FY2026 revenue $106.5bn (+67%) (https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
@@ -86,7 +88,7 @@
   - Price raised 6 Dec from R$7.50 to R$8.00; max value ~R$490m — InvestNews (single source for the raise; phrase as reported)
   - Auction 17 Dec on B3, settlement 6 Jan 2027 — Enterprise (confirmed by InvestNews)
 - Card: bars — Stake today 9.32% · Minimum to proceed 20% · Maximum 45% (highlight)
-- Status: open (used in newsletter 2026-12-13)
+- Status: closed 2026-12-19 (auction cancelled, minimum not reached; not used: sensitivity)
 
 ### 8. HUMAIN's full stack goes live in Saudi on 15 Dec · Pillar 3 · Score 19/25 · Use: on/after 2026-12-15
 - Angle: Software, inference and infrastructure all run in the Kingdom. What buyers will check: Arabic quality, price per token, and licence terms. Report only what HUMAIN publishes on the day; the 3T and 88% claims are the company's, not benchmarked.

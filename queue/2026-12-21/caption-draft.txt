@@ -1,0 +1,20 @@
+Micron's revenue hit $63.6bn in a single quarter. A year ago it was $13.6bn. Swipe to see what's really driving it.
+
+Its fiscal Q1 2027 results landed on 17 Dec, a pivotal moment for AI memory. Revenue is up 366% on a year ago.
+
+Two things stood out:
+
+1. Data centres are now about two-thirds of revenue (66%). Cloud Memory and Core Data Center together brought in $41.8bn — up from $7.7bn a year ago.
+
+2. Gross margin was 86.7%, up from 56.0%. Micron now keeps far more of each dollar it sells.
+
+It's not just about GPUs anymore. It's about memory too.
+
+Micron guides $68.0bn for next quarter.
+
+For Gulf compute buyers, memory price and supply belong in the plan next to the GPUs.
+
+Are you locking in memory supply early, or waiting for prices to ease?
+
+Sources: Micron Q1 FY2027 results (8-K, 17 Dec)
+#VentureCapital #GCC #SaudiArabia #AI #Semiconductors #DataCenters

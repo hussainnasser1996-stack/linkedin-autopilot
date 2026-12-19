@@ -1,0 +1,20 @@
+{
+  "title": "Micron: $63.6bn in one quarter, up 366%",
+  "sources": "Micron Technology fiscal Q1 2027 results (quarter to 3 Dec 2026), press release and SEC 8-K, 17 Dec 2026.",
+  "slides": [
+    {"type": "cover", "eyebrow": "AI compute · Memory", "title": "Micron: $63.6bn in one quarter.", "highlight": "Up 366% on a year ago.", "sub": "Where the growth came from, in 8 slides."},
+    {"type": "stat", "eyebrow": "The quarter", "number": "$63.6bn", "label": "Micron revenue, fiscal Q1 2027", "note": "Quarter to 3 Dec, reported 17 Dec. A year ago: $13.6bn."},
+    {"type": "bars", "eyebrow": "Data centre revenue", "title": "Cloud Memory + Core Data Center units", "bars": [
+      {"label": "A year ago", "value": 7.7, "display": "$7.7bn"},
+      {"label": "Fiscal Q1 2027", "value": 41.8, "display": "$41.8bn", "highlight": true}]},
+    {"type": "stat", "eyebrow": "The mix", "number": "66%", "label": "Of revenue now comes from data centres", "note": "About two-thirds of the $63.6bn."},
+    {"type": "bars", "eyebrow": "Gross margin", "title": "Micron keeps far more of each dollar", "bars": [
+      {"label": "A year ago", "value": 56.0, "display": "56.0%"},
+      {"label": "Fiscal Q1 2027", "value": 86.7, "display": "86.7%", "highlight": true}]},
+    {"type": "stat", "eyebrow": "Next quarter", "number": "$68.0bn", "label": "Micron's revenue guide for fiscal Q2 2027", "note": "Its own forecast, not a result."},
+    {"type": "points", "eyebrow": "My read", "title": "What it means for Gulf compute plans", "points": [
+      "Data centres bring in about two-thirds of Micron's revenue.",
+      "Memory price and supply belong in the plan next to the GPUs."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "Whether Micron reaches its $68.0bn guide next quarter.", "question": "Are you locking in memory supply early, or waiting for prices to ease?"}
+  ]
+}
