@@ -47,3 +47,5 @@ Draft: caption-draft.txt. Tells marked and changes:
 - "Swipe to see what's really driving it" (§3 "really") → "The slides show where the growth came from."
 - "Two things stood out:" → "Two things:" (voice sample). "hit"/"landed" → plain "was"/"came out".
 - Second scan: §1 none; §2 none (each short line adds a figure or a question); §6 none (two points; slides have two points); §8 no em/en dashes in caption or slides; §19 no bold or labels.
+
+Buffer post id (scheduled by GitHub Action): 6b25e69cf769fff1151ea2d2 · status scheduled
