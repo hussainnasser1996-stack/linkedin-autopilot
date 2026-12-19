@@ -1,7 +1,7 @@
 # 2026-12-21 Micron: $63.6bn in one quarter, up 366% (carousel)
 
 Pillar: AI compute & chips · Format: carousel (8 slides, PDF) · Mode: auto
-Buffer post id: pending (GitHub Action)
+Buffer post id: 6b25e69cf769fff1151ea2d2 (scheduled by the GitHub Action)
 PDF: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/docs/2026-12-21-micron-q1-fy27-memory.pdf
 Cover: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-21-micron-q1-fy27-memory-cover.png
 
