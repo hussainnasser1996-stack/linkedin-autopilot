@@ -1,6 +1,6 @@
 # 2026-12-22 — PIF puts EA, Scopely and ESL FACEIT under Savvy Entertainment
 
-Pillar: Games & interactive · Card: bars · Mode: auto · Buffer post id: (pending, GitHub Action)
+Pillar: Games & interactive · Card: bars · Mode: auto · Buffer post id: 6b2737ba8853afb10bfe2522
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-22-savvy-entertainment.png
 Bank candidate: research/topics.md #1 (Use: any day). Target date: 2026-12-22 (Tue, card). 2026-12-21 already queued. Last history pillar: AI compute & chips.
 Overlap check: Savvy/Moonton (15 Nov) and GTA VI (3 Dec) are different stories; no Savvy Entertainment post in the last 60 days.
