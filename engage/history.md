@@ -422,3 +422,15 @@
 2026-12-19 | Dan Clark | https://www.linkedin.com/posts/danclark1771_its-the-weekend-for-some-of-your-investors-activity-7539601219489800192-OEkx
 2026-12-19 | Tony Duong | https://www.linkedin.com/posts/tony-duong-01091231_message-2-southeast-asia-private-equity-activity-7539566429138874368-JbfW
 2026-12-19 | Amr Massry | https://www.linkedin.com/posts/amrmassry_media-advertising-gcc-activity-7539630778465488896-1Zxc
+2026-12-20 | Founder Finance | https://www.linkedin.com/posts/founderfinance-sa_founderfinance-venturecapital-seriesc-activity-7540100784781201409-vEG5
+2026-12-20 | Dina Shmuley | https://www.linkedin.com/posts/dina-shmuley_projectfinance-aiinfrastructure-capitalallocation-activity-7540134463352250368-D40n
+2026-12-20 | Decoded by TII World | https://www.linkedin.com/posts/decodedbytii-world_decodedworldin90seconds-datacenters-ai-activity-7540072173110226944-tmwS
+2026-12-20 | AirPro News | https://www.linkedin.com/posts/airpronews_aviation-aerospace-mergersandacquisitions-activity-7540168172499410945-q-Du
+2026-12-20 | Building Venture | https://www.linkedin.com/posts/buildingventure_venture-firm-creandum-raised-750m-for-startups-activity-7539989187958226944-8z33
+2026-12-20 | Aanchal K. | https://www.linkedin.com/posts/anchalm19_two-dubai-fintechs-are-fighting-for-the-same-activity-7539963017120301056-Q6tP
+2026-12-20 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_saudi-weekly-market-update-activity-7540005504312348673-Fblf
+2026-12-20 | MenaptBytes by AIA | https://www.linkedin.com/posts/menaptbytes-by-aia_adx-announcement-binding-agreement-iq-group-enpdf-activity-7539971014143680512-05yC
+2026-12-20 | Kevin Steckel | https://www.linkedin.com/posts/kevinsteckel_saudiarabia-germanmittelstand-bvmw-activity-7540272513902354432-2Z_T
+2026-12-20 | Ariel Agor | https://www.linkedin.com/posts/activity-7540087522920443904-YjNx
+2026-12-20 | Anmol Garg | https://www.linkedin.com/posts/anmol-garg-7483a0113_dubai-dib-emiratesislamic-activity-7540123263193251840-UpQZ
+2026-12-20 | Necolas Hamwi | https://www.linkedin.com/posts/necolashamwi_saudi-tech-investment-stopped-being-a-slide-activity-7539930418767151104-oIJ4
