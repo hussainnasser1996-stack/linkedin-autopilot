@@ -43,3 +43,5 @@ Pre-Humanizer caption: queue/2026-12-22/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads (three company names are the real list); §8 zero em/en dashes; §19 no bold.
 Facts re-checked: 16 Dec, ~$55bn, August, $4.9bn 2023, Wilson/Canfield roles, phased/proposed all match sources. Card (~$55bn, $4.9bn, Wilson, proposed/phased) matches the caption.
 Sensitivity: PIF described neutrally (its own words), no judgement of a state body, no geopolitics, no one blamed. Hard rules: pass. Words: 129 (body).
+
+Buffer post id (scheduled by GitHub Action): 6b2737ba8853afb10bfe2522 · status scheduled
