@@ -28,7 +28,7 @@
   - Andrew Wilson CEO of Savvy Entertainment and stays EA CEO; Stuart Canfield CFO of both — Arab News (confirmed by Fast Company ME)
   - EA net revenue $7.53bn for the year to 31 Mar 2026 — Arab News (single source; "reported")
 - Card: bars — group deal sizes: EA ~$55bn (highlight) · Scopely $4.9bn (open TechCrunch to confirm before use)
-- Status: open
+- Status: used 2026-12-22
 
 ### 2. Kingdom Holding explores buying 17% of Riyad Bank from PIF for SAR14.28bn · Pillar 5 · Score 22/25 · Use: any day
 - Angle: The year's biggest Saudi bank-ownership change, if it goes ahead. PIF recycles a stake to a listed local holder. Read it like an investor: price near market, non-binding, three months to decide.
