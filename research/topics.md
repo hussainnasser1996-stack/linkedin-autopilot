@@ -38,7 +38,7 @@
   - PIF's Riyad Bank stake from 21.75% to about 4.75% — Enterprise https://enterpriseam.com/ksa/2026/12/14/kingdom-holding-moves-to-buy-17-of-riyad-bank-from-pif-for-sar-14-28-bn/ (single source; "reported")
   - SAR21 is under 2% above the SAR20.61 close — Enterprise ("reported")
 - Card: compare — "Before: PIF 21.75%" vs "After (if completed): Kingdom Holding 17%, PIF ~4.75%"
-- Status: open
+- Status: used 2026-12-23
 
 ### 3. HUMAIN's first AI campus: 250MW in Q1 2027, 3GW by 2030 · Pillar 2 · Score 21/25 · Use: any day (note the 2.7T model if it launches before use)
 - Angle: First concrete phasing of HUMAIN's own capacity. Power and permits are the pitch: about 14 days to permit in the Kingdom (CEO's claim). Pair with the 2.7T model only as context.
