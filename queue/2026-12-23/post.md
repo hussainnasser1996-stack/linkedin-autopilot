@@ -40,3 +40,5 @@ Pre-Humanizer caption: queue/2026-12-23/caption-draft.txt. Voice sample: guidanc
 Second scan: §1 none; §2 none; §6 no triads; §8 zero em/en dashes; §19 no bold.
 Facts re-checked: SAR14.28bn, 17%, 680m, SAR21, ~$3.8bn, 12 Dec, 21.75% to ~4.75% (reported), 16.87%, three months to ~12 March, SAR20.61, <2% all match sources. Card (21.75%, 17%, ~4.75%, SAR14.28bn, 680m at SAR21, 12 Dec, ~12 March) matches the caption.
 Sensitivity: PIF and Kingdom Holding described neutrally with reported facts; no judgement of a state body, no geopolitics, no person named or blamed. Hard rules: pass. Words: 133 (body).
+
+Buffer post id (scheduled by GitHub Action): 6b28891f69ca630ae2675e14 · status scheduled
