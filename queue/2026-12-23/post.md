@@ -1,6 +1,6 @@
 # 2026-12-23 — Kingdom Holding explores buying 17% of Riyad Bank from PIF
 
-Pillar: Applied AI: finance & capital markets (Saudi deal read) · Card: bars · Mode: auto · Buffer post id: pending
+Pillar: Applied AI: finance & capital markets (Saudi deal read) · Card: bars · Mode: auto · Buffer post id: 6b28891f69ca630ae2675e14
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-23-riyad-bank-stake.png
 Bank candidate: research/topics.md #2 (Use: any day). Target date: 2026-12-23 (Wed, card). 2026-12-22 already queued. Last history pillar: Games & interactive.
 Overlap check: no Riyad Bank / Kingdom Holding post in the last 60 days (Saudi bank posts 8 Dec and 16 Dec were monthly profits and SAMA rate).
@@ -42,3 +42,5 @@ Facts re-checked: SAR14.28bn, 17%, 680m, SAR21, ~$3.8bn, 12 Dec, 21.75% to ~4.75
 Sensitivity: PIF and Kingdom Holding described neutrally with reported facts; no judgement of a state body, no geopolitics, no person named or blamed. Hard rules: pass. Words: 133 (body).
 
 Buffer post id (scheduled by GitHub Action): 6b28891f69ca630ae2675e14 · status scheduled
+
+Buffer post id (scheduled by GitHub Action): 6b28891f69ca630ae2675e14
