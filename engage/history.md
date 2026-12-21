@@ -434,3 +434,15 @@
 2026-12-20 | Ariel Agor | https://www.linkedin.com/posts/activity-7540087522920443904-YjNx
 2026-12-20 | Anmol Garg | https://www.linkedin.com/posts/anmol-garg-7483a0113_dubai-dib-emiratesislamic-activity-7540123263193251840-UpQZ
 2026-12-20 | Necolas Hamwi | https://www.linkedin.com/posts/necolashamwi_saudi-tech-investment-stopped-being-a-slide-activity-7539930418767151104-oIJ4
+2026-12-21 | Hassan A. Khatib | https://www.linkedin.com/posts/hassan-a-khatib-47a218283_kpmg-tasi-ipo-activity-7540312919696310272-ev3f
+2026-12-21 | Salome Skhirtladze, CFA | https://www.linkedin.com/posts/salome-skhirtladze-cfa-90bb7a29_neobanks-digitalbanking-fintech-activity-7540620023401242624-x0_b
+2026-12-21 | Sherif Abdelaty | https://www.linkedin.com/posts/sabdelaty_saudiarabia-founders-activity-7540298696341647360-t74O
+2026-12-21 | Zahlix | https://www.linkedin.com/posts/zahlix_valuation-businessvaluation-esop-activity-7540452773956370433-64lP
+2026-12-21 | ArabFounders | https://www.linkedin.com/posts/arabfounders-%D8%B9%D8%B1%D8%A8-%D9%81%D8%A7%D9%88%D9%86%D8%AF%D8%B1%D8%B2_moneymoon-sibcapital-s60ventures-activity-7540390224128897024-pAzu
+2026-12-21 | PAAD | https://www.linkedin.com/posts/private-advisory-abu-dhabi_project-finance-licences-and-rulebooks-move-activity-7540339380427751425-O6qF
+2026-12-21 | Rachel A. Z. | https://www.linkedin.com/posts/rachel-z_emergingmanagers-fundraising-privatemarkets-activity-7540441038742560769-UdVj
+2026-12-21 | Challenger Capital | https://www.linkedin.com/posts/challenger-capital_googlecom-activity-7540409412046405632-ufxJ
+2026-12-21 | Vanguard Community Labs (VC LABS) | https://www.linkedin.com/posts/vanguard-community-labs_european-fintech-and-ai-founders-rarely-stall-activity-7540534015225683969-dra4
+2026-12-21 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_gcc-weekly-market-update-activity-7540401181932679168-QMPK
+2026-12-21 | Hussein Kadhim | https://www.linkedin.com/posts/vrax_tadawul-tasi-saudistocks-activity-7540415720522838016-s-Xv
+2026-12-21 | Walid Dinana | https://www.linkedin.com/posts/walid-dinana-b35ba7145_efeso-privateequity-egypt-activity-7540362471711248384-DADs
