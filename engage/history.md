@@ -446,3 +446,15 @@
 2026-12-21 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_gcc-weekly-market-update-activity-7540401181932679168-QMPK
 2026-12-21 | Hussein Kadhim | https://www.linkedin.com/posts/vrax_tadawul-tasi-saudistocks-activity-7540415720522838016-s-Xv
 2026-12-21 | Walid Dinana | https://www.linkedin.com/posts/walid-dinana-b35ba7145_efeso-privateequity-egypt-activity-7540362471711248384-DADs
+2026-12-22 | Masum Billah | https://www.linkedin.com/posts/masum-billah-9669531a1_saudi-ai-startups-secure-record-232m-in-activity-7540762357065555968-75at
+2026-12-22 | MENA Startup Digest | https://www.linkedin.com/posts/menastartupdigest_saudi-fintech-moneymoon-raises-sar-23m-series-activity-7540695245144002561-PN8o
+2026-12-22 | Builders MEA | https://www.linkedin.com/posts/buildersmea_islam-shawky-built-paymob-in-cairo-for-merchants-activity-7540690158489227264-7uJC
+2026-12-22 | Insighter+ | https://www.linkedin.com/posts/insighter-plus_insighterplus-gulf-middleeast-activity-7540687578560212992-VpjJ
+2026-12-22 | The Saudi Times | https://www.linkedin.com/posts/the-saudi-times_salla-ipo-could-come-in-2027-with-moelis-activity-7540797868337704960-qzmW
+2026-12-22 | Sapien Ventures | https://www.linkedin.com/posts/sapienventures_fintech-gcc-activity-7540695059407523840-_i9W
+2026-12-22 | Able Ejiofor | https://www.linkedin.com/posts/able-ejiofor_a-moroccan-courier-company-that-has-represented-activity-7540746494874906624-hy8I
+2026-12-22 | Yazeed Alhayyaf SOCPA, CPA, ASA | https://www.linkedin.com/posts/yazeedalhayyaf_corporategovernance-saudiexchange-leadership-activity-7540679979546775552-W0OO
+2026-12-22 | CA. Harshit Jain | https://www.linkedin.com/posts/ca-harshit-jain-a185a7104_tgl21d26-activity-7540695053350952960-NLQd
+2026-12-22 | Kaleem Farooq | https://www.linkedin.com/posts/activity-7540846570704134144-Dfqx
+2026-12-22 | MOYKA CONSULTS | https://www.linkedin.com/posts/moyka-consults_artificialintelligence-saudiarabia-enterprisesales-activity-7540771279390367744-krB9
+2026-12-22 | Fergus Dunn | https://www.linkedin.com/posts/fergusmdunn_lp-grid-wk-51-nvr-activity-7540694114074361856-0DG9
