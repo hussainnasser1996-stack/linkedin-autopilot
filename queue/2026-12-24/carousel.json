@@ -1,0 +1,18 @@
+{
+  "title": "HUMAIN's first AI campus: Q1 2027, up to 250MW",
+  "sources": "Arab News / Asharq Bloomberg, 17 Dec 2026 (CEO Tareq Amin); Asharq Al-Awsat, 18 Dec 2026.",
+  "slides": [
+    {"type": "cover", "eyebrow": "Data centres · Saudi AI", "title": "HUMAIN's first AI campus: Q1 2027.", "highlight": "Up to 250MW, in phases.", "sub": "What's planned and how fast, in 8 slides."},
+    {"type": "stat", "eyebrow": "The timing", "number": "Q1 2027", "label": "Target opening of HUMAIN's first AI campus", "note": "Given by CEO Tareq Amin on 17 Dec."},
+    {"type": "stat", "eyebrow": "The first step", "number": "250MW", "label": "Up to, brought online in phases", "note": "Powered capacity HUMAIN says is on schedule."},
+    {"type": "bars", "eyebrow": "Against the goal", "title": "Capacity, MW", "bars": [
+      {"label": "Coming online now (up to)", "value": 250, "display": "250MW", "highlight": true},
+      {"label": "HUMAIN target by 2030", "value": 3000, "display": "3,000MW"}]},
+    {"type": "stat", "eyebrow": "The plan", "number": "7", "label": "Large AI campuses planned in the Kingdom", "note": "250MW is about one-twelfth of the 3GW goal."},
+    {"type": "stat", "eyebrow": "The speed", "number": "14 days", "label": "To get permits in Saudi Arabia, per the CEO", "note": "He puts it at 14 to 18 months in the US, India and China."},
+    {"type": "points", "eyebrow": "My read", "title": "What I take from it", "points": [
+      "The build is moving fast, with permits in about 14 days.",
+      "Next is who fills the capacity first."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "Whether the first campus opens in Q1 2027, and who its first customers are.", "question": "Would you book AI capacity in the Gulf before a campus opens?"}
+  ]
+}
