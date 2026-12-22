@@ -48,7 +48,7 @@
   - Permitting about 14 days vs 14–18 months in the US, India and China, per the CEO — Arab News (confirmed by Asharq Al-Awsat); company claim
   - 2.7T-parameter sovereign model targeted before end-2026; current HUMAIN-M3 is 428B — Arab News (confirmed by Asharq Al-Awsat; M3 by Zawya)
 - Card: bars — 250MW (Q1 2027, highlight) · 3,000MW (2030)
-- Status: open
+- Status: used 2026-12-24
 
 ### 4. Token prices fell 84% this year while agents took 79% of usage · Pillar 1 · Score 21/25 · Use: any day
 - Angle: Inference volume grew 25x but the price per token fell by more than 80%. Anyone selling compute or tokens from the Gulf earns on cost per token, not volume. OpenRouter traffic only, say so.
