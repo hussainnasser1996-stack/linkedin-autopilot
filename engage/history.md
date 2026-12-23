@@ -458,3 +458,15 @@
 2026-12-22 | Kaleem Farooq | https://www.linkedin.com/posts/activity-7540846570704134144-Dfqx
 2026-12-22 | MOYKA CONSULTS | https://www.linkedin.com/posts/moyka-consults_artificialintelligence-saudiarabia-enterprisesales-activity-7540771279390367744-krB9
 2026-12-22 | Fergus Dunn | https://www.linkedin.com/posts/fergusmdunn_lp-grid-wk-51-nvr-activity-7540694114074361856-0DG9
+2026-12-23 | Jules Chasles | https://www.linkedin.com/posts/jules-chasles_foreign-buyers-pulled-back-from-the-middle-activity-7541023583708352512-CyGe
+2026-12-23 | Théo Canale | https://www.linkedin.com/posts/theocanale_saudi-ai-startups-raised-232-million-from-activity-7541359439778500608-6FBh
+2026-12-23 | Mohamed El Gendy LL.M. | https://www.linkedin.com/posts/mohamed-el-gendy-ll-m-b7219b142_mergersandacquisitions-saudiarabia-privateequity-activity-7541092116328955905-3bOQ
+2026-12-23 | MVC & Partners | https://www.linkedin.com/posts/multiplyers_multiplyers-activity-7541216507209576450-92mD
+2026-12-23 | AraGeek 🚀 | https://www.linkedin.com/posts/arageek-com_menastartups-arageek-funding-activity-7541089460919373824-vOpO
+2026-12-23 | Plus VC (+VC) | https://www.linkedin.com/posts/plusvc_plus-signal-this-week-in-mena-venture-activity-7541191193632694273-xHtL
+2026-12-23 | NYOC Media | https://www.linkedin.com/posts/nyoc-media_two-brands-one-week-activity-7541344467442847744-A-bj
+2026-12-23 | Arihant Singh Rawal | https://www.linkedin.com/posts/arihant-rawal-27899kj_manda-privateequity-duediligence-activity-7541314148069064704-5_5O
+2026-12-23 | GCC Economic Times | https://www.linkedin.com/posts/gcceconomictimes_saudi-arabias-operating-revenues-index-rose-activity-7541082227116359680-JagO
+2026-12-23 | Alteia Group | https://www.linkedin.com/posts/alteia-group_strategic-partnership-activity-7541165697285046272-nq5D
+2026-12-23 | Mohammed Owais Khan | https://www.linkedin.com/posts/mohammed-owais-khan-5ab65512a_tajir-connect-saudi-arabias-b2b-marketplace-activity-7541188690086223872-sdB7
+2026-12-23 | The Path Less Ventured | https://www.linkedin.com/posts/thepathlessventured_stephanie-heller-galantine-and-fatou-diagne-activity-7541095259263475712-RrOF
