@@ -1,6 +1,6 @@
 # 2026-12-25: Token prices fell 84% in 2026 while agents took 79% of usage (Arabic DRAFT)
 
-Pillar: AI compute & chips · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: (pending)
+Pillar: AI compute & chips · Card: bars (lang ar) · Mode: auto; arabic_mode review → Buffer DRAFT · Buffer post id: 6b2b2c710e2d6912ecc4d017
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-25-token-prices-ar.png
 
 ## Caption
@@ -44,5 +44,8 @@ Second scan: §1 point 1 "مؤشر على السوق وليست السوق كل�
 Facts re-checked: 84%, $0.88, $0.14, week of 23 Nov, ~a fifth (Dec 2025), 79%, 54%: caption and card match the source.
 Arabic final check: no minus signs, no harakat, no Eastern digits, no banned phrases from arabic-style §3. Hashtags 2 Arabic + 2 English.
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics or country comparison, no GCC state body mentioned; no emojis/hype, no blame. Simplicity: 124 words, one idea, 2 points.
+
+Buffer post id (scheduled by GitHub Action): 6b2b2c710e2d6912ecc4d017 · status draft
+
 
 Buffer post id (scheduled by GitHub Action): 6b2b2c710e2d6912ecc4d017 · status draft
