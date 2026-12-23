@@ -57,7 +57,7 @@
   - 3.13 quadrillion tokens Dec 2025–Nov 2026, 25x the 127T a year earlier — OpenRouter (primary)
   - Agent API keys 79% of November tokens (19% in Dec 2025) but 54% of spend — OpenRouter (primary; also briefs.co)
 - Card: compare — "$0.88 per 1M tokens, Jan" vs "$0.14, Nov"; or bars agent share 19% → 79%
-- Status: open
+- Status: used 2026-12-25
 
 ### 5. Saudi asset managers pass SAR1.4tn; Alinma Investment +43% · Pillar 5 · Score 21/25 · Use: any day (not back to back with #2)
 - Angle: Saudi asset management grew 15.5% in a year, and bank-owned mid-tier managers grew fastest. Investor read, primary CMA data.

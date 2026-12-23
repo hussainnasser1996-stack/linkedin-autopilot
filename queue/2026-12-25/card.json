@@ -1,0 +1,13 @@
+{
+  "type": "bars",
+  "lang": "ar",
+  "eyebrow": "الحوسبة والرقائق · أسعار tokens",
+  "title": "تراجع 84% في سعر مليون token.",
+  "highlight": "خلال 2026 على OpenRouter.",
+  "bars": [
+    {"label": "أول أسبوع من يناير", "value": 0.88, "display": "0.88$"},
+    {"label": "أسبوع 23 نوفمبر", "value": 0.14, "display": "0.14$", "highlight": true}
+  ],
+  "bars_caption": "متوسط السعر لكل مليون token مدفوع · بالدولار",
+  "sources": "OpenRouter, State of AI 2026 (Dec 2026)"
+}
