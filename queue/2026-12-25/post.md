@@ -46,6 +46,3 @@ Arabic final check: no minus signs, no harakat, no Eastern digits, no banned phr
 Hard rules: no CFA, no Singular Link/Revival Lab details, no job-search wording, no politics or country comparison, no GCC state body mentioned; no emojis/hype, no blame. Simplicity: 124 words, one idea, 2 points.
 
 Buffer post id (scheduled by GitHub Action): 6b2b2c710e2d6912ecc4d017 · status draft
-
-
-Buffer post id (scheduled by GitHub Action): 6b2b2c710e2d6912ecc4d017 · status draft
