@@ -470,3 +470,15 @@
 2026-12-23 | Alteia Group | https://www.linkedin.com/posts/alteia-group_strategic-partnership-activity-7541165697285046272-nq5D
 2026-12-23 | Mohammed Owais Khan | https://www.linkedin.com/posts/mohammed-owais-khan-5ab65512a_tajir-connect-saudi-arabias-b2b-marketplace-activity-7541188690086223872-sdB7
 2026-12-23 | The Path Less Ventured | https://www.linkedin.com/posts/thepathlessventured_stephanie-heller-galantine-and-fatou-diagne-activity-7541095259263475712-RrOF
+2026-12-24 | Fifty Degrees | https://www.linkedin.com/posts/fifty-degrees-gcc_saudi-arabia-spice-a-riyadh-dining-activity-7541379991679430656-t5KC
+2026-12-24 | Brands Beyond Border Marketing | https://www.linkedin.com/posts/brands-beyond-border-marketing-management-llc_retailhub-retailtech-gcc-activity-7541382112671698944-1V1_
+2026-12-24 | Jabed Hossain | https://www.linkedin.com/posts/jabed-dubai_dubai-ai-activity-7541458840186388481-_hVy
+2026-12-24 | SendTech Times | https://www.linkedin.com/posts/sendtechtimes_saudi-ai-startups-drew-232-million-in-2025-activity-7541426263350054912-PqpN
+2026-12-24 | MyFounders.Club GCC | https://www.linkedin.com/posts/myfoundersclub-global_saudiarabia-saudistartups-startupfunding-activity-7541600018882015232-R6cL
+2026-12-24 | Able Ejiofor | https://www.linkedin.com/posts/able-ejiofor_africanbusiness-infrastructurefinance-capitalreadiness-activity-7541469709049806848-lq2F
+2026-12-24 | Umair A. Malik | https://www.linkedin.com/posts/genialmalik_saudiarabia-vision2030-commercialmanagement-activity-7541456862580436995-MBJw
+2026-12-24 | Mohamed Benyahia | https://www.linkedin.com/posts/mohamed-benyahia-92530256_mergersandacquisitions-corporatestrategy-activity-7541383527213445120-lJ87
+2026-12-24 | Manish Kapoor | https://www.linkedin.com/feed/update/urn:li:activity:7541510328254255104
+2026-12-24 | Kira Negron | https://www.linkedin.com/posts/saudibusinesscouncil_t%C3%BCrkiyes-aksa-agrees-to-acquire-51-stake-activity-7541664185861013504-enh9
+2026-12-24 | Acquisory | https://www.linkedin.com/posts/acquisory_tax-losses-same-or-similar-business-test-activity-7541439011169464320-U5Gf
+2026-12-24 | Kozman & Co. | https://www.linkedin.com/posts/kozman-co-eg_saudiarabia-specialeconomiczones-workforceplanning-activity-7541409868176330753-PjRd
