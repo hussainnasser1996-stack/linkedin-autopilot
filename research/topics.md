@@ -10,6 +10,7 @@
   - I couldn't find dated Saudi/GCC results, AGMs, dividend record dates, IPO subscriptions or listings, or sukuk on a fetched page for the week (Argaam calendar and Saudi Exchange assemblies page would not load). I couldn't find a regional AI, tech or games conference in the window, or MAGNiTT/Wamda/GASTAT/Tadawul release dates. No OPEC+ meeting dated; next Fed decision 27 Jan 2027. Saudi 2027 budget already out (24 Nov).
 
 ## Past events (outcomes)
+- 2026-12-21: Broadcom dividend record date passed, $0.72/share, payable 31 Dec (per the 8-K; no change announced)
 - 2026-12-14: Oracle Q2 FY2027 — revenue $22.1bn (+38%), cloud $14.3bn (+80%), OCI $10.0bn (+146%); Q2 capex $30.8bn, FY27 capex guide $90–95bn; RPO $638bn (+$115bn YoY); Q3 guide revenue +36–40% (https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion)
 - 2026-12-15: HUMAIN full AI stack / 3T open-weight model — I couldn't find a launch. On 17 Dec the CEO gave a 2.7T-parameter model "before the end of this year" and a first AI campus in Q1 2027 (https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822)
 - 2026-12-15: GASTAT November CPI — 1.7% YoY, unchanged from October; housing and utilities +3.4% (https://www.arabnews.pk/business/saudi-inflation-holds-at-17-in-november-as-housing-costs-rise-gastat-3010018)
@@ -66,7 +67,7 @@
   - SNB Capital SAR306.2bn (+7.6%), Al Rajhi Capital SAR192.0bn (+18.5%) — CMA (primary; also Arab News)
   - Alinma Investment SAR133.7bn from SAR93.3bn (+43%, calculated from the CMA table) — CMA (primary)
 - Card: bars — AUM, SAR bn: SNB Capital 306.2 · Al Rajhi 192.0 · Alinma 133.7 (highlight) · Jadwa 100.5 · Riyad Capital 99.3 (check Jadwa/Riyad in the PDF before use)
-- Status: open
+- Status: used 2026-12-26 (poll; note Albilad +50% grew faster than Alinma among the ten largest)
 
 ### 6. Mnzil raises a $61.4m Series B as workers housed go from 6,000 to 35,000+ · Pillar 8 · Score 21/25 · Use: any day
 - Angle: One of the larger Saudi equity rounds of the quarter, in an unglamorous but real category: housing for the workforce building the projects. Gulf lead (BECO) plus global funds.
