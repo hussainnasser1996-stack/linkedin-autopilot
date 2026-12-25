@@ -482,3 +482,15 @@
 2026-12-24 | Kira Negron | https://www.linkedin.com/posts/saudibusinesscouncil_t%C3%BCrkiyes-aksa-agrees-to-acquire-51-stake-activity-7541664185861013504-enh9
 2026-12-24 | Acquisory | https://www.linkedin.com/posts/acquisory_tax-losses-same-or-similar-business-test-activity-7541439011169464320-U5Gf
 2026-12-24 | Kozman & Co. | https://www.linkedin.com/posts/kozman-co-eg_saudiarabia-specialeconomiczones-workforceplanning-activity-7541409868176330753-PjRd
+2026-12-25 | Gulf Icons | https://www.linkedin.com/posts/gulficons-media_saudiarabia-contractawards-tadawul-activity-7541783726746157056-E7kU
+2026-12-25 | Shahyan Merchant Javed | https://www.linkedin.com/posts/shahyan-merchant-javed_khazna-just-closed-two-loans-worth-up-to-activity-7541934324539908096-VkND
+2026-12-25 | Alistair Britton | https://www.linkedin.com/posts/activity-7541918514282926080-_E1t
+2026-12-25 | Alexey Kiselev | https://www.linkedin.com/posts/alexey-kiselev-world_media-publishing-uae-activity-7541789871326064641-qKKn
+2026-12-25 | Daniyal Hasan | https://www.linkedin.com/posts/daniyal-hasan-csm-cspo-40203315_techdiligence-investorrelations-capitalefficiency-activity-7542076715640971264-JCSC
+2026-12-25 | Jared Sandler | https://www.linkedin.com/posts/jaredsandler_is-six-weeks-considered-fast-for-an-ma-deal-activity-7541934442995662849-rrkc
+2026-12-25 | Akhil Prakash Nair | https://www.linkedin.com/posts/akhilprakashnair_here-are-the-10-largest-ma-deals-of-2026-activity-7541917339508834304-eH0i
+2026-12-25 | John Moody | https://www.linkedin.com/posts/johnlmoody_525-million-thats-what-zeta-global-just-activity-7541911707477168129-Ee24
+2026-12-25 | Tabish Khan | https://www.linkedin.com/posts/tabishkhangrowthoperator_saudi-startup-mnzil-%D9%85%D9%86%D8%B2%D9%84-raised-117-million-activity-7541779649333346305-UENo
+2026-12-25 | Talal Mohammed | https://www.linkedin.com/posts/tipiktj_saudibusiness-feasibilitystudy-marketentry-activity-7541782314901565440-WVI0
+2026-12-25 | Artem Anisimov | https://www.linkedin.com/posts/a-s-anisimov_saudi-foodtech-startup-spice-raises-10-million-activity-7541786993719005184-kytY
+2026-12-25 | Monnishaa Sengupta | https://www.linkedin.com/posts/monnishaa-sengupta-85999326_zara-hm-mango-activity-7542067108407590912-1J0N
