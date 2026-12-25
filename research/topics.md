@@ -113,7 +113,7 @@
   - Production-ready target 2027; Hyundai deployment from 2028 — The Robot Report (confirmed by Interesting Engineering)
 - Card: bars — task completed 98% · speed vs required ~50% (highlight)
 - Alt GCC hook: Lunate's ROBOTS humanoid ETF listed on ADX 8 Dec, 41 companies, 0.49% fee (Gulf News https://gulfnews.com/uae/abu-dhabi/abu-dhabi-lists-gulfs-first-humanoid-robotics-etf-on-adx-1.500775868, confirmed by The National)
-- Status: open
+- Status: used 2026-12-27
 
 ### 11. Mistral 5: Europe's sovereign open-weight models, one runs on a single GPU · Pillar 3 · Score 18/25 · Use: any day (confirm on mistral.ai first)
 - Angle: A sovereign-AI comparison for the Gulf: a national champion ships open weights small enough to run on one GPU. Useful next to HUMAIN-M3 (428B) and the coming 2.7T model.
