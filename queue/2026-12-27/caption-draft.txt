@@ -1,0 +1,16 @@
+Atlas completed 98% of its tasks in a week-long trial on a Hyundai factory line. It did it at about half the speed the line needs.
+
+Boston Dynamics shared the trial results this month. The humanoid robot sorted car parts into sequence at Hyundai's Georgia plant.
+
+Two key things I'd watch:
+
+1. Speed — not accuracy — is the real gap now. Boston Dynamics says it is aiming to roughly double it.
+
+2. The timeline. The company expects Atlas to be ready for production lines in 2027.
+
+For Gulf factory and logistics buyers, this is a valuable benchmark. A demo is one thing; a full shift at line speed is another.
+
+If you run a plant here, what speed would a humanoid need to earn a place on your line?
+
+Sources: Interesting Engineering, Korea JoongAng Daily (Dec 2026)
+#VentureCapital #GCC #SaudiArabia #Robotics #AI #Vision2030

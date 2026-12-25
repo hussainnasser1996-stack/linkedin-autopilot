@@ -1,0 +1,6 @@
+{"type":"bars","eyebrow":"Robotics · factory trial",
+ "title":"Atlas finished 98% of the job.","highlight":"At about half the speed needed.",
+ "bars":[{"label":"Tasks completed","value":98,"display":"98%"},{"label":"Speed vs line pace","value":50,"display":"~50%","highlight":true}],
+ "bars_caption":"Boston Dynamics trial at Hyundai's Georgia plant · one week",
+ "stages":[{"h":"Now","p":"Trial done, about half speed"},{"h":"Next","p":"Aim: roughly double the speed","gap":true},{"h":"2027","p":"Ready for production lines (company target)"}],
+ "sources":"Interesting Engineering, Korea JoongAng Daily (Dec 2026)"}
