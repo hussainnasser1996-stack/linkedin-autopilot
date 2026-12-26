@@ -45,3 +45,5 @@ Draft: caption-draft.txt. Tells marked and changes:
 - §1 "This isn't just about Oracle. It's a benchmark:" → cut; replaced by "My read:" (voice sample).
 - "Two things stood out:" → "Two things:" (voice sample).
 - Second scan: §1 none; §2 none (each short line adds a fact, an opinion labelled "My read", or the question); §6 none (two points; three slide points are distinct); §8 no em/en dashes in caption or slides; §19 no bold or labels.
+
+Buffer post id (scheduled by GitHub Action): 6b2f20f320526577bb976049 · status scheduled
