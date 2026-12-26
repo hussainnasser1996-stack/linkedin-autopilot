@@ -103,7 +103,7 @@
   - Q2 capex $30.8bn; FY27 capex guide $90–95bn reaffirmed — Oracle release (primary)
   - RPO $638bn, +$115bn YoY — Oracle release (primary)
 - Card: compare — "Q2 OCI revenue $10.0bn" vs "Q2 capex $30.8bn"
-- Status: open
+- Status: used 2026-12-28
 
 ### 10. Atlas finishes 98% of a factory job, at half the speed needed · Pillar 6 · Score 19/25 · Use: any day
 - Angle: The most honest humanoid factory data so far. Gulf factory and logistics buyers should price the gap between demo and production; production-ready is a 2027 target.

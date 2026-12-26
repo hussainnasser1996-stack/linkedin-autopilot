@@ -1,0 +1,16 @@
+Oracle spent $30.8bn on capex in one quarter. Its AI cloud brought in $10.0bn. Swipe for what that gap means for Gulf data-centre plans.
+
+Oracle's Q2 results came out on 14 Dec. Cloud infrastructure revenue rose 146% to $10.0bn.
+
+Two things:
+
+1. Capex was about three times that revenue. Free cash flow was negative $24.4bn for the quarter. Oracle aims to turn it positive in the second half of fiscal 2028.
+
+2. Much of the demand is already signed. Contracted revenue not yet booked (RPO) reached $638bn, up $115bn in a year.
+
+My read: for anyone planning GPU capacity in the Gulf, the contract book matters as much as the build.
+
+If you're building or backing a Gulf data centre, how much should be contracted before the build starts?
+
+Sources: Oracle Q2 FY2027 results (14 Dec)
+#VentureCapital #GCC #SaudiArabia #AI #DataCenters #CloudComputing

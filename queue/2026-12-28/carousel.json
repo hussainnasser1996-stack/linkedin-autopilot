@@ -1,0 +1,20 @@
+{
+  "title": "Oracle's AI cloud: $10.0bn in, $30.8bn spent",
+  "sources": "Oracle Q2 fiscal 2027 results, 14 Dec 2026",
+  "slides": [
+    {"type": "cover", "eyebrow": "AI cloud · Oracle Q2 FY27", "title": "$10.0bn came in.", "highlight": "$30.8bn went out.", "sub": "One quarter of Oracle's AI cloud, in 7 slides."},
+    {"type": "stat", "eyebrow": "The revenue", "number": "$10.0bn", "label": "Oracle cloud infrastructure revenue in Q2", "note": "Up 146% on a year earlier. Total revenue rose 38% to $22.1bn."},
+    {"type": "stat", "eyebrow": "The spend", "number": "$30.8bn", "label": "Capex in the same quarter", "note": "About three times cloud infrastructure revenue. Free cash flow was negative $24.4bn."},
+    {"type": "bars", "eyebrow": "Q2 fiscal 2027, $bn", "title": "Spend vs what came in", "bars": [
+      {"label": "Capex", "value": 30.8, "display": "$30.8bn", "highlight": true},
+      {"label": "Total revenue", "value": 22.1, "display": "$22.1bn"},
+      {"label": "Cloud revenue", "value": 14.3, "display": "$14.3bn"},
+      {"label": "Cloud infrastructure revenue", "value": 10.0, "display": "$10.0bn"}]},
+    {"type": "stat", "eyebrow": "The contract book", "number": "$638bn", "label": "Signed revenue not yet booked (RPO)", "note": "Up $115bn in a year. Full-year capex plan kept at $90bn to $95bn."},
+    {"type": "points", "eyebrow": "What I'd take for the Gulf", "title": "Plan the funding gap", "points": [
+      "Capex ran at about three times cloud infrastructure revenue this quarter.",
+      "Oracle aims for positive free cash flow in the second half of fiscal 2028. Funding has to cover the gap until then.",
+      "Signed contracts are what make a build like this financeable."]},
+    {"type": "end", "eyebrow": "What I'll watch", "text": "How fast the $638bn contract book turns into revenue.", "question": "How much should be contracted before a Gulf data centre breaks ground?"}
+  ]
+}
