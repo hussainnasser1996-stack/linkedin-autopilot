@@ -1,7 +1,7 @@
 # 2026-12-28 Oracle's AI cloud: $10.0bn in, $30.8bn spent (carousel)
 
 Pillar: Data centres & power for AI · Format: carousel (7 slides, PDF) · Mode: auto
-Buffer post id: (pending, scheduled by the GitHub Action)
+Buffer post id: 6b2f20f320526577bb976049 (scheduled by the GitHub Action)
 PDF: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/docs/2026-12-28-oracle-ai-cloud-capex.pdf
 Cover: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2026-12-28-oracle-ai-cloud-capex-cover.png
 Company tag: none (Oracle not in linkedin_orgs)
