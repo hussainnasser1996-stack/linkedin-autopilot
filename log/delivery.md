@@ -81,3 +81,4 @@
 - 2026-12-25T06:53Z: 2026-12-25 draft; 2026-12-26 no Buffer post (caption-draft.txt, poll.md); 2026-12-27 scheduled
 - 2026-12-25T15:56Z: 2026-12-25 draft; 2026-12-26 no Buffer post (caption-draft.txt, poll.md); 2026-12-27 scheduled
 - 2026-12-25T21:31Z: 2026-12-26 no Buffer post (caption-draft.txt, poll.md); 2026-12-27 scheduled
+- 2026-12-26T02:36Z: 2026-12-26 no Buffer post (caption-draft.txt, poll.md); 2026-12-27 scheduled; 2026-12-28 scheduled
