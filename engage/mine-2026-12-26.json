@@ -1,0 +1,39 @@
+[
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_humains-first-ai-campus-q1-2027-up-to-activity-7541745029149548545-LNCI",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-24T06:02:13.796Z",
+  "text": "HUMAIN plans to open its first AI campus in Q1 2027. The slides show what's planned and how fast.\n\nThe CEO, Tareq Amin, gave the timing on 17 Dec. Up to 250MW comes online in phases.\n\nTwo things:\n\n1. 250MW is about one-twelfth of the 3GW HUMAIN targets by 2030. It plans seven large campuses in the Kingdom.\n\n2. Permits take about 14 days in Saudi Arabia, per the CEO. He puts it at 14 to 18 months in the US, India and China.\n\nMy read: the build is moving fast. Next is who fills the capacity first.\n\nWould you book AI capacity in the Gulf before a campus opens?\n\nSources: Arab News / Asharq Bloomberg (17 Dec), Asharq Al-Awsat (18 Dec)\n#VentureCapital #GCC #SaudiArabia #AI #DataCenters #Vision2030",
+  "comments": [
+   {
+    "author": "Imad Malik",
+    "text": "The permit speed is the real story here. After 15+ years in hosting, I'd say power and approvals now decide where AI capacity gets built more than anything technical."
+   },
+   {
+    "author": "Mohtashim R.",
+    "text": "The 14-day permit figure stands out most to me. If it holds across all seven campuses, power and chips become the bottleneck, not paperwork.\nWould I book before a campus opens? For training or batch workloads, yes, if the contract has firm delivery dates and an exit if a phase slips. For live production apps, I'd wait until I could test latency, uptime and GPU availability on the first phase.\nMy guess is that government and large enterprise workloads with data residency needs fill it first. Star"
+   },
+   {
+    "author": "Muhammad Rehman",
+    "text": "The 14-day permit point is the real story here, since speed to power is becoming the main bottleneck for AI capacity everywhere else. My guess is the first tenants will be sovereign and enterprise workloads with data residency needs rather than frontier labs. Do you expect HUMAIN to anchor demand with its own models and products, or mostly host third parties?"
+   }
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7541020168622100480-Qrsa",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-22T06:01:53.579Z",
+  "text": "EA, Scopely and ESL FACEIT will sit under one Saudi gaming company: Savvy Entertainment.\n\nPIF announced the plan on 16 Dec. EA's CEO, Andrew Wilson, will lead the group and keep his EA job. EA's CFO, Stuart Canfield, takes the same role in both.\n\nA PIF-led group took EA private for about $55bn in August. Savvy Games Group agreed to buy Scopely for $4.9bn in 2023.\n\nTwo things I'd watch:\n\n1. The steps. The plan is a proposal, phased in as regulatory and legal milestones are met.\n\n2. How it's run. PIF describes a family of independent companies that keep their own identities. Running studios that way under one CEO is a different job from buying them.\n\nIf you build games here, does one group change how you plan?\n\nSources: Arab News, The National, Fast Company ME (Dec 2026); Mobilegamer.biz (2023)\n#VentureCapital #GCC #SaudiArabia #Gaming #GameDev #Vision2030",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7541382565794947072-t128",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-23T06:01:55.798Z",
+  "text": "SAR14.28bn for 17% of Riyad Bank.\n\nKingdom Holding signed a non-binding MoU with PIF on 12 Dec to explore buying 680m Riyad Bank shares at SAR21 each. That's about $3.8bn.\n\nIf it goes ahead, PIF's direct stake falls from 21.75% to about 4.75% (reported). PIF also owns 16.87% of Kingdom Holding, so this is a related-party deal.\n\nTwo things I'd watch:\n\n1. The timeline. The MoU runs three months, to about 12 March, and can be extended. Nothing is final until both sides sign a definitive agreement and get regulatory approval.\n\n2. The price. SAR21 is less than 2% above Riyad Bank's SAR20.61 close before the MoU (reported). For a 17% block, that is close to market.\n\nIf you hold Saudi bank shares, what would you look at first in the final terms?\n\nSources: Arab News, The National, Enterprise (Dec 2026)\n#VentureCapital #GCC #SaudiArabia #Banking #Tadawul #Investing",
+  "comments": []
+ }
+]

@@ -494,3 +494,15 @@
 2026-12-25 | Talal Mohammed | https://www.linkedin.com/posts/tipiktj_saudibusiness-feasibilitystudy-marketentry-activity-7541782314901565440-WVI0
 2026-12-25 | Artem Anisimov | https://www.linkedin.com/posts/a-s-anisimov_saudi-foodtech-startup-spice-raises-10-million-activity-7541786993719005184-kytY
 2026-12-25 | Monnishaa Sengupta | https://www.linkedin.com/posts/monnishaa-sengupta-85999326_zara-hm-mango-activity-7542067108407590912-1J0N
+2026-12-26 | Hussam Kayyal | https://www.linkedin.com/posts/hussamkayyal_gulffintech-fintech-mena-activity-7542445905401253888-4qhm
+2026-12-26 | Discovery Alert | https://www.linkedin.com/posts/discovery-alert-australia_alkhorayefpetroleum-oilfieldservices-activity-7542356510736105472-5vtx
+2026-12-26 | CA. Mukesh K. Singla | https://www.linkedin.com/posts/camukeshksingla_businessvaluation-ebitda-qualityofearnings-activity-7542192073093996544-skt0
+2026-12-26 | Decoded by TII World | https://www.linkedin.com/posts/decodedbytii-world_decodedworldin90seconds-mining-criticalminerals-activity-7542303027286888448-BoGR
+2026-12-26 | Matchpoint Partners | https://www.linkedin.com/posts/matchpoint-partners-llc_matchpointpartners-matchpointinsights-spectrumvaluation-activity-7542455519530201088-a94D
+2026-12-26 | Sabbir Rahman | https://www.linkedin.com/posts/langdoncapital_buy-the-division-large-groups-regularly-activity-7542152218322378752-9W4H
+2026-12-26 | Xiao Lu | https://www.linkedin.com/posts/xiaolu-tig_softbank-has-paused-the-ipo-of-sb-energy-activity-7542204189549195264-sPOD
+2026-12-26 | Kevin Cheng | https://www.linkedin.com/posts/kwc-kevin-cheng_apollo-funds-to-acquire-strategic-minority-activity-7542150193526382592-K7_u
+2026-12-26 | Deals and Advisory Report | https://www.linkedin.com/posts/deals-and-advisory-report_helios-fairfax-partners-corporation-hfp-activity-7542174900925423616-7-jt
+2026-12-26 | MENA Startup Digest | https://www.linkedin.com/posts/menastartupdigest_graystone-capital-to-open-riyadh-and-jeddah-activity-7542152568785760256-o3n7
+2026-12-26 | AraGeek | https://www.linkedin.com/posts/arageek-com_menastartups-arageek-consumerbrands-activity-7542237307970535424-fpq5
+2026-12-26 | Aaron Goodwin | https://www.linkedin.com/posts/aaroninsecurity_facilitiesmanagement-ifm-fm-activity-7542210337777827842-4qyj
