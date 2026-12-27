@@ -38,7 +38,7 @@
   - Board approved up to SAR150m GPU capacity investment on 9 Sep 2026 — The Edge (single source; "reported")
   - Neither notice states the revenue or profit impact — The Edge
 - Card: bars — Telnyx contract SAR147.2m (highlight, 3 yrs, incl. VAT) · 2025 revenue SAR192.4m · 2025 cloud revenue SAR76.2m
-- Status: used in newsletter 2026-12-27 (still fine for a daily post)
+- Status: used 2026-12-29
 
 ### 2. Waymo: 925,000 rides in one week, from 400,000 in February · Pillar 6 · Score 21/25 · Use: any day (or around the 5 Jan CES keynote)
 - Angle: Robotaxis are now a volume business in the US: 7,000 cars, 15 cities. For Gulf AV programmes the measure that matters next is rides per car per week, not fleet size.
