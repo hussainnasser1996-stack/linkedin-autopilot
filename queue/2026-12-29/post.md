@@ -26,3 +26,5 @@ Sources: Edarat via Mubasher, The Edge (Dec 2026)
 ## Sources
 - Mubasher (Edarat Saudi Exchange notice, award 20 Dec 2026; SAR147.15m incl. VAT, Telnyx, GPUaaS, three years, take-or-pay): https://english.mubasher.info/news/21594847/Edarat-secures-SAR-147m-service-providing-deal-with-US-company
 - The Edge (SAR147,156,507 incl. VAT; 2025 revenue SAR192.4m; notices give no revenue/profit impact): https://edgeconsultancykw.com/edarat-telnyx-hyperfusion-gpu-contracts-saudi-exchange/
+
+Buffer post id (scheduled by GitHub Action): 6b30726db240e18b873578b9 · status scheduled
