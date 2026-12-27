@@ -1,0 +1,14 @@
+SAR147.2m over three years. That's the GPU contract Saudi-listed Edarat just won from US firm Telnyx.
+
+It's not just a big number — it's a big number for a company of Edarat's size. Its whole 2025 revenue was SAR192.4m (reported).
+
+The deal is take-or-pay: the customer pays for the capacity whether it uses it or not.
+
+Two key things I'd watch:
+
+1. Revenue impact. The filing doesn't give one yet.
+2. Margins. Renting GPUs only pays if the capacity stays full at a good price.
+
+A Saudi company now sells compute to a US customer. That's a meaningful signal.
+
+Would you rather see Gulf compute firms sign long take-or-pay deals, or keep capacity flexible?
