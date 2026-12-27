@@ -1,15 +1,23 @@
-# Topic bank: week of 2026-12-20 (sweep run 2026-12-20T01:13Z)
+# Topic bank: week of 2026-12-27 (sweep run 2026-12-27T01:09Z)
 
 ## Calendar (next 7 days)
-- 2026-12-21: Broadcom dividend record date, $0.72/share (up from $0.65), paid 31 Dec · Broadcom / AI semis · Earnings · Impact M — https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm
+- 2026-12-31: Esports Foundation 2027 Club Program applications close (up to 100 clubs, up to 32 partners eligible for up to $1m each) · Esports World Cup Foundation / games · Industry · Impact M — https://www.esportsworldcup.com/en/press-releases/ef-club-partner-program-2027
+- 2027-01-01: Saudi 15% Domestic Minimum Top-up Tax starts for groups with consolidated revenue of at least EUR750m (in two of the four prior years) · ZATCA / multinationals · Macro · Impact H — https://www.khaleejtimes.com/gulf/saudi-arabia-15-percent-minimum-top-up-tax-companies-jan-2027
+- 2027-01-01: UAE e-invoicing mandatory for businesses with revenue of AED50m or more (smaller firms: provider by 31 Mar, live 1 Jul) · UAE / all sectors, fintech · Macro · Impact M — https://www.thenationalnews.com/news/uae/2026/12/18/ten-new-uae-laws-in-2027-that-everybody-should-know-about/
 - Notes:
-  - AWS Saudi region: still "on track to launch in December 2026", no day given; I couldn't find a go-live announcement as of 20 Dec (https://www.zawya.com/en/press-release/aws-to-launch-first-cloud-infrastructure-region-in-the-kingdom-of-saudi-arabia-by-december-2026-473490). Microsoft Saudi region: I couldn't confirm it is live. Check both before 31 Dec.
-  - HUMAIN 2.7T-parameter sovereign model: targeted "before the end of this year", no day given (https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822).
-  - SAMA November monthly data (bank profits, credit, deposits): October's came on 29 Nov, so November's likely lands around 29 Dec, just outside the window; I couldn't find a confirmed date.
-  - Esports Foundation 2027 Club Program applications close 31 Dec (reported, Hotspawn).
-  - I couldn't find dated Saudi/GCC results, AGMs, dividend record dates, IPO subscriptions or listings, or sukuk on a fetched page for the week (Argaam calendar and Saudi Exchange assemblies page would not load). I couldn't find a regional AI, tech or games conference in the window, or MAGNiTT/Wamda/GASTAT/Tadawul release dates. No OPEC+ meeting dated; next Fed decision 27 Jan 2027. Saudi 2027 budget already out (24 Nov).
+  - Just outside the window: Waymo co-CEO keynote at CES on 2027-01-05, "will share what's next" (https://driveteslacanada.ca/news/waymo-2026-year-in-review-7000-robotaxis/).
+  - AWS Saudi region: still "on track" for December 2026; I couldn't find a go-live announcement as of 27 Dec (https://www.zawya.com/en/press-release/aws-to-launch-first-cloud-infrastructure-region-in-the-kingdom-of-saudi-arabia-by-december-2026-473490). Check before 31 Dec.
+  - HUMAIN 2.7T-parameter model: targeted before end-2026; I couldn't find a launch as of 27 Dec.
+  - Qatar's Fanar 3.0: QCRI's target was December 2026; the official page still shows it "in progress" (https://www.fanar.qa/en/models). I couldn't confirm a release.
+  - SAMA November monthly bulletin (bank profits, credit, deposits): October's came on 29 Nov, so November's may land around 29–31 Dec; I couldn't find a confirmed date.
+  - I couldn't find dated Saudi/GCC results, AGMs/EGMs, dividend record dates, IPO subscriptions or listings, or sukuk for 27 Dec–2 Jan. I couldn't find a regional tech, AI or games conference in the window. OPEC+ next decides output at its June 2027 meeting or earlier (reported); no January date. Next Fed decision 27 Jan 2027.
 
 ## Past events (outcomes)
+- 2026-12-17: Khazna (G42) closed up to AED4.9bn ($1.33bn) of financing: AED4.25bn for the 100MW Ajman site, AED650m for a 30MW (to 50MW) Abu Dhabi site (https://knockonbrief.com/ae/2026/12/17/khazna-data-centres-financing/)
+- 2026-12-20: Edarat awarded a 3-year take-or-pay GPU-as-a-Service contract by Telnyx, SAR147.2m incl. VAT, plus a 1-year SAR5.0m Hyperfusion contract (https://english.mubasher.info/news/21594847/Edarat-secures-SAR-147m-service-providing-deal-with-US-company)
+- 2026-12-22: Waymo year in review — 925,000+ rides in a week, 7,000+ vehicles, 5 to 15 US cities (https://waymo.com/blog/2026/12/2026-year-in-review/)
+- AWS Saudi region (due December) — I couldn't find a go-live by 27 Dec
+- HUMAIN 2.7T model (due before year-end) — I couldn't find a launch by 27 Dec
 - 2026-12-21: Broadcom dividend record date passed, $0.72/share, payable 31 Dec (per the 8-K; no change announced)
 - 2026-12-14: Oracle Q2 FY2027 — revenue $22.1bn (+38%), cloud $14.3bn (+80%), OCI $10.0bn (+146%); Q2 capex $30.8bn, FY27 capex guide $90–95bn; RPO $638bn (+$115bn YoY); Q3 guide revenue +36–40% (https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion)
 - 2026-12-15: HUMAIN full AI stack / 3T open-weight model — I couldn't find a launch. On 17 Dec the CEO gave a 2.7T-parameter model "before the end of this year" and a first AI campus in Q1 2027 (https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822)
@@ -21,120 +29,99 @@
 - Savvy–Moonton — I still couldn't find a closing announcement
 
 ## Candidates (ranked)
-### 1. PIF puts EA, Scopely and ESL FACEIT under one company: Savvy Entertainment · Pillar 7 · Score 23/25 · Use: any day
-- Angle: Saudi gaming moves from a set of purchases to one operating group with one CEO. The question now is how a platform of independent studios gets run, not what gets bought next. Neutral, "proposed reorganisation", no date for EA to join.
+### 1. Edarat signs a SAR147m, three-year take-or-pay GPU contract with Telnyx · Pillar 1 · Score 22/25 · Use: any day
+- Angle: A Saudi-listed company now rents out GPUs to a US customer on take-or-pay terms. Next to its 2025 revenue of SAR192m, this is a big contract for its size. Watch what it says about revenue impact; the notice gives none.
 - Facts:
-  - Savvy Entertainment set up under PIF's Strategic Portfolio, proposed and phased, subject to regulatory and legal milestones — Arab News https://www.arabnews.com/business/ea-set-for-savvy-entertainment-under-pifs-proposed-reorganization-3016703 (confirmed by The National https://www.thenationalnews.com/business/2026/12/16/saudi-arabias-pif-to-merge-ea-with-savvy-to-create-video-gaming-major/)
-  - EA take-private about $55bn enterprise value, $210/share, all cash, completed Aug 2026 — Arab News (confirmed by The National and Fast Company ME https://fastcompanyme.com/news/saudi-arabia-brings-ea-scopely-and-esl-faceit-under-new-gaming-platform/)
-  - Andrew Wilson CEO of Savvy Entertainment and stays EA CEO; Stuart Canfield CFO of both — Arab News (confirmed by Fast Company ME)
-  - EA net revenue $7.53bn for the year to 31 Mar 2026 — Arab News (single source; "reported")
-- Card: bars — group deal sizes: EA ~$55bn (highlight) · Scopely $4.9bn (open TechCrunch to confirm before use)
-- Status: used 2026-12-22
+  - Telnyx GPU-as-a-Service contract SAR147.2m incl. VAT (SAR147,156,507), three years, take-or-pay, awarded 20 Dec — Mubasher https://english.mubasher.info/news/21594847/Edarat-secures-SAR-147m-service-providing-deal-with-US-company (confirmed by The Edge https://edgeconsultancykw.com/edarat-telnyx-hyperfusion-gpu-contracts-saudi-exchange/ and Argaam https://www.argaam.com/en/article/articledetail/id/1962478)
+  - Second contract: Hyperfusion Computing Services FZE, SAR5.0m excl. VAT, one year, take-or-pay — The Edge (confirmed by Argaam)
+  - 2025 revenue SAR192.4m, of which cloud services SAR76.2m — The Edge, citing Edarat's 9 Feb 2026 results (single source; "reported")
+  - Board approved up to SAR150m GPU capacity investment on 9 Sep 2026 — The Edge (single source; "reported")
+  - Neither notice states the revenue or profit impact — The Edge
+- Card: bars — Telnyx contract SAR147.2m (highlight, 3 yrs, incl. VAT) · 2025 revenue SAR192.4m · 2025 cloud revenue SAR76.2m
+- Status: used in newsletter 2026-12-27 (still fine for a daily post)
 
-### 2. Kingdom Holding explores buying 17% of Riyad Bank from PIF for SAR14.28bn · Pillar 5 · Score 22/25 · Use: any day
-- Angle: The year's biggest Saudi bank-ownership change, if it goes ahead. PIF recycles a stake to a listed local holder. Read it like an investor: price near market, non-binding, three months to decide.
+### 2. Waymo: 925,000 rides in one week, from 400,000 in February · Pillar 6 · Score 21/25 · Use: any day (or around the 5 Jan CES keynote)
+- Angle: Robotaxis are now a volume business in the US: 7,000 cars, 15 cities. For Gulf AV programmes the measure that matters next is rides per car per week, not fleet size.
 - Facts:
-  - 680m shares at SAR21 = SAR14.28bn ($3.81bn), 17%, non-binding MoU signed 12 Dec — Arab News https://www.arabnews.com/finance/kingdom-holding-explores-381bn-purchase-of-riyad-bank-stake-from-pif-3016291 (confirmed by The National https://www.thenationalnews.com/business/banking/2026/12/13/saudis-kingdom-holding-signs-initial-pact-to-buy-17-of-riyad-bank-from-pif-for-38bn/)
-  - PIF owns 16.865% of Kingdom Holding, so a related-party deal — Arab News (confirmed by The National, 16.87%)
-  - PIF's Riyad Bank stake from 21.75% to about 4.75% — Enterprise https://enterpriseam.com/ksa/2026/12/14/kingdom-holding-moves-to-buy-17-of-riyad-bank-from-pif-for-sar-14-28-bn/ (single source; "reported")
-  - SAR21 is under 2% above the SAR20.61 close — Enterprise ("reported")
-- Card: compare — "Before: PIF 21.75%" vs "After (if completed): Kingdom Holding 17%, PIF ~4.75%"
-- Status: used 2026-12-23
+  - 925,000+ rides in a single week, 7,000+ vehicles, 5 to 15 US cities, 7m+ miles a week, 420m+ lifetime autonomous miles — Waymo https://waymo.com/blog/2026/12/2026-year-in-review/ (primary; also Drive Tesla https://driveteslacanada.ca/news/waymo-2026-year-in-review-7000-robotaxis/)
+  - 400,000+ weekly rides in February 2026; lifetime miles 127m then — ShiftDelete https://shiftdelete.net/en/waymo-fleet-7000-robotaxis-15-cities-2026 (single source; "reported")
+  - Waymo's goal was 1m paid rides a week by end-2026 — Trend and Ticker (search only; open before use)
+- Card: bars — weekly rides Feb 2026 400,000 · Dec 2026 925,000 (highlight)
+- Status: open
 
-### 3. HUMAIN's first AI campus: 250MW in Q1 2027, 3GW by 2030 · Pillar 2 · Score 21/25 · Use: any day (note the 2.7T model if it launches before use)
-- Angle: First concrete phasing of HUMAIN's own capacity. Power and permits are the pitch: about 14 days to permit in the Kingdom (CEO's claim). Pair with the 2.7T model only as context.
+### 3. ADIA co-leads a $1bn Primavera continuation vehicle holding ByteDance and Ant stakes · Pillar 10 · Score 21/25 · Use: any day
+- Angle: A secondaries deal read like a deal modeller: a 2019 fund moves its best assets into a new vehicle, and the buyers set the price. Reported implied valuations: ByteDance $387bn, Ant $97bn. Neutral, "reported", no politics.
 - Facts:
-  - First campus opens Q1 2027, up to 250MW, phased; first of 7 planned campuses — Arab News https://www.arabnews.com/business/saudi-arabias-humain-targets-early-2027-opening-for-ai-campus-3016822 (confirmed by Asharq Al-Awsat https://english.aawsat.com/business/5354036-humain-prepares-launch-first-ai-campus-early-2027)
-  - 3GW of data-centre capacity targeted by 2030 — Arab News (confirmed by PIF https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/)
-  - Permitting about 14 days vs 14–18 months in the US, India and China, per the CEO — Arab News (confirmed by Asharq Al-Awsat); company claim
-  - 2.7T-parameter sovereign model targeted before end-2026; current HUMAIN-M3 is 428B — Arab News (confirmed by Asharq Al-Awsat; M3 by Zawya)
-- Card: bars — 250MW (Q1 2027, highlight) · 3,000MW (2030)
-- Status: used 2026-12-24
+  - $1bn continuation vehicle, co-led by a wholly owned ADIA subsidiary and Coller EQT, assets from Primavera's third flagship fund — Enterprise https://enterpriseam.com/uae/2026/12/23/adia-returns-to-chinese-private-equity-secondaries-with-usd-1-bn-primavera-transaction (confirmed by Middle East Observer https://meobserver.news/investment/2026/12/23/abu-dhabis-adia-leads-1bn-investment-vehicle-targeting-chinese-assets; both citing Primavera and Reuters)
+  - Implied equity valuations ByteDance $387bn, Ant Group $97bn (one source to Reuters; Primavera did not assign values) — Enterprise (confirmed by MEO); "reported"
+  - Fund III closed Nov 2019 with about $3.4bn — MEO (single source; "reported")
+  - ADIA's own ticket not disclosed — both
+- Card: bars — implied valuation ByteDance $387bn (highlight) · Ant Group $97bn
+- Status: used in newsletter 2026-12-27 (still fine for a daily post)
 
-### 4. Token prices fell 84% this year while agents took 79% of usage · Pillar 1 · Score 21/25 · Use: any day
-- Angle: Inference volume grew 25x but the price per token fell by more than 80%. Anyone selling compute or tokens from the Gulf earns on cost per token, not volume. OpenRouter traffic only, say so.
+### 4. Khazna borrows up to AED4.9bn at project level for two UAE AI data centres · Pillar 2 · Score 20/25 · Use: any day (not back to back with #1)
+- Angle: Data centres in the Gulf are starting to be financed like infrastructure: project-level debt against one site. About AED42.5m of debt per MW in Ajman. Different angle from the 17 Dec post (build progress), same company, so space it out.
 - Facts:
-  - Blended price per 1M paid tokens $0.88 (first week of Jan 2026) to $0.14 (week of 23 Nov), -84% — OpenRouter State of AI 2026 https://openrouter.ai/state-of-ai/2026 (primary; also https://www.unite.ai/openrouter-reports-25-fold-token-growth-as-agent-use-surges/)
-  - 3.13 quadrillion tokens Dec 2025–Nov 2026, 25x the 127T a year earlier — OpenRouter (primary)
-  - Agent API keys 79% of November tokens (19% in Dec 2025) but 54% of spend — OpenRouter (primary; also briefs.co)
-- Card: compare — "$0.88 per 1M tokens, Jan" vs "$0.14, Nov"; or bars agent share 19% → 79%
-- Status: used 2026-12-25
+  - Up to AED4.9bn ($1.33bn) across two facilities, announced 17 Dec — Knock On Brief https://knockonbrief.com/ae/2026/12/17/khazna-data-centres-financing/ (confirmed by GazeWire https://gazewire.com/technology-innovation/web-data-and-cloud/khazna-closes-aed-4-9bn-financing-for-abu-dhabi-and-ajman-data-centres)
+  - Ajman 100MW: up to AED4.25bn; Abu Dhabi 30MW (to 50MW): up to AED650m — both sources
+  - Lenders not disclosed; earlier company-wide facility Sep 2025 about AED9.6bn (ADCB, FAB) — Knock On Brief (single source; "reported")
+- Card: bars — Ajman 100MW AED4.25bn (highlight) · Abu Dhabi 30MW AED0.65bn
+- Status: open
 
-### 5. Saudi asset managers pass SAR1.4tn; Alinma Investment +43% · Pillar 5 · Score 21/25 · Use: any day (not back to back with #2)
-- Angle: Saudi asset management grew 15.5% in a year, and bank-owned mid-tier managers grew fastest. Investor read, primary CMA data.
+### 5. MENA startups: about $4.1bn in 11 months, fintech more than half · Pillar 8 · Score 20/25 · Use: any day
+- Angle: One sector took over half the money. Fintech $2.2bn of $4.1bn, with debt doing a lot of the lifting (two-thirds of November). Read the year by where the money went, not the total.
 - Facts:
-  - AUM SAR1,416.8bn in Q3 2026 vs SAR1,227.1bn a year earlier (+15.5%), SAR1,364.9bn in Q2 (+3.8%) — CMA Q3 2026 report https://cma.gov.sa/Market/Reports/Documents/Capital_Market_Institutions_Report_Q3_2026_ar.pdf (primary; also Arab News https://www.arabnews.com/finance/saudi-capital-market-assets-under-management-reach-379bn-in-q3-3016307)
-  - SNB Capital SAR306.2bn (+7.6%), Al Rajhi Capital SAR192.0bn (+18.5%) — CMA (primary; also Arab News)
-  - Alinma Investment SAR133.7bn from SAR93.3bn (+43%, calculated from the CMA table) — CMA (primary)
-- Card: bars — AUM, SAR bn: SNB Capital 306.2 · Al Rajhi 192.0 · Alinma 133.7 (highlight) · Jadwa 100.5 · Riyad Capital 99.3 (check Jadwa/Riyad in the PDF before use)
-- Status: used 2026-12-26 (poll; note Albilad +50% grew faster than Alinma among the ten largest)
+  - About $4.1bn in 474 deals, Jan–Nov 2026, including debt; fintech $2.2bn+ in 102 deals — Arab News tally https://www.arabnews.com/startups/startup-2026-wrap-fintech-draws-22bn-as-mena-startup-funding-tops-4bn-3017655 (single tally; "reported")
+  - November $681.1m, debt 67%, equity $226.5m; Saudi 33 startups $535.6m — Wamda https://www.wamda.com/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery (primary data publisher; also Arab News)
+  - Wamda's annual report due January 2027 — Wamda
+- Card: bars — fintech $2.2bn (highlight) · all other sectors ~$1.9bn
+- Status: open
 
-### 6. Mnzil raises a $61.4m Series B as workers housed go from 6,000 to 35,000+ · Pillar 8 · Score 21/25 · Use: any day
-- Angle: One of the larger Saudi equity rounds of the quarter, in an unglamorous but real category: housing for the workforce building the projects. Gulf lead (BECO) plus global funds.
+### 6. Mistral 5: Europe's sovereign open-weight models, one runs on a single GPU · Pillar 3 · Score 18/25 · Use: any day
+- Angle: A sovereign-AI comparison for the Gulf: a national champion ships open weights small enough to run on one GPU. Useful next to HUMAIN-M3 (428B).
 - Facts:
-  - $61.4m Series B led by BECO Capital; total equity $73.1m — Wamda https://www.wamda.com/en/2026/12/saudi-proptech-mnzil-secures-61-4-million-series-b-led-beco-capital (confirmed by Arab News https://www.arabnews.com/business/startup-wrap-sully-opens-dubai-office-mnzil-raises-614m-3016888)
-  - Workers housed ~6,000 at the Nov 2025 Series A to 35,000+; 250+ employer clients — Wamda (confirmed by Arab News); company figures
-  - Revenue up nearly eightfold since the Series A; 32+ cities — Wamda (company claim; "reported")
-- Card: bars — workers housed: Series A ~6,000 · Series B 35,000+ (highlight)
-- Status: used in newsletter 2026-12-20 (still fine for a daily post)
-
-### 7. PIF: $49bn abroad so far in 2026, 87% to the US · Pillar 8 · Score 20/25 · Use: any day (not the same week as #1 and #2 back to back)
-- Angle: Gulf capital abroad, in one number. Most of it went to the US, with the EA deal the largest item. A running total from the Governor, not an audited breakdown; neutral framing only.
-- Facts:
-  - $49bn invested internationally since the start of 2026; 87% (about $42bn) to the US; said at the Headliners Summit in Miami, 16 Dec — Arab News https://www.arabnews.com/business/saudi-pif-invests-49bn-abroad-in-2026-al-rumayyan-says-3016809 (confirmed by Argaam https://www.argaam.com/en/article/articledetail/id/1961771)
-  - International portfolio SAR663bn ($176.8bn) at end-2025, +12% — Arab News (single source; "reported")
-- Card: bars — total $49bn · US ~$42bn (highlight) · rest ~$7bn
-- Status: used in newsletter 2026-12-20
-
-### 8. DIB shareholders approve taking over Emirates Islamic, all in shares · Pillar 10 · Score 20/25 · Use: any day
-- Angle: A UAE bank deal paid entirely in new shares. No cash leaves; the seller becomes a 32.5% shareholder of the buyer. What the buyer has to believe: scale in Islamic banking beats the dilution.
-- Facts:
-  - 0.642 new DIB shares per Emirates Islamic share; 3,486,284,330 new shares to Emirates NBD — Khaleej Times https://www.khaleejtimes.com/kt-engage/dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-2 (confirmed by Gulf News https://gulfnews.com/business/banking/dubai-islamic-bank-pjsc-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank-at-general-assembly-meeting-1.500789951)
-  - DIB share capital AED 7.24bn to AED 10.73bn; Emirates NBD to own 32.50% — Khaleej Times (confirmed by Gulf News)
-  - Combined assets AED 585bn; DIB above AED 427bn at end-September — The National https://thenationalnews.com/business/banking/2026/11/25/dubai-islamic-bank-to-acquire-emirates-islamic-to-form-dh585bn-major/ (585bn confirmed by Enterprise https://enterpriseam.com/uae/2026/11/26/dib-to-absorb-emirates-islamic-in-all-share-deal-creating-an-aed-585-bn-islamic-lender/)
-  - Still needs Central Bank and CMA approval — Khaleej Times (confirmed by Gulf News)
-- Card: bars — total assets, AED: DIB 427bn+ · combined 585bn (highlight)
-- Status: used in newsletter 2026-12-20 (still fine for a daily post)
-
-### 9. Oracle's AI cloud: OCI +146%, but $30.8bn capex in one quarter · Pillar 2 · Score 19/25 · Use: any day (not the same week as #3 back to back)
-- Angle: The cost side of AI cloud growth, from a primary filing. Capex three times OCI revenue in a quarter is the benchmark Gulf data-centre plans get measured against. Different business from the Oracle Health post (20 Dec). Leave the RPO-dip explanation out.
-- Facts:
-  - OCI revenue $10.0bn, +146% — Oracle release https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion (primary; also https://finance.biggo.com/news/US_ORCL_2026-12-14)
-  - Q2 capex $30.8bn; FY27 capex guide $90–95bn reaffirmed — Oracle release (primary)
-  - RPO $638bn, +$115bn YoY — Oracle release (primary)
-- Card: compare — "Q2 OCI revenue $10.0bn" vs "Q2 capex $30.8bn"
-- Status: used 2026-12-28
-
-### 10. Atlas finishes 98% of a factory job, at half the speed needed · Pillar 6 · Score 19/25 · Use: any day
-- Angle: The most honest humanoid factory data so far. Gulf factory and logistics buyers should price the gap between demo and production; production-ready is a 2027 target.
-- Facts:
-  - Completed 98% of a week-long parts-sequencing trial at Hyundai's Georgia plant; human help about every 20 minutes — The Robot Report https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/ (confirmed by Korea JoongAng Daily https://www.koreajoongangdaily.com/business/when-atlas-drops-a-car-part-it-knows-how-to-recover-and-get-back-to-work/13028389)
-  - Ran at about half the required pace — The Robot Report (confirmed by Interesting Engineering https://interestingengineering.com/ai-robotics/atlas-robot-completes-car-parts-sequencing)
-  - Production-ready target 2027; Hyundai deployment from 2028 — The Robot Report (confirmed by Interesting Engineering)
-- Card: bars — task completed 98% · speed vs required ~50% (highlight)
-- Alt GCC hook: Lunate's ROBOTS humanoid ETF listed on ADX 8 Dec, 41 companies, 0.49% fee (Gulf News https://gulfnews.com/uae/abu-dhabi/abu-dhabi-lists-gulfs-first-humanoid-robotics-etf-on-adx-1.500775868, confirmed by The National)
-- Status: used 2026-12-27
-
-### 11. Mistral 5: Europe's sovereign open-weight models, one runs on a single GPU · Pillar 3 · Score 18/25 · Use: any day (confirm on mistral.ai first)
-- Angle: A sovereign-AI comparison for the Gulf: a national champion ships open weights small enough to run on one GPU. Useful next to HUMAIN-M3 (428B) and the coming 2.7T model.
-- Facts:
-  - Flash 422B total / 24B active; Nano 95B / 7B active, runs on a single H100; 1M-token context — TNW https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia (confirmed by Analytics India Mag https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi)
-  - Flash 40.4 on the Artificial Analysis Intelligence Index — TNW (confirmed by AIM; Mistral-reported)
+  - Flash 422B total / 24B active; Nano 95B / 7B active, runs on a single H100; 1M-token context; published 17 Dec — TNW https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia (re-fetched this run; confirmed by Analytics India Mag https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi)
+  - Flash 40.4 on the Artificial Analysis Intelligence Index (DeepSeek's newest 40.6) — TNW (confirmed by AIM)
   - Flash API $0.21 / $0.60 per 1M input/output tokens — TNW (single source; "reported")
+  - Licence: modified MIT, free except for hosting services and large companies — TNW
 - Card: compare — "Flash: 422B, 24B active" vs "Nano: 95B, 7B active, one GPU"
 - Status: open
 
-### 12. Saudi Arabia wants first-in-human trials: advanced-therapy applications +83% · Pillar 4 · Score 18/25 · Use: any day
-- Angle: The Kingdom is pitching itself as a place to develop medicines, not only buy them. Faster approvals and local CAR-T at a fifth of the cost are the hooks. Data is 2025, the news hook is 16 Dec.
+### 7. Moneymoon doubles its round size: SAR23m Series A for Saudi P2P lending · Pillar 5 · Score 18/25 · Use: any day
+- Angle: Small loans, short terms, inside SAMA's sandbox. A bank-backed fund (SIB Capital) led. Watch how P2P lenders fund growth when rates are higher.
 - Facts:
-  - Trial applications for advanced therapies and biotech products +83% in 2025; early-stage trials +39% — TradeArabia https://tradearabia.com/News/491450/Saudi-Arabia-eyeing-greater-role-in-global-drug-development-says-expert/HEAL (confirmed by Saudi Gazette on the SFDA release https://saudigazette.com.sa/article/658183)
+  - SAR23m ($6.13m) Series A led by SIB Capital's S60 Ventures, with Aljazira Capital — Wamda https://www.wamda.com/2026/12/saudi-arabia-moneymoon-raises-6-million-scale-p2p-lending (confirmed by Fintech News https://fintechnews.ae/36025/saudi/moneymoon-series-a-saudi-p2p-lending/ and Dealroom)
+  - Pre-Series A SAR11m in Sep 2025 — Mubasher https://sharikatmubasher.com/news/article/21507113/moneymoon-secures-sar-11-mn-in-pre-series-a-round?lang=en (confirmed by Dealroom https://dealroom.co/news/183522-moneymoon-raises-6-13m-series-a-for-saudi-p2p-lending/)
+  - Loans SAR500–5,000 over one to four months; P2P lending inside SAMA's Regulatory Sandbox — Wamda (confirmed by Fintech News)
+- Card: bars — pre-Series A SAR11m (Sep 2025) · Series A SAR23m (Dec 2026, highlight)
+- Status: used in newsletter 2026-12-27 (still fine for a daily post)
+
+### 8. Saudi Arabia wants first-in-human trials: advanced-therapy applications +83% · Pillar 4 · Score 17/25 · Use: by 30 Dec (hook is 16 Dec)
+- Angle: The Kingdom is pitching itself as a place to develop medicines, not only buy them. Faster approvals and local CAR-T at a fifth of the cost are the hooks.
+- Facts:
+  - Trial applications for advanced therapies and biotech products +83% in 2025; early-stage trials +39% — TradeArabia https://tradearabia.com/News/491450/Saudi-Arabia-eyeing-greater-role-in-global-drug-development-says-expert/HEAL (confirmed by Saudi Gazette https://saudigazette.com.sa/article/658183)
   - Approval times -74% under the Reliance Pathway — TradeArabia (confirmed by Saudi Gazette)
   - KFSHRC local CAR-T cost SAR1.3m to about SAR250k — TradeArabia (confirmed by HealthTechAsia https://healthtechasia.co/saudi-arabia-seeks-greater-role-in-global-clinical-trials-and-drug-development/)
 - Card: bars — +83% advanced-therapy applications · +39% early-stage trials · -74% approval time
+- Status: open (carried; re-open sources before use)
+
+### 9. 2026's top new mobile games: China's studios took the top five · Pillar 7 · Score 17/25 · Use: any day
+- Angle: The year's biggest new mobile launches earned $60–95m each, all from Chinese studios, with one Türkiye studio in the top ten. A realistic bar for a Gulf studio's first hit, and a reminder of who it competes with.
+- Facts:
+  - Last Asylum: Plague $94.9m, Heartopia $80.5m, Arknights: Endfield $78.3m, Roco Kingdom: World $68.1m, Hollywood Merge $60.4m net player spending, 1 Jan–15 Dec 2026 — PocketGamer.biz on AppMagic data https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026/ (AppMagic is the primary data; single write-up, "reported")
+  - Türkiye's Spyke Games (Yarn Loop) in the top ten, no figure — PocketGamer.biz
+- Card: bars — five games by net player spending, top one highlighted
 - Status: open
 
-### Carried over from earlier banks (still open, check freshness before use)
-- PIF 25% of the Red Sea aluminium complex (Pillar 8, 2 Dec) — now older than 14 days; use only with a new milestone.
+### 10. Builder's note: rates up, so plan for capital that costs more · Pillar 9 · Score 15/25 · Use: any day (max one reflection this week)
+- Angle: Carried over. SAMA repo 4.75% after two rises; the riyal–dollar rate gap has widened. Plan runway as if capital costs more next year.
+- Facts:
+  - 3M SAIBOR–SOFR spread 179.5bp on 17 Dec vs 120.7bp end-2025 — Arab News / Asharq Bloomberg https://www.arabnews.com/finance/saudi-banks-liquidity-pressures-cyclical-rather-than-structural-says-bank-of-america-3016957 (single source; "reported")
+- Card: statement
+- Status: open (carried)
+
+### Backups (not ranked)
+- HUMAIN signs two contracts with Saudi Energy units for six mobile substations to power its Riyadh AI data centres early, value undisclosed, 17 Dec (Pillar 2; primary page not fetched, DCD blocked; HUMAIN used 24 Dec).
+- Saudi 15% minimum top-up tax from 1 Jan for groups over EUR750m revenue (Pillar 5; policy, describe neutrally).
+- Mubadala Capital's ~EUR900m Pierre & Vacances take-private cleared EU review (Pillar 10, Enterprise 16 Dec, "reported").
 - Actis $1.7bn AI infrastructure outside Europe and the US (Pillar 8) — older than 14 days.
-- Builder's note: rates up, so plan for capital that costs more (Pillar 9) — still usable; 3M SAIBOR–SOFR spread 179.5bp on 17 Dec vs 120.7bp end-2025 (Arab News/Asharq Bloomberg https://www.arabnews.com/finance/saudi-banks-liquidity-pressures-cyclical-rather-than-structural-says-bank-of-america-3016957, single source, "reported").
-- Backups found this run: Mubadala Capital's ~€900m Pierre & Vacances take-private cleared EU review (Pillar 10, Enterprise 16 Dec, "reported"); November MENA funding $681.1m, two-thirds debt (Pillar 8, MEA Tech Watch / Fifty Degrees); Nvidia private stakes $22.25bn to $61.65bn (10-Q); Microsoft second UAE region, 6 AZs in H2 2027.
