@@ -506,3 +506,15 @@
 2026-12-26 | MENA Startup Digest | https://www.linkedin.com/posts/menastartupdigest_graystone-capital-to-open-riyadh-and-jeddah-activity-7542152568785760256-o3n7
 2026-12-26 | AraGeek | https://www.linkedin.com/posts/arageek-com_menastartups-arageek-consumerbrands-activity-7542237307970535424-fpq5
 2026-12-26 | Aaron Goodwin | https://www.linkedin.com/posts/aaroninsecurity_facilitiesmanagement-ifm-fm-activity-7542210337777827842-4qyj
+2026-12-27 | Elias Youssef | https://www.linkedin.com/posts/elias-youssef-5997b122a_accounting-finance-mergersandacquisitions-activity-7542484374638956544-paLR
+2026-12-27 | Dmitry Bridzhe | https://www.linkedin.com/posts/bridzhe_mergersandacquisitions-businessstrategy-internationalbusiness-activity-7542610642550128640-OYtm
+2026-12-27 | Hussein Kadhim | https://www.linkedin.com/posts/vrax_tasi-tadawul-saudimarkets-activity-7542500013277507584-l9Zx
+2026-12-27 | Riyal Returns | https://www.linkedin.com/posts/riyalreturns-blog_tasi-saudistocks-tadawul-activity-7542646686058270720-wDwq
+2026-12-27 | Yazeed AlMahfoud | https://www.linkedin.com/posts/yazeed-almahfoud-3ba47839a_mergers-and-acquisitions-regulations-activity-7542515032643854336-jIGb
+2026-12-27 | Pakcover | https://www.linkedin.com/posts/pakcover_saudiarabia-uae-tamara-activity-7542594311511576576-pPLH
+2026-12-27 | Aseem Kishore | https://www.linkedin.com/posts/aseemkishore_softbank-has-paused-plans-to-take-its-data-activity-7542655627588685824-E-eh
+2026-12-27 | Erik Roussel | https://www.linkedin.com/posts/erikroussel_fundraising-venturecapital-startups-activity-7542556258571296768-qvkT
+2026-12-27 | ItalWire | https://www.linkedin.com/posts/italwire_daif-alrajhi-promoted-to-partner-and-head-activity-7542537318180732928-f95q
+2026-12-27 | Mohamed Elsadek | https://www.linkedin.com/posts/mohamed-el-sadek_cfo-corporategovernance-financialreporting-activity-7542666214322409473-RKSg
+2026-12-27 | Wasseem Dorgham | https://www.linkedin.com/posts/wasseem-dorgham-28916074_familybusiness-strategy-corporategovernance-activity-7542601338199891968--9iK
+2026-12-27 | Indian.Community | https://www.linkedin.com/posts/indian-community_us125-billion-from-abu-dhabi-for-an-indian-founded-activity-7542575455208390656-frzT
