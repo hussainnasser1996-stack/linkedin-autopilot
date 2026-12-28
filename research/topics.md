@@ -47,7 +47,7 @@
   - 400,000+ weekly rides in February 2026; lifetime miles 127m then — ShiftDelete https://shiftdelete.net/en/waymo-fleet-7000-robotaxis-15-cities-2026 (single source; "reported")
   - Waymo's goal was 1m paid rides a week by end-2026 — Trend and Ticker (search only; open before use)
 - Card: bars — weekly rides Feb 2026 400,000 · Dec 2026 925,000 (highlight)
-- Status: open
+- Status: used 2026-12-30
 
 ### 3. ADIA co-leads a $1bn Primavera continuation vehicle holding ByteDance and Ant stakes · Pillar 10 · Score 21/25 · Use: any day
 - Angle: A secondaries deal read like a deal modeller: a 2019 fund moves its best assets into a new vehicle, and the buyers set the price. Reported implied valuations: ByteDance $387bn, Ant $97bn. Neutral, "reported", no politics.
