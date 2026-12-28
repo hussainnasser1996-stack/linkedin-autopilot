@@ -518,3 +518,15 @@
 2026-12-27 | Mohamed Elsadek | https://www.linkedin.com/posts/mohamed-el-sadek_cfo-corporategovernance-financialreporting-activity-7542666214322409473-RKSg
 2026-12-27 | Wasseem Dorgham | https://www.linkedin.com/posts/wasseem-dorgham-28916074_familybusiness-strategy-corporategovernance-activity-7542601338199891968--9iK
 2026-12-27 | Indian.Community | https://www.linkedin.com/posts/indian-community_us125-billion-from-abu-dhabi-for-an-indian-founded-activity-7542575455208390656-frzT
+2026-12-28 | Hussein Kadhim | https://www.linkedin.com/posts/vrax_alrajhibank-alrajhi-tasi-activity-7542957540851056641-lsX5
+2026-12-28 | Riyal Returns | https://www.linkedin.com/posts/riyalreturns-blog_a-sunday-pop-fades-back-to-flat-weekly-wrap-activity-7543008796940357632-2q5X
+2026-12-28 | Reham Radwan | https://www.linkedin.com/posts/reham-radwan-b9768629_gcc-saudiarabia-bahrain-activity-7542869525667450880-UN6j
+2026-12-28 | NOW! | https://www.linkedin.com/posts/thenowbrief_stc-umniah-jordan-activity-7542875430077378560-nPgX
+2026-12-28 | UticaMidstream | https://www.linkedin.com/posts/uticamidstream_shipping-tankers-uae-activity-7543025860128215041-m7b1
+2026-12-28 | aulium | https://www.linkedin.com/posts/aulium_in-private-equity-double-digit-growth-a-activity-7542846761833259008-vqKB
+2026-12-28 | The Deal Wire | https://www.linkedin.com/posts/the-deal-wire_mainova-webhouse-secures-584m-refinancing-activity-7542883633272066048-MTiy
+2026-12-28 | Business News Today Reporter | https://www.linkedin.com/posts/business-news-today-reporter-2947182_munters-to-sell-speria-for-sek-27bn-as-data-activity-7542982667449991168-8qk6
+2026-12-28 | Zero to One | https://www.linkedin.com/posts/ztosa_1288-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B1%D9%8A%D8%A7%D9%84-%D9%82%D9%8A%D9%85%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%86%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-activity-7542877386657161216-5NMO
+2026-12-28 | Brian Gustason | https://www.linkedin.com/feed/update/urn:li:groupPost:38114-7543072479909572608
+2026-12-28 | Khaled Khater | https://www.linkedin.com/posts/khaledmkhater90_saudiaramco-gascompression-epcprojects-activity-7542871102734282752-L1z2
+2026-12-28 | FundmeOS | https://www.linkedin.com/posts/fundmeos_preseed-europeanstartups-venturecapital-activity-7542854469538168832-o8j5
