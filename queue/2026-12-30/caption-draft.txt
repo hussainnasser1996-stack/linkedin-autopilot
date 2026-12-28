@@ -1,0 +1,13 @@
+Waymo now gives more than 925,000 robotaxi rides a week. In March it was 500,000.
+
+That's not just growth — it's a business at scale. The fleet is 7,000+ cars across 15 US cities, up from five at the start of the year.
+
+Two key things stand out:
+
+1. Rides per car. 925,000 rides over 7,000 cars is roughly 130 a week each, about 19 a day.
+
+2. Distance. The cars cover more than 7 million miles every week.
+
+For Gulf AV pilots, the real question is no longer whether the cars can drive. It's how many paid rides each car can do.
+
+What number would you track first?

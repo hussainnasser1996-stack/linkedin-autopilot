@@ -1,0 +1,6 @@
+{"type":"bars","eyebrow":"Robotics & mobility",
+ "title":"Waymo's weekly robotaxi rides,","highlight":"March to December 2026.",
+ "bars":[{"label":"Mar 2026","value":500000,"display":"500,000"},{"label":"Dec 2026","value":925000,"display":"925,000+","highlight":true}],
+ "bars_caption":"Rides per week, US · company figures",
+ "stages":[{"h":"7,000+","p":"Cars in the fleet"},{"h":"5 to 15","p":"US cities in 2026"},{"h":"~130","p":"Rides per car a week","gap":true}],
+ "sources":"Waymo (22 Dec 2026), TechCrunch (Mar 2026)"}
