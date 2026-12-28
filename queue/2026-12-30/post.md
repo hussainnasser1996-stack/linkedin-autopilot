@@ -25,3 +25,5 @@ Sources: Waymo (22 Dec 2026), TechCrunch (Mar 2026)
 - Waymo, 2026 year in review (22 Dec 2026): 925,000+ rides last week, 7,000+ vehicles, 5 to 15 US cities, 7m+ miles a week: https://waymo.com/blog/2026/12/2026-year-in-review/ (confirmed by Drive Tesla Canada https://driveteslacanada.ca/news/waymo-2026-year-in-review-7000-robotaxis/ and ShiftDelete https://shiftdelete.net/en/waymo-fleet-7000-robotaxis-15-cities-2026)
 - TechCrunch (27 Mar 2026), citing Waymo on X: 500,000 paid rides a week: https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/
 - Derived: 925,000 / 7,000 = ~132 rides per car a week (~19 a day); both inputs are lower bounds ("roughly").
+
+Buffer post id (scheduled by GitHub Action): 6b31c467463a1e3678aa7710 · status scheduled
