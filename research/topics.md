@@ -57,7 +57,7 @@
   - Fund III closed Nov 2019 with about $3.4bn — MEO (single source; "reported")
   - ADIA's own ticket not disclosed — both
 - Card: bars — implied valuation ByteDance $387bn (highlight) · Ant Group $97bn
-- Status: used in newsletter 2026-12-27 (still fine for a daily post)
+- Status: used in newsletter 2026-12-27; set aside by the 2026-12-31 daily run (Gulf-sensitivity check: judging a sovereign fund's deal; assets near geopolitics)
 
 ### 4. Khazna borrows up to AED4.9bn at project level for two UAE AI data centres · Pillar 2 · Score 20/25 · Use: any day (not back to back with #1)
 - Angle: Data centres in the Gulf are starting to be financed like infrastructure: project-level debt against one site. About AED42.5m of debt per MW in Ajman. Different angle from the 17 Dec post (build progress), same company, so space it out.
@@ -66,7 +66,7 @@
   - Ajman 100MW: up to AED4.25bn; Abu Dhabi 30MW (to 50MW): up to AED650m — both sources
   - Lenders not disclosed; earlier company-wide facility Sep 2025 about AED9.6bn (ADCB, FAB) — Knock On Brief (single source; "reported")
 - Card: bars — Ajman 100MW AED4.25bn (highlight) · Abu Dhabi 30MW AED0.65bn
-- Status: open
+- Status: used 2026-12-31
 
 ### 5. MENA startups: about $4.1bn in 11 months, fintech more than half · Pillar 8 · Score 20/25 · Use: any day
 - Angle: One sector took over half the money. Fintech $2.2bn of $4.1bn, with debt doing a lot of the lifting (two-thirds of November). Read the year by where the money went, not the total.
