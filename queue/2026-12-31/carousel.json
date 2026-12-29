@@ -1,0 +1,69 @@
+{
+  "title": "Khazna's AED4.9bn: data-centre debt, one site at a time",
+  "sources": "Khazna statement, 17 Dec 2026, via The National, Khaleej Times, Knock On Brief and GazeWire. AED42.5m per MW = AED4.25bn / 100MW.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Data centres · debt",
+      "title": "AED4.9bn for two UAE data centres.",
+      "highlight": "One loan rests on one site.",
+      "sub": "How Khazna's new debt splits, in 7 slides."
+    },
+    {
+      "type": "stat",
+      "eyebrow": "The headline",
+      "number": "4.9bn",
+      "label": "AED of debt Khazna closed for two UAE data centres",
+      "note": "About $1.33bn, announced 17 Dec. Pricing and tenor were not disclosed."
+    },
+    {
+      "type": "bars",
+      "eyebrow": "Where the money goes",
+      "title": "Ajman takes most of it",
+      "bars": [
+        {
+          "label": "Ajman: 100MW AI site",
+          "value": 4250,
+          "display": "AED4.25bn",
+          "highlight": true
+        },
+        {
+          "label": "Abu Dhabi: 30MW, room to grow to 50MW",
+          "value": 650,
+          "display": "AED650m"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "eyebrow": "Per megawatt",
+      "number": "42.5m",
+      "label": "AED of debt per MW at the Ajman AI site",
+      "note": "AED4.25bn for 100MW. Customer handover is expected in the coming months."
+    },
+    {
+      "type": "points",
+      "eyebrow": "The Abu Dhabi loan",
+      "title": "Raised for one site",
+      "points": [
+        "Up to AED650m, raised at project level: for that one site, not the whole company.",
+        "Khazna calls it one of the first of its kind for a UAE data centre, and a potentially repeatable approach."
+      ]
+    },
+    {
+      "type": "points",
+      "eyebrow": "My read",
+      "title": "Financed like power plants",
+      "points": [
+        "If the structure repeats, Gulf data centres may raise debt one site at a time.",
+        "Then each site's own customers and build timeline carry more weight with lenders."
+      ]
+    },
+    {
+      "type": "end",
+      "eyebrow": "What I'll watch",
+      "text": "Whether the next Gulf data centre raises its own project-level debt.",
+      "question": "If you lend to or back Gulf data centres, what would you check before funding one site?"
+    }
+  ]
+}
