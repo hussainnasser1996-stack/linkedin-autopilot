@@ -530,3 +530,15 @@
 2026-12-28 | Brian Gustason | https://www.linkedin.com/feed/update/urn:li:groupPost:38114-7543072479909572608
 2026-12-28 | Khaled Khater | https://www.linkedin.com/posts/khaledmkhater90_saudiaramco-gascompression-epcprojects-activity-7542871102734282752-L1z2
 2026-12-28 | FundmeOS | https://www.linkedin.com/posts/fundmeos_preseed-europeanstartups-venturecapital-activity-7542854469538168832-o8j5
+2026-12-29 | Mohammad Al Nabulsieh, MBA, AFM, TOT | https://www.linkedin.com/posts/mohammad-al-nabulsieh-mba-afm-tot-73a17710b_kaplan-finance-accounting-activity-7543198541654032384-IZxb
+2026-12-29 | Abdullah Al Sultan | https://www.linkedin.com/posts/abdullah-al-sultan_stc-expands-regional-operations-through-acquisition-activity-7543185198025302016-Ap2H
+2026-12-29 | Global Banking Monitor | https://www.linkedin.com/posts/global-banking-monitor_barq-closes-3295m-series-a-at-185bn-valuation-activity-7543367694738247680-6Rdz
+2026-12-29 | Ali Asghar, CFA | https://www.linkedin.com/posts/activity-7543405944609701888-9jrC
+2026-12-29 | Aspire IC | https://www.linkedin.com/posts/aspire-international-consultancy_businessplanning-capitalmarkets-activity-7543316317106384896-hmxp
+2026-12-29 | Silicon MENA | https://www.linkedin.com/posts/siliconmena_ninja-delivery-quick-commerce-in-saudi-activity-7543300097011421184-TUVF
+2026-12-29 | Carl de Prado | https://www.linkedin.com/posts/carlaz2bit_almost-1-in-11-ma-deals-leaked-before-announcement-activity-7543301015652085760-woAv
+2026-12-29 | Damian Maggio | https://www.linkedin.com/posts/damianmaggio_privatemarkets-ipo-artificialintelligence-activity-7543362336322134016-Fxgt
+2026-12-29 | Mohamed Adel AbdElwahab | https://www.linkedin.com/posts/mohamed-adel-financialcontroller_day-13-cash-or-shares-who-holds-the-choice-activity-7543224421642104832-eQjw
+2026-12-29 | AltiMentum Global | https://www.linkedin.com/posts/altimentum-global_egypt-energy-stateassets-activity-7543336993393500162-Ig7c
+2026-12-29 | Max Thomas | https://www.linkedin.com/posts/maxthomas_marketing-agency-services-ma-roundup-activity-7543372803631312897-2ku4
+2026-12-29 | AraGeek | https://www.linkedin.com/posts/arageek-com_startups-venturecapital-funding-activity-7543268071248162816-tBNS
