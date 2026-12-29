@@ -20,3 +20,5 @@ If you lend to or back Gulf data centres, what would you check before funding on
 
 Sources: Khazna via The National, Khaleej Times, Knock On Brief, GazeWire (17-20 Dec)
 #VentureCapital #GCC #SaudiArabia #UAE #DataCenters #AI
+
+Buffer post id (scheduled by GitHub Action): 6b33158f28d8733306d68490 · status scheduled
