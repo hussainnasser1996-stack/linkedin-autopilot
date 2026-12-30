@@ -75,7 +75,7 @@
   - November $681.1m, debt 67%, equity $226.5m; Saudi 33 startups $535.6m — Wamda https://www.wamda.com/2026/12/mena-startup-funding-surges-681-million-saudi-arabia-drives-recovery (primary data publisher; also Arab News)
   - Wamda's annual report due January 2027 — Wamda
 - Card: bars — fintech $2.2bn (highlight) · all other sectors ~$1.9bn
-- Status: open
+- Status: used 2027-01-01
 
 ### 6. Mistral 5: Europe's sovereign open-weight models, one runs on a single GPU · Pillar 3 · Score 18/25 · Use: any day
 - Angle: A sovereign-AI comparison for the Gulf: a national champion ships open weights small enough to run on one GPU. Useful next to HUMAIN-M3 (428B).
