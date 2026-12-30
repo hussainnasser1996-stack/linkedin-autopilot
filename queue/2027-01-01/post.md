@@ -17,3 +17,5 @@ Pillar: Gulf capital & venture building · Card: bars (lang ar) · Mode: auto; a
 
 المصادر: Arab News (حصر التقارير المنشورة، 26 ديسمبر)، Wamda (بيانات نوفمبر)
 #رأس_المال_الجريء #الشركات_الناشئة #VentureCapital #GCC
+
+Buffer post id (scheduled by GitHub Action): 6b3466e2f825697b228af43c · status draft
