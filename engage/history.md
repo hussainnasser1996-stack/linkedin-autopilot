@@ -542,3 +542,13 @@
 2026-12-29 | AltiMentum Global | https://www.linkedin.com/posts/altimentum-global_egypt-energy-stateassets-activity-7543336993393500162-Ig7c
 2026-12-29 | Max Thomas | https://www.linkedin.com/posts/maxthomas_marketing-agency-services-ma-roundup-activity-7543372803631312897-2ku4
 2026-12-29 | AraGeek | https://www.linkedin.com/posts/arageek-com_startups-venturecapital-funding-activity-7543268071248162816-tBNS
+2026-12-30 | Abdullah Azzam | https://www.linkedin.com/posts/abdullah-azzam-405a01277_gulf-ipos-are-scarce-can-secondaries-fill-activity-7543896353203163136-ObJe
+2026-12-30 | The Associate - الشريك | https://www.linkedin.com/posts/theassociate_mena-startup-funding-2026-report-activity-7543652671446994944-hHzO
+2026-12-30 | entARABI | https://www.linkedin.com/posts/entarabien_instead-of-selling-robots-saudi-robotics-activity-7543768868813709312-ddMt
+2026-12-30 | Economic Planning Council | https://www.linkedin.com/posts/economic-planning-council_the-10-largest-vc-rounds-raised-in-2026-across-activity-7543843302924546048-Ur4k
+2026-12-30 | Aniket Chitnis | https://www.linkedin.com/posts/aniket-chitnis-dxb_debtcapitalmarkets-dcm-sukuk-activity-7543580834067341313-hXTh
+2026-12-30 | Aditya Daga | https://www.linkedin.com/posts/adityadaga01_mergersandacquisitions-banking-uae-activity-7543669405096779776-mLwF
+2026-12-30 | Artem Merkulov | https://www.linkedin.com/posts/artem-merkulov_ramadan-in-your-2027-cash-plan-activity-7543587566856347648-WS7i
+2026-12-30 | Jihad El Kheshen | https://www.linkedin.com/posts/jihad-el-kheshen_telecom-fintech-mergersandacquisitions-activity-7543581545815547904-GErH
+2026-12-30 | Shujaat Khalid | https://www.linkedin.com/posts/shujaatkhalid_saudiarabia-vision2030-assetmanagement-activity-7543900299329945600-Gar_
+2026-12-30 | Kompreneur Innovation Hub | https://www.linkedin.com/posts/kompreneur-innovation-hub_spice-moneymoon-barq-activity-7543584077958946816-ss7T
