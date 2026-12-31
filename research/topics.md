@@ -85,7 +85,7 @@
   - Flash API $0.21 / $0.60 per 1M input/output tokens — TNW (single source; "reported")
   - Licence: modified MIT, free except for hosting services and large companies — TNW
 - Card: compare — "Flash: 422B, 24B active" vs "Nano: 95B, 7B active, one GPU"
-- Status: open
+- Status: used 2027-01-02 (poll)
 
 ### 7. Moneymoon doubles its round size: SAR23m Series A for Saudi P2P lending · Pillar 5 · Score 18/25 · Use: any day
 - Angle: Small loans, short terms, inside SAMA's sandbox. A bank-backed fund (SIB Capital) led. Watch how P2P lenders fund growth when rates are higher.

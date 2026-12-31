@@ -1,0 +1,6 @@
+Mistral released Mistral 5 Nano and Flash on 17 Dec as open-weight previews — a crucial step for sovereign AI.
+Nano has 95bn parameters and runs on a single Nvidia H100 GPU. Flash has 422bn, with 24bn active per request.
+For Gulf companies that want models on their own servers, the choice is no longer just about size, it's about fit.
+Sources: The Next Web, Analytics India Magazine
+
+#AI #GCC #SaudiArabia #VentureCapital #OpenSource
