@@ -552,3 +552,15 @@
 2026-12-30 | Jihad El Kheshen | https://www.linkedin.com/posts/jihad-el-kheshen_telecom-fintech-mergersandacquisitions-activity-7543581545815547904-GErH
 2026-12-30 | Shujaat Khalid | https://www.linkedin.com/posts/shujaatkhalid_saudiarabia-vision2030-assetmanagement-activity-7543900299329945600-Gar_
 2026-12-30 | Kompreneur Innovation Hub | https://www.linkedin.com/posts/kompreneur-innovation-hub_spice-moneymoon-barq-activity-7543584077958946816-ss7T
+2026-12-31 | Manuel de Luna | https://www.linkedin.com/posts/manueldeluna-nahdacapital_blackrock-makes-the-case-for-gulf-sovereign-activity-7543979228325781505-nPRu
+2026-12-31 | Moghal Saif | https://www.linkedin.com/posts/moghalsaifa_i-think-the-interesting-gap-in-saudi-ai-right-activity-7543916289212465152-rAfH
+2026-12-31 | Elias Youssef | https://www.linkedin.com/posts/elias-youssef-5997b122a_searchfund-smb-uae-activity-7544258615751188480-0Zrl
+2026-12-31 | Akanksha Manglani | https://www.linkedin.com/posts/akanksha-manglani-abb27923_mergersandacquisitions-gcc-dealmaking-activity-7543968977182482433-7SMn
+2026-12-31 | MO Advisory | https://www.linkedin.com/posts/mo-advisory-global_manda-uae-dubai-activity-7544087758001328128-WPRl
+2026-12-31 | Yannick Bigot - AET | https://www.linkedin.com/posts/yannickbigot_gccfintech-fintechleadership-ceo-activity-7544250988937879552-VSZ0
+2026-12-31 | Wyn James | https://www.linkedin.com/posts/wyn-james-8707ab3_michael-slater-on-how-sovereign-wealth-and-activity-7544237278315937792-xhsQ
+2026-12-31 | Strata | https://www.linkedin.com/posts/getstratavc_gross-to-net-dpi-bridge-50m-seed-fund-activity-7544053220315123712-u3ld
+2026-12-31 | Faisal Siddique | https://www.linkedin.com/posts/saudicfo_saudiarabia-vision2030-investsaudi-activity-7543931765787275264-MwFr
+2026-12-31 | PharmaBoard Advisory | https://www.linkedin.com/posts/pharmaboardadvisory_pharmaboard-advisory-pharma-ma-advisory-activity-7543994450792968192-uxnh
+2026-12-31 | Mahesh Kumar | https://www.linkedin.com/posts/maheshkvis_dubai-startups-venturecapital-activity-7544081127880183809-NG5z
+2026-12-31 | Saudi Arabia AI Stocks | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-activity-7544032192235081730-CnL5
