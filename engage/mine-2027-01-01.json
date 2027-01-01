@@ -1,0 +1,36 @@
+[
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_khaznas-aed49bn-data-centre-debt-one-activity-7544281719307210753-v562",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-31T06:02:07.859Z",
+  "text": "Khazna has closed up to AED4.9bn ($1.33bn) of debt for two UAE data centres. One of the loans is raised against a single site. Swipe for how it splits.\n\nThe G42 company announced both facilities on 17 Dec.\n\nTwo things:\n\n1. Most of it goes to Ajman: up to AED4.25bn for a 100MW AI site. About AED42.5m of debt per MW.\n\n2. The Abu Dhabi loan, up to AED650m for a 30MW site that can grow to 50MW, is project-level. It is raised for that one site, not the whole company. Khazna calls it one of the first of its kind for a UAE data centre, and a potentially repeatable approach.\n\nMy read: Gulf data centres may start raising debt one site at a time, the way power plants do.\n\nIf you lend to or back Gulf data centres, what would you check before funding one site?\n\nSources: Khazna via The National, Khaleej Times, Knock On Brief, GazeWire (17-20 Dec)\n#VentureCapital #GCC #SaudiArabia #UAE #DataCenters #AI",
+  "comments": []
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7543919411053789184-78Gt",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-30T06:02:26.840Z",
+  "text": "Waymo now gives more than 925,000 robotaxi rides a week. In March it was 500,000.\n\nThe fleet is 7,000+ cars across 15 US cities. At the start of the year it served five.\n\nTwo things I'd look at:\n\n1. Rides per car. 925,000 rides over 7,000 cars is roughly 130 a week each, about 19 a day.\n\n2. Miles. The cars drive more than 7 million miles every week.\n\nMy read: as Gulf AV programmes grow, rides per car per week is the number I'd track alongside fleet size.\n\nIf you follow autonomous mobility here, which number would you watch first?\n\nSources: Waymo (22 Dec 2026), TechCrunch (Mar 2026)\n#VentureCapital #GCC #SaudiArabia #AI #Robotics #AutonomousVehicles",
+  "comments": [
+   {
+    "author": "Yair Sharim Lucas",
+    "text": "Rides per car is the right discipline — it separates a fleet that's genuinely utilised from one that's just large. I'd watch paid rides per car alongside empty miles, because utilisation bought with deadheading isn't the same economics. For Gulf programmes, do you see demand density or regulation as the binding constraint first?"
+   }
+  ]
+ },
+ {
+  "url": "https://www.linkedin.com/posts/hussain-nasser-8b3a4917b_venturecapital-gcc-saudiarabia-activity-7543556966133141504-5GFP",
+  "author": "Hussain Nasser",
+  "headline": "Venture building × AI × games in Saudi Arabia | PE & M&A modelling and valuation | Portfolio Manager, Revival Lab | Investment Director, Glo",
+  "posted": "2026-12-29T06:02:13.237Z",
+  "text": "Edarat just won a SAR147.2m GPU contract from US firm Telnyx. Three years, take-or-pay.\n\nFor scale: Edarat's whole 2025 revenue was SAR192.4m (reported).\n\nTake-or-pay means Telnyx pays for the capacity whether it uses it or not. The Saudi-listed company announced the award on 20 December.\n\nTwo things I'd watch:\n\n1. Revenue impact. Edarat's notice doesn't give one.\n\n2. A second customer of this size. That would show whether this is a one-off.\n\nMy read: a Saudi-listed firm renting GPUs to a US customer is an early sign that Gulf compute can be sold abroad.\n\nIf you buy compute, would you sign three years of take-or-pay, or keep it flexible?\n\nSources: Edarat via Mubasher, The Edge (Dec 2026)\n#VentureCapital #GCC #SaudiArabia #AI #DataCenters #Tadawul",
+  "comments": [
+   {
+    "author": "Ramiz Reza",
+    "text": "Hussain Nasser As a buyer I would sign three years only for the part I am sure to use every day and keep the rest flexible. Prices for computing power can fall a lot in three years and then the buyer is stuck with the old price. For Edarat it is a safer deal because the money comes either way. The full contract is worth about three quarters of its 2025 revenue so this one customer matters a lot. What would tell you that a second customer is close?"
+   }
+  ]
+ }
+]

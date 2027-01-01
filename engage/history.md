@@ -564,3 +564,15 @@
 2026-12-31 | PharmaBoard Advisory | https://www.linkedin.com/posts/pharmaboardadvisory_pharmaboard-advisory-pharma-ma-advisory-activity-7543994450792968192-uxnh
 2026-12-31 | Mahesh Kumar | https://www.linkedin.com/posts/maheshkvis_dubai-startups-venturecapital-activity-7544081127880183809-NG5z
 2026-12-31 | Saudi Arabia AI Stocks | https://www.linkedin.com/posts/saudiarabiaaistocks_%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-activity-7544032192235081730-CnL5
+2027-01-01 | Walayef A. | https://www.linkedin.com/posts/walayef_duediligence-manda-saudiarabia-activity-7544454847555723264-d66J
+2027-01-01 | Tahir Javed Kashif | https://www.linkedin.com/feed/update/urn:li:activity:7544389381478850560
+2027-01-01 | Ibrahim Alomar | https://www.linkedin.com/posts/ibrahim-alomar-4194b4124_strategicfinancing-capitalallocation-financialinnovation-activity-7544286082390073344-Pueg
+2027-01-01 | Abdullah Al Sultan | https://www.linkedin.com/posts/abdullah-al-sultan_httpsenglishmubasherinfonewssanow-activity-7544306173965934592-_kEX
+2027-01-01 | Dealert | https://www.linkedin.com/posts/dealert-ai_mergersandacquisitions-privateequity-ukprivateequity-activity-7544507724626227200-v3n7
+2027-01-01 | Ahmed Zaytoun | https://www.linkedin.com/posts/ahmed-zaytoun-105baa194_retail-gcc-gulfretail-activity-7544336855216033792-v6sQ
+2027-01-01 | Antonio R. | https://www.linkedin.com/posts/antoniorussu_ai-driven-megadeals-push-global-ma-above-activity-7544288779881058304-oaPb
+2027-01-01 | Open Tech Wire | https://www.linkedin.com/posts/opentechwire_saudiarabia-artificialintelligence-venturecapital-activity-7544583390822391808-mfa4
+2027-01-01 | FundmeOS | https://www.linkedin.com/posts/fundmeos_venturecapital-preseed-europeanstartups-activity-7544303942873047041-kTjn
+2027-01-01 | Plus VC (+VC) | https://www.linkedin.com/posts/plusvc_plus-signal-this-week-in-mena-venture-activity-7544296785859665920-ceei
+2027-01-01 | Mahesh Kumar | https://www.linkedin.com/posts/maheshkvis_dubai-startups-entrepreneurship-activity-7544405783845969920-0fwm
+2027-01-01 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_gcc-weekly-market-update-activity-7544372757770317825-M_Iv
