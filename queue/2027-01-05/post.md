@@ -64,3 +64,5 @@ Second scan: §1 none left; §2 no one-line closer (the opening two lines carry 
 Facts check after pass: no fact, number, name or source added or dropped ($8/$5, $107.6bn +110%, $8.5bn +97%, $22.3bn +245%, ~three-quarters, 2027/2028, ~27,000 GPUs, 250MW from 2027, 200MW, $130bn, 15 March). Card = caption: $107.6bn, $22.3bn, $8.5bn, +110%, +245%, 8 to 1 / under 5, HUMAIN buys Nvidia, AMD and Qualcomm.
 Hard rules re-checked: no fund names or holdings, no General Intuition, no CFA, no emojis, no hype words, no job-search wording; HUMAIN described neutrally from public announcements, not as a company he owns or tracks; no export-licence or geopolitics wording; nothing on GCC governments.
 Word count: 227 body (243 incl. sources and hashtags); 1,401 characters.
+
+Buffer post id (scheduled by GitHub Action): 6b37194b1ce30ac4b7d05229 · status draft
