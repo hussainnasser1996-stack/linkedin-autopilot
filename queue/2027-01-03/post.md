@@ -23,3 +23,5 @@ Sources: AppMagic data via PocketGamer.biz (21 Dec 2026)
 
 ## Sources
 - PocketGamer.biz on AppMagic data (21 Dec 2026), App Store + Google Play, 1 Jan to 15 Dec 2026: Last Asylum: Plague $94.9m, Heartopia $80.5m, Arknights: Endfield $78.3m, Roco Kingdom: World $68.1m, Hollywood Merge $60.4m net player spending; "The five biggest releases all came from China"; top 15 new launches $867.6m, "marking a 45% decline"; Türkiye's Spyke Games (Yarn Loop: Knit Puzzle) narrowly in the top 10: https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026/ (single write-up of AppMagic data; AppMagic is the primary data)
+
+Buffer post id (scheduled by GitHub Action): 6b3709bb392b2fb2d3763a9a · status draft
