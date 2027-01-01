@@ -1,0 +1,18 @@
+{
+ "channel_id": "6b05cb9e8541f09ecb8d5c0c",
+ "text": "A year ago, Nvidia made about $8 from data centres for every $1 Broadcom made from AI chips. Now it's under $5.\n\nThat gap is what this month's deep dive is about. Are custom AI chips catching up with Nvidia, and what does it mean for compute buyers in the Gulf?\n\nThree things I found:\n\n1. Nvidia is still far bigger. Its data-centre revenue was $107.6bn last quarter, up 110%. AMD's was $8.5bn, up 97%.\n\n2. Custom chips grow faster. Broadcom's AI revenue rose 245% to $22.3bn. About three-quarters of it is reported to come from chips it designs for one customer each.\n\n3. Few buyers can go custom. It takes the scale of a Google or an Anthropic. Forecasters expect custom chips to outship GPUs in 2027 or 2028, with GPUs still taking more of the money.\n\nIn the Gulf, HUMAIN buys from several vendors: about 27,000 Nvidia GPUs in two phases, AMD chips already live with up to 250MW more from 2027, and a 200MW Qualcomm plan for inference.\n\nMy read: a Gulf buyer can't order its own chip yet, so the useful work is software that moves easily between vendors.\n\nWhat I'll watch next: Nvidia's results in February against its $130bn guide, and its GTC conference on 15 March.\n\nIf you buy or finance compute here, do you plan for one vendor or several?\n\nSources: Nvidia; Broadcom; AMD; SDxCentral; DigiTimes; Omdia; The National; Qualcomm\n#AI #Semiconductors #DataCenters #VentureCapital #GCC #SaudiArabia",
+ "image_url": "https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2027-01-05-ai-chips-custom-vs-nvidia.png",
+ "due_at": "2027-01-05T06:00:00.000Z",
+ "draft": true,
+ "annotations": [
+  {
+   "id": "107047695",
+   "entity": "urn:li:organization:107047695",
+   "link": "https://www.linkedin.com/company/humainai",
+   "localizedName": "HUMAIN",
+   "vanityName": "humainai",
+   "start": 768,
+   "length": 6
+  }
+ ]
+}

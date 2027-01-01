@@ -1,0 +1,5 @@
+{"type":"bars","eyebrow":"Monthly deep dive","title":"Nvidia vs custom AI chips.","highlight":"8 to 1 a year ago. Under 5 now.",
+ "bars":[{"label":"Nvidia data centre","value":107.6,"display":"$107.6bn"},{"label":"Broadcom AI chips","value":22.3,"display":"$22.3bn","highlight":true},{"label":"AMD data centre","value":8.5,"display":"$8.5bn"}],
+ "bars_caption":"Latest quarter revenue · Oct/Nov 2026",
+ "stages":[{"h":"Nvidia","p":"+110% year on year"},{"h":"Broadcom AI","p":"+245% year on year","gap":true},{"h":"HUMAIN","p":"Nvidia, AMD and Qualcomm"}],
+ "sources":"Nvidia Q3 FY27; Broadcom Q4 FY26; AMD Q3 2026"}

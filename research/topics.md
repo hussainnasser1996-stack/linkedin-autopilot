@@ -29,6 +29,28 @@
 - Savvy–Moonton — I still couldn't find a closing announcement
 
 ## Candidates (ranked)
+### DD1. HUMAIN's AMD capacity: up to 250MW of MI400-series from 2027 · Pillar 1 · Score 17/25 · Use: any day (from deep dive 2027-01)
+- Angle: The second vendor in Saudi compute. MI355X already live and serving HUMAIN customers; next phase up to 250MW online in H2 2027; JV aims for up to 1GW by 2030. Watch for a named customer.
+- Facts:
+  - MI355X live in Saudi Arabia; up to 250MW MI400-series from 2027; up to 1GW by 2030 — AMD IR 31 Aug 2026 https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live (also Morningstar/PR Newswire)
+- Card: bars — live today (no MW given) · 250MW from 2027 · 1GW by 2030 (highlight)
+- Status: open
+
+### DD2. Nvidia Q4 FY27 results vs its $130bn guide · Pillar 1 · Score 17/25 · Use: results day (late Feb, date not yet announced)
+- Angle: Is the margin holding? Guide 71-72% gross margin vs 74.8% in Q3. The margin is what custom chips compete against; read it for Gulf compute buyers' pricing.
+- Facts:
+  - Q3 FY27 data centre $107.6bn (+110%), GAAP gross margin 74.8%, Q4 guide $130.0bn ±3% — Nvidia 17 Nov 2026 https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027
+- Card: bars — Q3 $115.8bn · Q4 guide $130.0bn · actual (highlight)
+- Status: open
+
+### DD3. When custom chips outship GPUs: 2027 or 2028? · Pillar 1 · Score 16/25 · Use: any day
+- Angle: DigiTimes says 2027, Omdia says 2028 (10.5m ASICs vs 10.1m GPUs), both say GPUs keep more of the revenue. What units vs revenue means for a buyer of compute.
+- Facts:
+  - DigiTimes Research: custom accelerators outship AI GPUs in 2027, 25m+ high-end cloud accelerators — GadgetReview 23 Dec 2026 https://www.gadgetreview.com/custom-ai-chips-are-projected-to-outsell-gpus-by-2027-heres-what-that-actually-means (single write-up; "reported")
+  - Omdia: 2028 crossover, GPU revenue ahead through 2032 — https://omdia.tech.informa.com/blogs/2026/aug/2028-the-year-of-the-custom-asic-transition
+- Card: compare — "Units: custom chips pass GPUs (2027-28)" vs "Revenue: GPUs stay ahead (to 2032)"
+- Status: open
+
 ### 1. Edarat signs a SAR147m, three-year take-or-pay GPU contract with Telnyx · Pillar 1 · Score 22/25 · Use: any day
 - Angle: A Saudi-listed company now rents out GPUs to a US customer on take-or-pay terms. Next to its 2025 revenue of SAR192m, this is a big contract for its size. Watch what it says about revenue impact; the notice gives none.
 - Facts:
