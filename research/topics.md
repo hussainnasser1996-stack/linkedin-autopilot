@@ -111,7 +111,7 @@
   - Last Asylum: Plague $94.9m, Heartopia $80.5m, Arknights: Endfield $78.3m, Roco Kingdom: World $68.1m, Hollywood Merge $60.4m net player spending, 1 Jan–15 Dec 2026 — PocketGamer.biz on AppMagic data https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026/ (AppMagic is the primary data; single write-up, "reported")
   - Türkiye's Spyke Games (Yarn Loop) in the top ten, no figure — PocketGamer.biz
 - Card: bars — five games by net player spending, top one highlighted
-- Status: open
+- Status: used 2027-01-03
 
 ### 10. Builder's note: rates up, so plan for capital that costs more · Pillar 9 · Score 15/25 · Use: any day (max one reflection this week)
 - Angle: Carried over. SAMA repo 4.75% after two rises; the riyal–dollar rate gap has widened. Plan runway as if capital costs more next year.
