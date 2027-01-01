@@ -1,6 +1,6 @@
 # 2027-01-05 — Monthly deep dive: Nvidia vs custom AI chips, and what it means for Gulf compute buyers
 
-Pillar: AI compute & chips (deep dive) · Card: bars · Mode: review (draft) · Buffer post id: PENDING
+Pillar: AI compute & chips (deep dive) · Card: bars · Mode: review (draft) · Buffer post id: 6b37194b1ce30ac4b7d05229 (draft)
 Image: https://raw.githubusercontent.com/hussainnasser1996-stack/linkedin-cards/main/cards/2027-01-05-ai-chips-custom-vs-nvidia.png
 Note: research/deep-dives/2027-01-ai-chips-custom-vs-nvidia.md
 Question: Nvidia still sells most AI chips. Are custom chips catching up, and what should a Gulf compute buyer do about it?
