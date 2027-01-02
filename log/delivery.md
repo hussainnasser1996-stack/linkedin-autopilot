@@ -104,3 +104,4 @@
 - 2026-12-31T23:51Z: 2027-01-01 draft; 2027-01-02 no Buffer post (caption-draft.txt, poll.md)
 - 2027-01-01T07:32Z: 2027-01-01 draft; 2027-01-02 no Buffer post (caption-draft.txt, poll.md); 2027-01-03 draft
 - 2027-01-01T16:53Z: 2027-01-01 draft; 2027-01-02 no Buffer post (caption-draft.txt, poll.md); 2027-01-03 draft
+- 2027-01-02T00:03Z: 2027-01-02 no Buffer post (caption-draft.txt, poll.md); 2027-01-03 draft
