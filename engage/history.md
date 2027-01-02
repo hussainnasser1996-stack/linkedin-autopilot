@@ -576,3 +576,13 @@
 2027-01-01 | Plus VC (+VC) | https://www.linkedin.com/posts/plusvc_plus-signal-this-week-in-mena-venture-activity-7544296785859665920-ceei
 2027-01-01 | Mahesh Kumar | https://www.linkedin.com/posts/maheshkvis_dubai-startups-entrepreneurship-activity-7544405783845969920-0fwm
 2027-01-01 | Peter Barr | https://www.linkedin.com/posts/peterbarrdubai_gcc-weekly-market-update-activity-7544372757770317825-M_Iv
+2027-01-02 | ArabFounders | https://www.linkedin.com/posts/arabfounders-%D8%B9%D8%B1%D8%A8-%D9%81%D8%A7%D9%88%D9%86%D8%AF%D8%B1%D8%B2_saudiarabia-riyadh-claro-activity-7544711552680128512-EC67
+2027-01-02 | SAB Advisory Partners | https://www.linkedin.com/posts/sab-advisory-partners_mergersandacquisitions-growthequity-manufacturing-activity-7544659329703047168-wC5v
+2027-01-02 | BEAMSTART | https://www.linkedin.com/posts/beamstart_yournest-venture-capital-has-launched-its-activity-7544684513503764480-U7EI
+2027-01-02 | Evie Meng | https://www.linkedin.com/posts/evie-meng-700893259_would-you-invest-12-billion-in-a-startup-activity-7544925851604393984-pdB4
+2027-01-02 | The Path Less Ventured | https://www.linkedin.com/posts/thepathlessventured_bogdan-putinica-who-used-to-run-microsoft-activity-7544817219470299137-D9Te
+2027-01-02 | Manuel Marcos | https://www.linkedin.com/posts/manuel-marcos-182895206_dcf-grupo-insur-manuel-marcos-activity-7544851006145323008-hWVw
+2027-01-02 | Protik M. | https://www.linkedin.com/posts/protikm_private-equity-needs-another-kpi-time-to-activity-7544662455105347584-GZIQ
+2027-01-02 | Hissadar | https://www.linkedin.com/posts/hissadar_psx-kse100-pakistanstockexchange-activity-7544750382783066112-RaxN
+2027-01-02 | Matchpoint Partners | https://www.linkedin.com/posts/matchpoint-partners-llc_matchpointpartners-matchpointinsights-gccmanda-activity-7544792403552055297-hM9e
+2027-01-02 | Monnishaa Sengupta | https://www.linkedin.com/posts/monnishaa-sengupta-85999326_saudiarabia-gccretail-retailexpansion-activity-7544989393288138752-GIFK
